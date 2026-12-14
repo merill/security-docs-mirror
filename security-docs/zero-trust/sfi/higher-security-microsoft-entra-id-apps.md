@@ -1,15 +1,17 @@
 ---
-layout: Conceptual
 title: Higher security for Microsoft Entra ID apps - Microsoft Secure Future Initiative | Microsoft Learn
+description: Higher security for Microsoft Entra ID apps is part of the protect tenants and isolate production systems pillar of the Secure Future Initiative (SFI). This pillar focuses on minimizing the potential impact of security incidents through eliminating legacy and unmanaged tenants, implementing consistent security practices, and enforcing continuous least-privilege access.
 canonicalUrl: https://learn.microsoft.com/en-us/security/zero-trust/sfi/higher-security-microsoft-entra-id-apps
+platformId: e7e90677-4596-87b5-a4dd-037330439e39
+locale: en-us
 uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 breadcrumb_path: /security/breadcrumb/toc.json
 feedback_system: Standard
 feedback_help_link_type: ''
 ms.author: raynew
 author: rayne-wiselman
-description: Higher security for Microsoft Entra ID apps is part of the protect tenants and isolate production systems pillar of the Secure Future Initiative (SFI). This pillar focuses on minimizing the potential impact of security incidents through eliminating legacy and unmanaged tenants, implementing consistent security practices, and enforcing continuous least-privilege access.
-ms.date: 2026-11-04T00:00:00.0000000Z
+ms.date: 2026-11-04T00:00:00Z
 ms.service: security
 ms.subservice: zero-trust
 ms.topic: design-pattern
@@ -17,34 +19,23 @@ ms.collection:
 - highpri
 - zerotrust
 - sfi-zerotrust
-locale: en-us
 document_id: b07d3cb9-55f3-c12f-d8df-de53e8e2b849
 document_version_independent_id: b07d3cb9-55f3-c12f-d8df-de53e8e2b849
 original_content_git_url: https://github.com/MicrosoftDocs/security-pr/blob/live/security-docs/zero-trust/sfi/higher-security-microsoft-entra-id-apps.md
 site_name: Docs
 depot_name: MSDN.security-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.security-docs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_url: ''
 asset_id: zero-trust/sfi/higher-security-microsoft-entra-id-apps
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: security-docs/zero-trust/sfi/higher-security-microsoft-entra-id-apps.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-platformId: e7e90677-4596-87b5-a4dd-037330439e39
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/security/blob/main/security-docs/zero-trust/sfi/higher-security-microsoft-entra-id-apps.md
 ---
 
-# Higher security for Microsoft Entra ID apps - Microsoft Secure Future Initiative | Microsoft Learn
+# Higher security for Microsoft Entra ID apps - Microsoft Secure Future Initiative
 
 **Pillar name: Protect tenants and isolate production systems** **Pattern name: Higher security for Microsoft Entra ID apps**
 

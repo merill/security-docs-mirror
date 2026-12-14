@@ -1,43 +1,36 @@
 ---
-layout: Conceptual
 title: September 2025 Deployment Notice - Microsoft Trusted Root Program | Microsoft Learn
+description: This document provides details about the changes made in September 2025 to the root store.
 canonicalUrl: https://learn.microsoft.com/en-us/security/trusted-root/2025/september-2025
+platformId: 0bc6d4d5-e794-651f-98e3-886efe285075
+locale: en-us
 uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 breadcrumb_path: /security/breadcrumb/toc.json
 feedback_system: Standard
 feedback_help_link_type: ''
 ms.author: kasirota
 author: kasirota
-description: This document provides details about the changes made in September 2025 to the root store.
-ms.date: 2025-09-05T00:00:00.0000000Z
+ms.date: 2025-09-05T00:00:00Z
 ms.service: security
 ms.topic: concept-article
-locale: en-us
 document_id: 3339d92c-7094-6925-1363-ec370fc71e7e
 document_version_independent_id: 3339d92c-7094-6925-1363-ec370fc71e7e
 original_content_git_url: https://github.com/MicrosoftDocs/security-pr/blob/live/security-docs/trusted-root/2025/september-2025.md
 site_name: Docs
 depot_name: MSDN.security-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.security-docs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_url: ''
 asset_id: trusted-root/2025/september-2025
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: security-docs/trusted-root/2025/september-2025.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5287f575-02f0-405f-92b7-800456526b0c
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/06e86142-34c2-4b94-ab9c-9477c21f7152
-platformId: 0bc6d4d5-e794-651f-98e3-886efe285075
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/security/blob/main/security-docs/trusted-root/2025/september-2025.md
 ---
 
-# September 2025 Deployment Notice - Microsoft Trusted Root Program | Microsoft Learn
+# September 2025 Deployment Notice - Microsoft Trusted Root Program
 
 On Thursday, September 4, 2025, Microsoft released an update to the Microsoft Trusted Root Certificate Program.
 

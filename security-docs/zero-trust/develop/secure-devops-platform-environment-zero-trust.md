@@ -1,51 +1,41 @@
 ---
-layout: Conceptual
 title: Secure the DevOps platform environment for Zero Trust | Microsoft Learn
+description: Learn best practices for secret and certificate management so that DevOps team members can secure their DevOps platform environments.
 canonicalUrl: https://learn.microsoft.com/en-us/security/zero-trust/develop/secure-devops-platform-environment-zero-trust
+platformId: 39efe638-2781-348c-c99d-85edffd1f2ec
+locale: en-us
 uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 breadcrumb_path: /security/breadcrumb/toc.json
 feedback_system: Standard
 feedback_help_link_type: ''
 ms.author: jricketts
 author: janicericketts
-description: Learn best practices for secret and certificate management so that DevOps team members can secure their DevOps platform environments.
 ms.subservice: zero-trust
 ms.topic: best-practice
 ms.service: security
-ms.date: 2025-02-24T00:00:00.0000000Z
-ms.collection:
-- zerotrust-dev
+ms.date: 2025-02-24T00:00:00Z
+ms.collection: zerotrust-dev
 ms.custom:
 - template-concept
 - sfi-image-nochange
-locale: en-us
 document_id: f48ef3c7-3ba5-ae09-e01d-3e52032606dc
 document_version_independent_id: f48ef3c7-3ba5-ae09-e01d-3e52032606dc
 original_content_git_url: https://github.com/MicrosoftDocs/security-pr/blob/live/security-docs/zero-trust/develop/secure-devops-platform-environment-zero-trust.md
 site_name: Docs
 depot_name: MSDN.security-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.security-docs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_url: ''
 asset_id: zero-trust/develop/secure-devops-platform-environment-zero-trust
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: security-docs/zero-trust/develop/secure-devops-platform-environment-zero-trust.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9bdc1705-9b40-49d6-8377-caa0b71fda66
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/062d60c9-ee0f-402e-a046-b4e67c3572d6
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/686ed158-d915-41e9-9760-efa46ba88f6d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://authoring-docs-microsoft.poolparty.biz/devrel/17d3b3f6-a66e-4c69-9774-14a73c38e669
-platformId: 39efe638-2781-348c-c99d-85edffd1f2ec
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/security/blob/main/security-docs/zero-trust/develop/secure-devops-platform-environment-zero-trust.md
 ---
 
-# Secure the DevOps platform environment for Zero Trust | Microsoft Learn
+# Secure the DevOps platform environment for Zero Trust
 
 This article helps you, as a DevOps team member, to implement the [Zero Trust principle](../zero-trust-overview) of least privilege and secure the DevOps platform environment. It features content from our [Securing Enterprise DevOps Environments](https://aka.ms/SecureDevEnvironmentsEbook) eBook and highlights best practices for secret and certificate management.
 

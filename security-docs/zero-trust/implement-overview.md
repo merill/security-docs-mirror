@@ -1,42 +1,37 @@
 ---
-layout: Conceptual
 title: Microsoft secure Zero Trust implementation solutions | Microsoft Learn
+description: Get an overview of Microsoft Zero Trust implementation solutions
 canonicalUrl: https://learn.microsoft.com/en-us/security/zero-trust/implement-overview
+platformId: e8aa7864-d99a-45ca-cedf-0b909dbe8bbc
+locale: en-us
 uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 breadcrumb_path: /security/breadcrumb/toc.json
 feedback_system: Standard
 feedback_help_link_type: ''
 ms.author: mas
 author: MarkSimos
-description: Get an overview of Microsoft Zero Trust implementation solutions
-ms.date: 2026-11-04T00:00:00.0000000Z
+ms.date: 2026-11-04T00:00:00Z
 ms.service: security
 ms.subservice: zero-trust
 ms.topic: concept-article
-locale: en-us
 document_id: e4ac01a4-e6a3-9f20-6cc2-af90898970d6
 document_version_independent_id: e4ac01a4-e6a3-9f20-6cc2-af90898970d6
 original_content_git_url: https://github.com/MicrosoftDocs/security-pr/blob/live/security-docs/zero-trust/implement-overview.md
 site_name: Docs
 depot_name: MSDN.security-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.security-docs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_url: ''
 asset_id: zero-trust/implement-overview
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: security-docs/zero-trust/implement-overview.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-platformId: e8aa7864-d99a-45ca-cedf-0b909dbe8bbc
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/security/blob/main/security-docs/zero-trust/implement-overview.md
 ---
 
-# Microsoft secure Zero Trust implementation solutions | Microsoft Learn
+# Microsoft secure Zero Trust implementation solutions
 
 This article provides an overview of Microsoft Zero Trust security solutions.
 

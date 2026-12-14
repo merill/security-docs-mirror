@@ -1,15 +1,17 @@
 ---
-layout: Conceptual
 title: Apply Zero Trust principles to discontinue legacy network security technology | Microsoft Learn
+description: Learn how to apply Zero Trust principles to discontinue legacy network security technology.
 canonicalUrl: https://learn.microsoft.com/en-us/security/zero-trust/azure-networking-legacy
+platformId: 5d72a35e-35f7-f42b-305e-660dc059163f
+locale: en-us
 uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 breadcrumb_path: /security/breadcrumb/toc.json
 feedback_system: Standard
 feedback_help_link_type: ''
 ms.author: duau
 author: duongau
-description: Learn how to apply Zero Trust principles to discontinue legacy network security technology.
-ms.date: 2026-11-04T00:00:00.0000000Z
+ms.date: 2026-11-04T00:00:00Z
 ms.service: security
 ms.subservice: zero-trust
 ms.reviewer: adtork, maroja, maalgeba
@@ -19,34 +21,23 @@ ms.collection:
 - msftsolution-scenario
 - zerotrust-solution
 - zerotrust-azure
-locale: en-us
 document_id: 16cc908e-4764-1429-e8a8-0a549342cc84
 document_version_independent_id: 16cc908e-4764-1429-e8a8-0a549342cc84
 original_content_git_url: https://github.com/MicrosoftDocs/security-pr/blob/live/security-docs/zero-trust/azure-networking-legacy.md
 site_name: Docs
 depot_name: MSDN.security-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.security-docs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_url: ''
 asset_id: zero-trust/azure-networking-legacy
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: security-docs/zero-trust/azure-networking-legacy.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d4cf20b3-3e54-4ed9-8b09-370a52eee81b
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9ecc2643-be13-4271-a1f4-87114737d63a
-platformId: 5d72a35e-35f7-f42b-305e-660dc059163f
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/security/blob/main/security-docs/zero-trust/azure-networking-legacy.md
 ---
 
-# Apply Zero Trust principles to discontinue legacy network security technology | Microsoft Learn
+# Apply Zero Trust principles to discontinue legacy network security technology
 
 This article provides guidance to applying the [principles of Zero Trust](zero-trust-overview) for discontinuing legacy network security technology in Azure environments. Here are the Zero Trust principles.
 

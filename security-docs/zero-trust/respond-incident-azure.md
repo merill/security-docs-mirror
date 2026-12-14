@@ -1,15 +1,17 @@
 ---
-layout: Conceptual
 title: Respond to Incidents from the Azure portal | Microsoft Learn
+description: Learn how to resolve an incident using both Microsoft Sentinel in the Azure portal and Microsoft Defender XDR, including triage, investigation, and resolution.
 canonicalUrl: https://learn.microsoft.com/en-us/security/zero-trust/respond-incident-azure
+platformId: b0408e57-3221-6e76-85ab-d9b6e3da7f70
+locale: en-us
 uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 breadcrumb_path: /security/breadcrumb/toc.json
 feedback_system: Standard
 feedback_help_link_type: ''
 ms.author: bagol
 author: batamig
-description: Learn how to resolve an incident using both Microsoft Sentinel in the Azure portal and Microsoft Defender XDR, including triage, investigation, and resolution.
-ms.date: 2025-01-26T00:00:00.0000000Z
+ms.date: 2025-01-26T00:00:00Z
 ms.service: security
 ms.subservice: zero-trust
 ms.topic: concept-article
@@ -19,34 +21,23 @@ ms.collection:
 - msftsolution-scenario
 - zerotrust-azure
 - usx-security
-locale: en-us
 document_id: 5a45370e-1790-12cd-45b4-a49231fdf3b4
 document_version_independent_id: 5a45370e-1790-12cd-45b4-a49231fdf3b4
 original_content_git_url: https://github.com/MicrosoftDocs/security-pr/blob/live/security-docs/zero-trust/respond-incident-azure.md
 site_name: Docs
 depot_name: MSDN.security-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.security-docs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_url: ''
 asset_id: zero-trust/respond-incident-azure
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: security-docs/zero-trust/respond-incident-azure.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8a94907f-2511-4271-b5ca-ec7f2e75067c
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1577a46d-8446-40bd-bfae-0578362f4d94
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bffa8e88-f633-409d-a24d-083bdbc68872
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/cdf3f22d-5420-4d59-a2bf-66d6b3d9c828
-platformId: b0408e57-3221-6e76-85ab-d9b6e3da7f70
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/security/blob/main/security-docs/zero-trust/respond-incident-azure.md
 ---
 
-# Respond to Incidents from the Azure portal | Microsoft Learn
+# Respond to Incidents from the Azure portal
 
 This article explains how to resolve security incidents using Microsoft Sentinel in the Azure portal and Microsoft Defender XDR. Learn step-by-step guidance on triage, investigation, and resolution to ensure rapid incident response.
 

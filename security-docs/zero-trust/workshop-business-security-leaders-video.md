@@ -1,46 +1,37 @@
 ---
-layout: Conceptual
 title: Microsoft security CISO workshop videos | Microsoft Learn
+description: Review the videos for the Microsoft security CISO workshop.
 canonicalUrl: https://learn.microsoft.com/en-us/security/zero-trust/workshop-business-security-leaders-video
+platformId: 91e0ee6a-459b-c259-7fbc-8a4fe14ed058
+locale: en-us
 uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 breadcrumb_path: /security/breadcrumb/toc.json
 feedback_system: Standard
 feedback_help_link_type: ''
 ms.author: mas
 author: MarkSimos
-description: Review the videos for the Microsoft security CISO workshop.
 ms.service: security
 ms.subservice: zero-trust
 ms.topic: concept-article
-ms.date: 2026-11-04T00:00:00.0000000Z
-locale: en-us
+ms.date: 2026-11-04T00:00:00Z
 document_id: c3e0b9f9-9aeb-34c0-3107-41e79dd3784b
 document_version_independent_id: c3e0b9f9-9aeb-34c0-3107-41e79dd3784b
 original_content_git_url: https://github.com/MicrosoftDocs/security-pr/blob/live/security-docs/zero-trust/workshop-business-security-leaders-video.md
 site_name: Docs
 depot_name: MSDN.security-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.security-docs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_url: ''
 asset_id: zero-trust/workshop-business-security-leaders-video
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: security-docs/zero-trust/workshop-business-security-leaders-video.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c6f99e62-1cf6-4b71-af9b-649b05f80cce
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3f56b378-07a9-4fa1-afe8-9889fdc77628
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-platformId: 91e0ee6a-459b-c259-7fbc-8a4fe14ed058
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/security/blob/main/security-docs/zero-trust/workshop-business-security-leaders-video.md
 ---
 
-# Microsoft security CISO workshop videos | Microsoft Learn
+# Microsoft security CISO workshop videos
 
 The CISO Workshop is one of our [Security Adoption Framework (SAF) workshops](workshop-business-overview) that are designed to help organizations modernize their security programs using Zero Trust strategy, security best practices, and real‑world lessons learned.
 

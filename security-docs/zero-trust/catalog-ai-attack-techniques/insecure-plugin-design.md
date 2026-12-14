@@ -1,45 +1,38 @@
 ---
-layout: Conceptual
 title: 8. Insecure Plugin Design (Tools/Plugins) | Microsoft Learn
+description: Describes how poorly designed AI plugins with excessive permissions can be exploited to perform unauthorized actions without user confirmation.
 canonicalUrl: https://learn.microsoft.com/en-us/security/zero-trust/catalog-ai-attack-techniques/insecure-plugin-design
+platformId: 7e689f0c-a9e7-d54d-5004-bab1bf354488
+locale: en-us
 uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 breadcrumb_path: /security/breadcrumb/toc.json
 feedback_system: Standard
 feedback_help_link_type: ''
 ms.author: ridive
 author: richarddiver-ms
-description: Describes how poorly designed AI plugins with excessive permissions can be exploited to perform unauthorized actions without user confirmation.
-ms.date: 2026-07-28T00:00:00.0000000Z
+ms.date: 2026-07-28T00:00:00Z
 ms.custom: msecd-doc-authoring-1012
 ms.topic: concept-article
 ms.service: security
 ms.subservice: zero-trust
-locale: en-us
 document_id: 78d73470-d333-8184-3826-e8b396642bba
 document_version_independent_id: 78d73470-d333-8184-3826-e8b396642bba
 original_content_git_url: https://github.com/MicrosoftDocs/security-pr/blob/live/security-docs/zero-trust/catalog-ai-attack-techniques/insecure-plugin-design.md
 site_name: Docs
 depot_name: MSDN.security-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.security-docs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_url: ''
 asset_id: zero-trust/catalog-ai-attack-techniques/insecure-plugin-design
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: security-docs/zero-trust/catalog-ai-attack-techniques/insecure-plugin-design.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9bdc1705-9b40-49d6-8377-caa0b71fda66
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/062d60c9-ee0f-402e-a046-b4e67c3572d6
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/686ed158-d915-41e9-9760-efa46ba88f6d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/17d3b3f6-a66e-4c69-9774-14a73c38e669
-platformId: 7e689f0c-a9e7-d54d-5004-bab1bf354488
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/security/blob/main/security-docs/zero-trust/catalog-ai-attack-techniques/insecure-plugin-design.md
 ---
 
-# 8. Insecure Plugin Design (Tools/Plugins) | Microsoft Learn
+# 8. Insecure Plugin Design (Tools/Plugins)
 
 In 2023, researchers discovered **vulnerabilities in some early ChatGPT plugins** that bad actors could exploit without user intervention. In one case, a malicious website leveraged ChatGPT’s **“Chat With Code” plugin (which connects to GitHub)** along with a web-browsing plugin. By simply having a user’s AI assistant visit the site, hidden prompts caused the AI to invoke the GitHub plugin and **leak private repository data and even change repository permissions**. The plugins allowed these actions without verifying with the user, essentially acting with excessive permissions. This vulnerability demonstrated how a poorly designed plugin (with OAuth but insufficient confirmation steps) could be misused to perform privileged operations.
 

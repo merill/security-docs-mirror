@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: CISA Zero Trust Maturity Model for the devices pillar | Microsoft Learn
+description: For the device pillar, enable Zero Trust capabilities with integrated security tools for a secure and resilient cybersecurity framework.
 canonicalUrl: https://learn.microsoft.com/en-us/security/zero-trust/cisa-zero-trust-maturity-model-devices
+platformId: 28612634-012f-6483-1311-f38eb272b1de
+locale: en-us
 uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 breadcrumb_path: /security/breadcrumb/toc.json
 feedback_system: Standard
 feedback_help_link_type: ''
 ms.author: jricketts
 author: jricketts
-description: For the device pillar, enable Zero Trust capabilities with integrated security tools for a secure and resilient cybersecurity framework.
 ms.service: security
 ms.topic: concept-article
-ms.date: 2026-11-04T00:00:00.0000000Z
+ms.date: 2026-11-04T00:00:00Z
 ms.subservice: zero-trust
 manager: martinco
 ms.reviewer: kbrewer
-locale: en-us
 document_id: 39bf9837-e741-08d1-7654-0480560db468
 document_version_independent_id: 39bf9837-e741-08d1-7654-0480560db468
 original_content_git_url: https://github.com/MicrosoftDocs/security-pr/blob/live/security-docs/zero-trust/cisa-zero-trust-maturity-model-devices.md
 site_name: Docs
 depot_name: MSDN.security-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.security-docs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_url: ''
 asset_id: zero-trust/cisa-zero-trust-maturity-model-devices
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: security-docs/zero-trust/cisa-zero-trust-maturity-model-devices.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-platformId: 28612634-012f-6483-1311-f38eb272b1de
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/security/blob/main/security-docs/zero-trust/cisa-zero-trust-maturity-model-devices.md
 ---
 
-# CISA Zero Trust Maturity Model for the devices pillar | Microsoft Learn
+# CISA Zero Trust Maturity Model for the devices pillar
 
 This section has Microsoft guidance and recommendations for the [CISA Zero Trust Maturity Model](https://www.cisa.gov/zero-trust-maturity-model) in the devices pillar.
 

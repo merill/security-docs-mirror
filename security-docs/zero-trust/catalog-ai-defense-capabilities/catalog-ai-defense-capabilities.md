@@ -1,47 +1,38 @@
 ---
-layout: Conceptual
 title: AI Defense Capabilities for Enterprise AI Security | Microsoft Learn
+description: A framework-aligned guide to the defensive capabilities enterprises need to mitigate AI attack techniques and adopt AI securely
 canonicalUrl: https://learn.microsoft.com/en-us/security/zero-trust/catalog-ai-defense-capabilities/catalog-ai-defense-capabilities
+platformId: 17212888-1f92-6c74-1804-cd20caea305b
+locale: en-us
 uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 breadcrumb_path: /security/breadcrumb/toc.json
 feedback_system: Standard
 feedback_help_link_type: ''
 ms.author: ridive
 author: richarddiver-ms
-description: A framework-aligned guide to the defensive capabilities enterprises need to mitigate AI attack techniques and adopt AI securely
-ms.date: 2026-07-28T00:00:00.0000000Z
+ms.date: 2026-07-28T00:00:00Z
 ms.custom: msecd-doc-authoring-1012
 ms.topic: concept-article
 ms.service: security
 ms.subservice: zero-trust
-locale: en-us
 document_id: 7cf5da04-5782-17bd-c839-1b6911c7b8e8
 document_version_independent_id: 7cf5da04-5782-17bd-c839-1b6911c7b8e8
 original_content_git_url: https://github.com/MicrosoftDocs/security-pr/blob/live/security-docs/zero-trust/catalog-ai-defense-capabilities/catalog-ai-defense-capabilities.md
 site_name: Docs
 depot_name: MSDN.security-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.security-docs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_url: ''
 asset_id: zero-trust/catalog-ai-defense-capabilities/catalog-ai-defense-capabilities
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: security-docs/zero-trust/catalog-ai-defense-capabilities/catalog-ai-defense-capabilities.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/a3955c7b-f5ee-420d-aff5-d7119738f38b
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/062d60c9-ee0f-402e-a046-b4e67c3572d6
-- https://authoring-docs-microsoft.poolparty.biz/devrel/07bb3e10-d135-43ff-bc8b-360497cb39fa
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b31948f4-2f38-404b-ac93-c3c8c5b3ae33
-- https://authoring-docs-microsoft.poolparty.biz/devrel/17d3b3f6-a66e-4c69-9774-14a73c38e669
-- https://authoring-docs-microsoft.poolparty.biz/devrel/12e559b9-eaf6-4aee-9af7-62334e15f863
-platformId: 17212888-1f92-6c74-1804-cd20caea305b
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/security/blob/main/security-docs/zero-trust/catalog-ai-defense-capabilities/catalog-ai-defense-capabilities.md
 ---
 
-# AI Defense Capabilities for Enterprise AI Security | Microsoft Learn
+# AI Defense Capabilities for Enterprise AI Security
 
 Where the [Catalog of AI Attack Techniques](https://aka.ms/CAAT) sets out how enterprise AI systems are attacked, this companion sets out how they are defended. The defensive capabilities here are derived from the catalog’s scenario controls, technology references, and defensive mitigations, then normalized against [MITRE ATLAS](https://atlas.mitre.org), the [OWASP Top 10 for LLM Applications](https://owasp.org/www-project-top-10-for-large-language-model-applications/) (2025), and the [NIST AI Risk Management Framework](https://www.nist.gov/itl/ai-risk-management-framework) and Generative AI Profile.
 

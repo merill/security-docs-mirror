@@ -1,42 +1,37 @@
 ---
-layout: Conceptual
 title: Secure AI with Zero Trust | Microsoft Learn
+description: Learn how to secure AI systems and agents with Zero Trust principles in the Microsoft Security Adoption Framework (SAF).
 canonicalUrl: https://learn.microsoft.com/en-us/security/saf/technologies/ai/overview
+platformId: 15245f0b-c33e-9a8e-e09a-184d47ca5b8f
+locale: en-us
 uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 breadcrumb_path: /security/breadcrumb/toc.json
 feedback_system: Standard
 feedback_help_link_type: ''
 ms.author: mas
 author: MarkSimos
-description: Learn how to secure AI systems and agents with Zero Trust principles in the Microsoft Security Adoption Framework (SAF).
-ms.date: 2026-11-04T00:00:00.0000000Z
+ms.date: 2026-11-04T00:00:00Z
 ms.service: security
 ms.subservice: zero-trust
 ms.topic: concept-article
-locale: en-us
 document_id: b7b000e8-9a7f-fd0f-e9a0-c9222e929b4a
 document_version_independent_id: b7b000e8-9a7f-fd0f-e9a0-c9222e929b4a
 original_content_git_url: https://github.com/MicrosoftDocs/security-pr/blob/live/security-docs/saf/technologies/ai/overview.md
 site_name: Docs
 depot_name: MSDN.security-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../../zero-trust/toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.security-docs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_url: ''
 asset_id: saf/technologies/ai/overview
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: security-docs/saf/technologies/ai/overview.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-platformId: 15245f0b-c33e-9a8e-e09a-184d47ca5b8f
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/security/blob/main/security-docs/saf/technologies/ai/overview.md
 ---
 
-# Secure AI with Zero Trust | Microsoft Learn
+# Secure AI with Zero Trust
 
 AI systems are now part of the core enterprise technology estate, including AI applications, agents, models, and the data and services they use. As organizations adopt AI, these systems introduce new access paths, dependencies, and risk conditions that must be governed as part of end-to-end security architecture.
 

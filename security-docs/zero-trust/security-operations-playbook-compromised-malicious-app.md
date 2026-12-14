@@ -1,14 +1,16 @@
 ---
-layout: Conceptual
 title: Compromised and malicious applications investigation | Microsoft Learn
+description: Learn how to investigate if one or more applications in a customer tenant are compromised.
 canonicalUrl: https://learn.microsoft.com/en-us/security/zero-trust/security-operations-playbook-compromised-malicious-app
+platformId: 76f215ce-ead3-5d5e-24c1-b3cb8812ec22
+locale: en-us
 uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 breadcrumb_path: /security/breadcrumb/toc.json
 feedback_system: Standard
 feedback_help_link_type: ''
 ms.author: mas
 author: MarkSimos
-description: Learn how to investigate if one or more applications in a customer tenant are compromised.
 keywords: compromise, malicious, applications, investigation, attack, microsoft threat protection, microsoft 365, search, query, telemetry, security events, antivirus, firewall, incident response, playbook, guidance, Microsoft Defender XDR
 search.product: DART
 ms.service: security
@@ -17,43 +19,31 @@ ms.mktglfcycl: deploy
 ms.sitesec: library
 ms.pagetype: security
 manager: CelesteDG
-ms.date: 2026-11-04T00:00:00.0000000Z
-ms.collection:
-- msftsolution-secops
+ms.date: 2026-11-04T00:00:00Z
+ms.collection: msftsolution-secops
 ms.topic: how-to
 ms.custom:
 - cxdef-zt-ransomware
 - has-azure-ad-ps-ref
 - azure-ad-ref-level-one-done
 - sfi-image-nochange
-locale: en-us
 document_id: b26f8e7f-0193-2f76-f5b4-a4389c76f2b9
 document_version_independent_id: b26f8e7f-0193-2f76-f5b4-a4389c76f2b9
 original_content_git_url: https://github.com/MicrosoftDocs/security-pr/blob/live/security-docs/zero-trust/security-operations-playbook-compromised-malicious-app.md
 site_name: Docs
 depot_name: MSDN.security-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.security-docs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_url: ''
 asset_id: zero-trust/security-operations-playbook-compromised-malicious-app
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: security-docs/zero-trust/security-operations-playbook-compromised-malicious-app.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5fc61396-d075-4560-aece-fdbda73d243f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://authoring-docs-microsoft.poolparty.biz/devrel/ad9437c1-8cda-4537-ad69-b4b263652e13
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-platformId: 76f215ce-ead3-5d5e-24c1-b3cb8812ec22
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/security/blob/main/security-docs/zero-trust/security-operations-playbook-compromised-malicious-app.md
 ---
 
-# Compromised and malicious applications investigation | Microsoft Learn
+# Compromised and malicious applications investigation
 
 This article provides guidance on identifying and investigating malicious attacks on one or more applications in a customer tenant. The step-by-step instructions help you take the required remedial action to protect information and minimize further risks.
 
@@ -365,7 +355,9 @@ if ($servicePrincipal) {
 } else {
    # Service principal does not yet exist, create it and disable it at the same time
    
-   $ServicePrincipalID=@{"AppId" = $appId"accountEnabled" = "false"
+   $ServicePrincipalID=@{
+	"AppId" = $appId
+	"accountEnabled" = "false"
    }
    
    $servicePrincipal = New-MgServicePrincipal -BodyParameter $ServicePrincipalId

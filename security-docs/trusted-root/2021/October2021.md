@@ -1,40 +1,36 @@
 ---
-layout: Conceptual
 title: October 2021 Deployment Notice - Microsoft Trusted Root Program | Microsoft Learn
+description: This document provides details about the changes made in October 2021 to the root store.
 canonicalUrl: https://learn.microsoft.com/en-us/security/trusted-root/2021/october2021
+platformId: 664d00ec-e0d3-0778-0280-b70d1070b485
+locale: en-us
 uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 breadcrumb_path: /security/breadcrumb/toc.json
 feedback_system: Standard
 feedback_help_link_type: ''
 ms.author: hasokol
 author: hasokol-ms
-description: This document provides details about the changes made in October 2021 to the root store.
-ms.date: 2022-06-03T00:00:00.0000000Z
+ms.date: 2022-06-03T00:00:00Z
 ms.service: security
 ms.topic: release-notes
-locale: en-us
 document_id: 128d5fbf-0fa2-0d8e-3abc-3a9c6185d2bb
 document_version_independent_id: 128d5fbf-0fa2-0d8e-3abc-3a9c6185d2bb
 original_content_git_url: https://github.com/MicrosoftDocs/security-pr/blob/live/security-docs/trusted-root/2021/October2021.md
 site_name: Docs
 depot_name: MSDN.security-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.security-docs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_url: ''
 asset_id: trusted-root/2021/october2021
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: security-docs/trusted-root/2021/October2021.md
-cmProducts: []
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ecbec206-b3b2-4795-8a5b-73d4d69cc0bc
-platformId: 664d00ec-e0d3-0778-0280-b70d1070b485
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/security/blob/main/security-docs/trusted-root/2021/October2021.md
 ---
 
-# October 2021 Deployment Notice - Microsoft Trusted Root Program | Microsoft Learn
+# October 2021 Deployment Notice - Microsoft Trusted Root Program
 
 On Tuesday, October 26, 2021, Microsoft released an update to the Microsoft Trusted Root Certificate Program.
 

@@ -1,45 +1,36 @@
 ---
-layout: Conceptual
 title: GSP Program Overview | Microsoft Learn
+description: This document provides an overview of the Government Security Program.
 canonicalUrl: https://learn.microsoft.com/en-us/security/engineering/programoverview
+platformId: 672f44c2-349a-9729-b4c5-20c9d73bd660
+locale: en-us
 uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 breadcrumb_path: /security/breadcrumb/toc.json
 feedback_system: Standard
 feedback_help_link_type: ''
 ms.author: xili13
 author: laramillermsft
-description: This document provides an overview of the Government Security Program.
-ms.date: 2023-06-09T00:00:00.0000000Z
+ms.date: 2023-06-09T00:00:00Z
 ms.service: security
 ms.topic: overview
-locale: en-us
 document_id: b433ee18-fb98-5bf5-da34-2e5282560888
 document_version_independent_id: b433ee18-fb98-5bf5-da34-2e5282560888
 original_content_git_url: https://github.com/MicrosoftDocs/security-pr/blob/live/security-docs/engineering/ProgramOverview.md
 site_name: Docs
 depot_name: MSDN.security-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.security-docs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_url: ''
 asset_id: engineering/programoverview
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: security-docs/engineering/ProgramOverview.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://authoring-docs-microsoft.poolparty.biz/devrel/486161dc-fa28-4625-9b1c-1a21d690bc8d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5dd28c86-729c-4723-ab5a-57e26fcec2a8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: 672f44c2-349a-9729-b4c5-20c9d73bd660
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/security/blob/main/security-docs/engineering/ProgramOverview.md
 ---
 
-# GSP Program Overview | Microsoft Learn
+# GSP Program Overview
 
 ## Our commitment to trust and transparency
 

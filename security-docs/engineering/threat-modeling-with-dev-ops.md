@@ -1,41 +1,36 @@
 ---
-layout: Conceptual
 title: Integrating threat modeling with DevOps | Microsoft Learn
+description: Reflections on how it is possible to adopt threat modeling more effectively and efficiently, integrating it with modern DevOps methodologies and tools, and focusing on the value provided to all the various actors involved with the Software Development Lifecycle.
 canonicalUrl: https://learn.microsoft.com/en-us/security/engineering/threat-modeling-with-dev-ops
+platformId: 69780f74-f43f-9d35-d5bc-157490521cad
+locale: en-us
 uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 breadcrumb_path: /security/breadcrumb/toc.json
 feedback_system: Standard
 feedback_help_link_type: ''
 ms.author: simonec
 author: simonec73
-description: Reflections on how it is possible to adopt threat modeling more effectively and efficiently, integrating it with modern DevOps methodologies and tools, and focusing on the value provided to all the various actors involved with the Software Development Lifecycle.
-ms.date: 2022-11-07T00:00:00.0000000Z
+ms.date: 2022-11-07T00:00:00Z
 ms.service: security
 ms.topic: concept-article
-locale: en-us
 document_id: 0cc05c77-b613-0050-1354-003a64a13a2b
 document_version_independent_id: 0cc05c77-b613-0050-1354-003a64a13a2b
 original_content_git_url: https://github.com/MicrosoftDocs/security-pr/blob/live/security-docs/engineering/threat-modeling-with-dev-ops.md
 site_name: Docs
 depot_name: MSDN.security-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.security-docs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_url: ''
 asset_id: engineering/threat-modeling-with-dev-ops
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: security-docs/engineering/threat-modeling-with-dev-ops.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 69780f74-f43f-9d35-d5bc-157490521cad
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/security/blob/main/security-docs/engineering/threat-modeling-with-dev-ops.md
 ---
 
-# Integrating threat modeling with DevOps | Microsoft Learn
+# Integrating threat modeling with DevOps
 
 This post is authored by Simone Curzi, Anthony Nevico, Jonathan Davis, Rafael Pazos Rodriguez, and Ben Hanson
 

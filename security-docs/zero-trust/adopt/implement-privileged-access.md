@@ -1,43 +1,38 @@
 ---
-layout: Conceptual
 title: Implement a privileged access architecture | Microsoft Learn
+description: Learn how to deploy a privileged access architecture
 canonicalUrl: https://learn.microsoft.com/en-us/security/zero-trust/adopt/implement-privileged-access
+platformId: 1a55295e-a747-03a1-8023-a2b7149a9be1
+locale: en-us
 uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 breadcrumb_path: /security/breadcrumb/toc.json
 feedback_system: Standard
 feedback_help_link_type: ''
 ms.author: raynew
 author: rayne-wiselman
-description: Learn how to deploy a privileged access architecture
-ms.date: 2026-11-05T00:00:00.0000000Z
+ms.date: 2026-11-05T00:00:00Z
 ms.service: security
 ms.subservice: zero-trust
 ms.topic: concept-article
 ms.custom: sfi-image-nochange
-locale: en-us
 document_id: 6398ee14-1f88-e05a-c7bc-2522b00bbe2c
 document_version_independent_id: 6398ee14-1f88-e05a-c7bc-2522b00bbe2c
 original_content_git_url: https://github.com/MicrosoftDocs/security-pr/blob/live/security-docs/zero-trust/adopt/implement-privileged-access.md
 site_name: Docs
 depot_name: MSDN.security-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.security-docs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_url: ''
 asset_id: zero-trust/adopt/implement-privileged-access
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: security-docs/zero-trust/adopt/implement-privileged-access.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-platformId: 1a55295e-a747-03a1-8023-a2b7149a9be1
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/security/blob/main/security-docs/zero-trust/adopt/implement-privileged-access.md
 ---
 
-# Implement a privileged access architecture | Microsoft Learn
+# Implement a privileged access architecture
 
 This article introduces an end-to-end solution for implementing a privileged access architecture. It's aimed at security and identity planners and implementers.
 

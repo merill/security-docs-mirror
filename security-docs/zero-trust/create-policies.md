@@ -1,15 +1,17 @@
 ---
-layout: Conceptual
 title: Create Defender for Cloud Apps policies | Microsoft Learn
+description: Learn how to create Defender for Cloud Apps policies so that you can properly manage and protect important resources.
 canonicalUrl: https://learn.microsoft.com/en-us/security/zero-trust/create-policies
+platformId: e85c9f38-992f-2840-4492-5e5f914e58d2
+locale: en-us
 uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 breadcrumb_path: /security/breadcrumb/toc.json
 feedback_system: Standard
 feedback_help_link_type: ''
 ms.author: macapara
 author: mjcaparas
-description: Learn how to create Defender for Cloud Apps policies so that you can properly manage and protect important resources.
-ms.date: 2024-04-18T00:00:00.0000000Z
+ms.date: 2024-04-18T00:00:00Z
 ms.service: security
 ms.subservice: zero-trust
 ms.topic: how-to
@@ -19,32 +21,23 @@ ms.collection:
 - m365solution-zero-trust
 - zerotrust-solution
 - highpri
-locale: en-us
 document_id: be010a8b-365a-47a1-2f91-d8f2bf503901
 document_version_independent_id: be010a8b-365a-47a1-2f91-d8f2bf503901
 original_content_git_url: https://github.com/MicrosoftDocs/security-pr/blob/live/security-docs/zero-trust/create-policies.md
 site_name: Docs
 depot_name: MSDN.security-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.security-docs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_url: ''
 asset_id: zero-trust/create-policies
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: security-docs/zero-trust/create-policies.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8e3fdb08-a059-4277-98f6-c0e21e940707
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1e69816a-aaaa-474e-a36f-3ec7790fadc3
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/88291526-9c74-4f87-878c-de0a82134421
-- https://authoring-docs-microsoft.poolparty.biz/devrel/ae012320-d2b3-47d8-abdc-898a64d069a9
-platformId: e85c9f38-992f-2840-4492-5e5f914e58d2
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/security/blob/main/security-docs/zero-trust/create-policies.md
 ---
 
-# Create Defender for Cloud Apps policies | Microsoft Learn
+# Create Defender for Cloud Apps policies
 
 SaaS apps play a key role in ensuring that your applications and resources are available and accessible from any device with an Internet connection. However, some apps can pose a security risk with the potential to cause significant damage to your organization if not discovered and managed. You must have visibility into the apps that are being used in your organization so that you can protect your sensitive data and resources.
 

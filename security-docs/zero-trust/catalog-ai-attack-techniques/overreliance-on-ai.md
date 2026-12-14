@@ -1,43 +1,38 @@
 ---
-layout: Conceptual
 title: 10. Overreliance on AI (Misuse & Human Factor) | Microsoft Learn
+description: Covers the risks of trusting AI output without verification, including fabricated citations and misinformation, and the human oversight needed to mitigate them.
 canonicalUrl: https://learn.microsoft.com/en-us/security/zero-trust/catalog-ai-attack-techniques/overreliance-on-ai
+platformId: fa1af7b1-5e11-923d-01f1-7e6635bcf3a8
+locale: en-us
 uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 breadcrumb_path: /security/breadcrumb/toc.json
 feedback_system: Standard
 feedback_help_link_type: ''
 ms.author: ridive
 author: richarddiver-ms
-description: Covers the risks of trusting AI output without verification, including fabricated citations and misinformation, and the human oversight needed to mitigate them.
-ms.date: 2026-07-28T00:00:00.0000000Z
+ms.date: 2026-07-28T00:00:00Z
 ms.custom: msecd-doc-authoring-1012
 ms.topic: concept-article
 ms.service: security
 ms.subservice: zero-trust
-locale: en-us
 document_id: 23eb2a44-658a-c8c1-f473-23c0bb1fa3b5
 document_version_independent_id: 23eb2a44-658a-c8c1-f473-23c0bb1fa3b5
 original_content_git_url: https://github.com/MicrosoftDocs/security-pr/blob/live/security-docs/zero-trust/catalog-ai-attack-techniques/overreliance-on-ai.md
 site_name: Docs
 depot_name: MSDN.security-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.security-docs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_url: ''
 asset_id: zero-trust/catalog-ai-attack-techniques/overreliance-on-ai
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: security-docs/zero-trust/catalog-ai-attack-techniques/overreliance-on-ai.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/0850fefd-e402-4507-ae98-46cfdfc2e16c
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6ecf98a5-97c7-4249-b209-a9d9e42633a0
-platformId: fa1af7b1-5e11-923d-01f1-7e6635bcf3a8
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/security/blob/main/security-docs/zero-trust/catalog-ai-attack-techniques/overreliance-on-ai.md
 ---
 
-# 10. Overreliance on AI (Misuse & Human Factor) | Microsoft Learn
+# 10. Overreliance on AI (Misuse & Human Factor)
 
 *Perhaps the best cautionary tale for overreliance is the now-famous legal case of the “fake precedent”.* In mid-2023, lawyers in New York submitted a legal brief that was drafted by ChatGPT – and **the AI had completely fabricated court case citations and quotes**. The lawyers hadn’t checked the AI’s work, and the cited cases didn’t exist. A federal judge sanctioned the attorneys for submitting false information, noting they “abandoned their responsibilities” by trusting an AI without verification.
 

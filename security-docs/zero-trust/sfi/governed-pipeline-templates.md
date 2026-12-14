@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: Govern CI/CD Pipeline Templates in Azure DevOps | Microsoft Learn
+description: Learn how governed Azure DevOps pipeline templates standardize security checks, automate compliance, and support centrally managed CI/CD workflows.
 canonicalUrl: https://learn.microsoft.com/en-us/security/zero-trust/sfi/governed-pipeline-templates
+platformId: c636fafe-8605-d970-3626-55b8c0bdb7ff
+locale: en-us
 uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 breadcrumb_path: /security/breadcrumb/toc.json
 feedback_system: Standard
 feedback_help_link_type: ''
 ms.author: raynew
 author: rayne-wiselman
-description: Learn how governed Azure DevOps pipeline templates standardize security checks, automate compliance, and support centrally managed CI/CD workflows.
 ms.service: security
 ms.subservice: zero-trust
 ms.topic: concept-article
-ms.date: 2026-11-04T00:00:00.0000000Z
+ms.date: 2026-11-04T00:00:00Z
 ms.custom: msecd-doc-authoring-1028
 ai-usage: ai-assisted
-locale: en-us
 document_id: f796dbd7-a29f-8206-9161-9a8026d980ec
 document_version_independent_id: f796dbd7-a29f-8206-9161-9a8026d980ec
 original_content_git_url: https://github.com/MicrosoftDocs/security-pr/blob/live/security-docs/zero-trust/sfi/governed-pipeline-templates.md
 site_name: Docs
 depot_name: MSDN.security-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.security-docs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_url: ''
 asset_id: zero-trust/sfi/governed-pipeline-templates
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: security-docs/zero-trust/sfi/governed-pipeline-templates.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5bd2b3fa-c186-4b92-a3c8-09f22a249d37
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/7eba7926-b7b2-4a7a-bf89-e6ac53b3e7f6
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: c636fafe-8605-d970-3626-55b8c0bdb7ff
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/security/blob/main/security-docs/zero-trust/sfi/governed-pipeline-templates.md
 ---
 
-# Govern CI/CD Pipeline Templates in Azure DevOps | Microsoft Learn
+# Govern CI/CD Pipeline Templates in Azure DevOps
 
 **Pillar name: Protect engineering systems**
 

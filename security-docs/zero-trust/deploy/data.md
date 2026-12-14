@@ -1,44 +1,38 @@
 ---
-layout: Conceptual
 title: Secure data with Zero Trust | Microsoft Learn
+description: Protecting data is one of the primary responsibilities of security and compliance teams. To ensure protection and that data access is restricted to authorized users, data should be inventoried, classified, labeled, and, where appropriate, encrypted.
 canonicalUrl: https://learn.microsoft.com/en-us/security/zero-trust/deploy/data
+platformId: fd261790-6583-8473-f5a8-78d81bbf0112
+locale: en-us
 uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 breadcrumb_path: /security/breadcrumb/toc.json
 feedback_system: Standard
 feedback_help_link_type: ''
 ms.author: cabailey
 author: cabailey
-description: Protecting data is one of the primary responsibilities of security and compliance teams. To ensure protection and that data access is restricted to authorized users, data should be inventoried, classified, labeled, and, where appropriate, encrypted.
-ms.date: 2026-11-04T00:00:00.0000000Z
+ms.date: 2026-11-04T00:00:00Z
 ms.service: security
 ms.subservice: zero-trust
 ms.topic: best-practice
-ms.collection:
-- zerotrust-pillar
-locale: en-us
+ms.collection: zerotrust-pillar
 document_id: 79343709-0480-e6d0-bf6f-71d36cd24eb3
 document_version_independent_id: 05216694-6a9c-6971-419f-ec134a954e58
 original_content_git_url: https://github.com/MicrosoftDocs/security-pr/blob/live/security-docs/zero-trust/deploy/data.md
 site_name: Docs
 depot_name: MSDN.security-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.security-docs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_url: ''
 asset_id: zero-trust/deploy/data
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: security-docs/zero-trust/deploy/data.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-platformId: fd261790-6583-8473-f5a8-78d81bbf0112
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/security/blob/main/security-docs/zero-trust/deploy/data.md
 ---
 
-# Secure data with Zero Trust | Microsoft Learn
+# Secure data with Zero Trust
 
 ![](../media/icon-data-medium.png)
 

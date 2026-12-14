@@ -1,44 +1,37 @@
 ---
-layout: Conceptual
 title: Defend with agents using SAF | Microsoft Learn
+description: Translate the defend with agents theme into durable security operations outcomes and use SAF and Microsoft guidance to implement governed, AI-assisted defense.
 canonicalUrl: https://learn.microsoft.com/en-us/security/saf/scenarios/ai-security/agent-assisted-defense
+platformId: 0595d25a-ced8-cd10-1078-63e67a5a5f5f
+locale: en-us
 uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 breadcrumb_path: /security/breadcrumb/toc.json
 feedback_system: Standard
 feedback_help_link_type: ''
 ms.author: mas
 author: MarkSimos
-description: Translate the defend with agents theme into durable security operations outcomes and use SAF and Microsoft guidance to implement governed, AI-assisted defense.
-ms.date: 2026-11-08T00:00:00.0000000Z
+ms.date: 2026-11-08T00:00:00Z
 ms.service: security
 ms.subservice: zero-trust
 ms.topic: concept-article
-locale: en-us
 document_id: 89c4f951-2f63-9e18-4e45-920bf39b8206
 document_version_independent_id: 89c4f951-2f63-9e18-4e45-920bf39b8206
 original_content_git_url: https://github.com/MicrosoftDocs/security-pr/blob/live/security-docs/saf/scenarios/ai-security/agent-assisted-defense.md
 site_name: Docs
 depot_name: MSDN.security-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../../zero-trust/toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.security-docs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_url: ''
 asset_id: saf/scenarios/ai-security/agent-assisted-defense
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: security-docs/saf/scenarios/ai-security/agent-assisted-defense.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43093068-2dda-408b-b3fe-dfd705c84f78
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/e453d60d-ba7e-43bc-8028-ec38e6b62512
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 0595d25a-ced8-cd10-1078-63e67a5a5f5f
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/security/blob/main/security-docs/saf/scenarios/ai-security/agent-assisted-defense.md
 ---
 
-# Defend with agents using SAF | Microsoft Learn
+# Defend with agents using SAF
 
 **Defend with agents** is a current AI security transformation theme. The name can evolve, but the underlying objective is durable: increase the speed, reach, consistency, and quality of security operations without surrendering accountability or high-impact decisions to ungoverned automation.
 

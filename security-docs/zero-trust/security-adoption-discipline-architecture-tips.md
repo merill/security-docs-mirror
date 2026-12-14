@@ -1,44 +1,37 @@
 ---
-layout: Conceptual
 title: Foundational security laws | Microsoft Learn
+description: Use these foundational laws to make informed risk and security decisions across SAF.
 canonicalUrl: https://learn.microsoft.com/en-us/security/zero-trust/security-adoption-discipline-architecture-tips
+platformId: 428c8cbf-69e6-e319-010b-f9b0a0babcd0
+locale: en-us
 uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 breadcrumb_path: /security/breadcrumb/toc.json
 feedback_system: Standard
 feedback_help_link_type: ''
 ms.author: raynew
 author: rayne-wiselman
-description: Use these foundational laws to make informed risk and security decisions across SAF.
-ms.date: 2026-11-04T00:00:00.0000000Z
+ms.date: 2026-11-04T00:00:00Z
 ms.service: security
 ms.subservice: zero-trust
 ms.topic: concept-article
-locale: en-us
 document_id: 025879f0-5b2f-9590-804c-d1c92842daaa
 document_version_independent_id: 025879f0-5b2f-9590-804c-d1c92842daaa
 original_content_git_url: https://github.com/MicrosoftDocs/security-pr/blob/live/security-docs/zero-trust/security-adoption-discipline-architecture-tips.md
 site_name: Docs
 depot_name: MSDN.security-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.security-docs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_url: ''
 asset_id: zero-trust/security-adoption-discipline-architecture-tips
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: security-docs/zero-trust/security-adoption-discipline-architecture-tips.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 428c8cbf-69e6-e319-010b-f9b0a0babcd0
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/security/blob/main/security-docs/zero-trust/security-adoption-discipline-architecture-tips.md
 ---
 
-# Foundational security laws | Microsoft Learn
+# Foundational security laws
 
 This article provides 10 immutable laws of security and 10 laws of cybersecurity risk that capture durable realities about security controls, attackers, people, process, and technology.
 

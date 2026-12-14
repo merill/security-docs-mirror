@@ -1,42 +1,37 @@
 ---
-layout: Conceptual
 title: Learn about the Microsoft business planning SecOps workshop | Microsoft Learn
+description: Learn how the Microsoft SecOps business planning workshop can help you on your journey to modernize security operations.
 canonicalUrl: https://learn.microsoft.com/en-us/security/zero-trust/workshop-business-security-operations
+platformId: 32a6228e-6daa-dc04-1c12-a5eb0bfa97db
+locale: en-us
 uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 breadcrumb_path: /security/breadcrumb/toc.json
 feedback_system: Standard
 feedback_help_link_type: ''
 ms.author: raynew
 author: rayne-wiselman
-description: Learn how the Microsoft SecOps business planning workshop can help you on your journey to modernize security operations.
-ms.date: 2026-11-04T00:00:00.0000000Z
+ms.date: 2026-11-04T00:00:00Z
 ms.service: security
 ms.subservice: zero-trust
 ms.topic: concept-article
-locale: en-us
 document_id: c19ea502-7ab3-d41a-d109-e9c358615b97
 document_version_independent_id: c19ea502-7ab3-d41a-d109-e9c358615b97
 original_content_git_url: https://github.com/MicrosoftDocs/security-pr/blob/live/security-docs/zero-trust/workshop-business-security-operations.md
 site_name: Docs
 depot_name: MSDN.security-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.security-docs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_url: ''
 asset_id: zero-trust/workshop-business-security-operations
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: security-docs/zero-trust/workshop-business-security-operations.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 32a6228e-6daa-dc04-1c12-a5eb0bfa97db
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/security/blob/main/security-docs/zero-trust/workshop-business-security-operations.md
 ---
 
-# Learn about the Microsoft business planning SecOps workshop | Microsoft Learn
+# Learn about the Microsoft business planning SecOps workshop
 
 This article is for any role involved in Security Operations (SecOps) modernization.
 

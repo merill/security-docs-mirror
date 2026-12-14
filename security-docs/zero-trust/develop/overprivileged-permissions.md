@@ -1,49 +1,39 @@
 ---
-layout: Conceptual
 title: Reduce overprivileged permissions and apps | Microsoft Learn
+description: Learn why applications shouldn't request more permissions than they need (overprivileged) and how to limit privilege to manage access and improve security.
 canonicalUrl: https://learn.microsoft.com/en-us/security/zero-trust/develop/overprivileged-permissions
+platformId: eaf5ba06-547a-600a-8fda-3e9a2f073011
+locale: en-us
 uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 breadcrumb_path: /security/breadcrumb/toc.json
 feedback_system: Standard
 feedback_help_link_type: ''
 ms.author: jricketts
 author: janicericketts
-description: Learn why applications shouldn't request more permissions than they need (overprivileged) and how to limit privilege to manage access and improve security.
 ms.subservice: zero-trust
 ms.topic: best-practice
 ms.service: security
-ms.date: 2025-02-24T00:00:00.0000000Z
+ms.date: 2025-02-24T00:00:00Z
 ms.custom: template-concept
-ms.collection:
-- zerotrust-dev
-locale: en-us
+ms.collection: zerotrust-dev
 document_id: ebda1aa0-c246-6a85-83eb-dcc266ce94e4
 document_version_independent_id: ebda1aa0-c246-6a85-83eb-dcc266ce94e4
 original_content_git_url: https://github.com/MicrosoftDocs/security-pr/blob/live/security-docs/zero-trust/develop/overprivileged-permissions.md
 site_name: Docs
 depot_name: MSDN.security-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.security-docs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_url: ''
 asset_id: zero-trust/develop/overprivileged-permissions
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: security-docs/zero-trust/develop/overprivileged-permissions.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5fc61396-d075-4560-aece-fdbda73d243f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/062d60c9-ee0f-402e-a046-b4e67c3572d6
-- https://authoring-docs-microsoft.poolparty.biz/devrel/a3955c7b-f5ee-420d-aff5-d7119738f38b
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/ad9437c1-8cda-4537-ad69-b4b263652e13
-- https://authoring-docs-microsoft.poolparty.biz/devrel/17d3b3f6-a66e-4c69-9774-14a73c38e669
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b31948f4-2f38-404b-ac93-c3c8c5b3ae33
-platformId: eaf5ba06-547a-600a-8fda-3e9a2f073011
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/security/blob/main/security-docs/zero-trust/develop/overprivileged-permissions.md
 ---
 
-# Reduce overprivileged permissions and apps | Microsoft Learn
+# Reduce overprivileged permissions and apps
 
 As a developer aiming to design and implement applications that follow the [guiding principles of Zero Trust](overview), you want to [increase application security with least privilege](/en-us/entra/identity-platform/secure-least-privileged-access). It's imperative that you reduce the attack surface of your application and the effect of a security breach.
 

@@ -1,38 +1,36 @@
 ---
-layout: Conceptual
 title: August 2019 Deployment Notice for Microsoft Trusted Root Program | Microsoft Learn
+description: This document provides details about the deployment Notice for Microsoft Trusted Root Program.
 canonicalUrl: https://learn.microsoft.com/en-us/security/trusted-root/2019/august2019-2
+platformId: 72dde623-a7aa-048c-083f-a0ffde21be7d
+locale: en-us
 uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 breadcrumb_path: /security/breadcrumb/toc.json
 feedback_system: Standard
 feedback_help_link_type: ''
 ms.author: raynew
 author: rayne-wiselman
-description: This document provides details about the deployment Notice for Microsoft Trusted Root Program.
-ms.date: 2019-08-14T00:00:00.0000000Z
+ms.date: 2019-08-14T00:00:00Z
 ms.service: security
 ms.topic: release-notes
-locale: en-us
 document_id: 68a99e48-817d-e53e-a1d8-b101527ae7e5
 document_version_independent_id: 2892d786-6a17-df68-0b0c-573c840cb564
 original_content_git_url: https://github.com/MicrosoftDocs/security-pr/blob/live/security-docs/trusted-root/2019/august2019-2.md
 site_name: Docs
 depot_name: MSDN.security-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.security-docs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_url: ''
 asset_id: trusted-root/2019/august2019-2
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: security-docs/trusted-root/2019/august2019-2.md
-cmProducts: []
-platformId: 72dde623-a7aa-048c-083f-a0ffde21be7d
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/security/blob/main/security-docs/trusted-root/2019/august2019-2.md
 ---
 
-# August 2019 Deployment Notice for Microsoft Trusted Root Program | Microsoft Learn
+# August 2019 Deployment Notice for Microsoft Trusted Root Program
 
 On Wednesday, August 14th, 2019, Microsoft’s Trusted Root Certificate Program released an update to the Untrusted CTL to disallow the following intermediate certificates.
 

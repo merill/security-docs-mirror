@@ -1,38 +1,36 @@
 ---
-layout: Conceptual
 title: September 2021 Deployment Notice - Microsoft Trusted Root Program | Microsoft Learn
+description: This document provides details about the changes made in September 2021 to the root store.
 canonicalUrl: https://learn.microsoft.com/en-us/security/trusted-root/2021/september2021
+platformId: 2202ab2c-0709-7487-f472-7c704857353b
+locale: en-us
 uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 breadcrumb_path: /security/breadcrumb/toc.json
 feedback_system: Standard
 feedback_help_link_type: ''
 ms.author: hasokol
 author: hasokol-ms
-description: This document provides details about the changes made in September 2021 to the root store.
-ms.date: 2022-06-03T00:00:00.0000000Z
+ms.date: 2022-06-03T00:00:00Z
 ms.service: security
 ms.topic: release-notes
-locale: en-us
 document_id: f60c2ef9-b3c9-cf87-6cda-aafff678bb47
 document_version_independent_id: f60c2ef9-b3c9-cf87-6cda-aafff678bb47
 original_content_git_url: https://github.com/MicrosoftDocs/security-pr/blob/live/security-docs/trusted-root/2021/September2021.md
 site_name: Docs
 depot_name: MSDN.security-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.security-docs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_url: ''
 asset_id: trusted-root/2021/september2021
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: security-docs/trusted-root/2021/September2021.md
-cmProducts: []
-platformId: 2202ab2c-0709-7487-f472-7c704857353b
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/security/blob/main/security-docs/trusted-root/2021/September2021.md
 ---
 
-# September 2021 Deployment Notice - Microsoft Trusted Root Program | Microsoft Learn
+# September 2021 Deployment Notice - Microsoft Trusted Root Program
 
 On Tuesday, September 28, 2021, Microsoft released an update to the Microsoft Trusted Root Certificate Program.
 

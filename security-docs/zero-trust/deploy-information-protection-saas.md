@@ -1,15 +1,17 @@
 ---
-layout: Conceptual
 title: Deploy information protection for SaaS apps | Microsoft Learn
+description: Learn how to deploy information protection for SaaS apps to prevent inadvertent exposure of sensitive information.
 canonicalUrl: https://learn.microsoft.com/en-us/security/zero-trust/deploy-information-protection-saas
+platformId: 7027ea37-4b95-e3fc-2479-202d72621e99
+locale: en-us
 uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 breadcrumb_path: /security/breadcrumb/toc.json
 feedback_system: Standard
 feedback_help_link_type: ''
 ms.author: macapara
 author: mjcaparas
-description: Learn how to deploy information protection for SaaS apps to prevent inadvertent exposure of sensitive information.
-ms.date: 2024-04-18T00:00:00.0000000Z
+ms.date: 2024-04-18T00:00:00Z
 ms.service: security
 ms.subservice: zero-trust
 ms.topic: solution-overview
@@ -19,32 +21,23 @@ ms.collection:
 - m365solution-zero-trust
 - zerotrust-solution
 - highpri
-locale: en-us
 document_id: dbac0ab5-b9fa-7854-9e8d-e9dbbbc33d02
 document_version_independent_id: dbac0ab5-b9fa-7854-9e8d-e9dbbbc33d02
 original_content_git_url: https://github.com/MicrosoftDocs/security-pr/blob/live/security-docs/zero-trust/deploy-information-protection-saas.md
 site_name: Docs
 depot_name: MSDN.security-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.security-docs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_url: ''
 asset_id: zero-trust/deploy-information-protection-saas
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: security-docs/zero-trust/deploy-information-protection-saas.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/57eae111-0f3b-497e-be07-450fd1409dea
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8e3fdb08-a059-4277-98f6-c0e21e940707
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ac8bf8ab-8134-4c9a-9f2e-58b31575b492
-- https://authoring-docs-microsoft.poolparty.biz/devrel/88291526-9c74-4f87-878c-de0a82134421
-platformId: 7027ea37-4b95-e3fc-2479-202d72621e99
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/security/blob/main/security-docs/zero-trust/deploy-information-protection-saas.md
 ---
 
-# Deploy information protection for SaaS apps | Microsoft Learn
+# Deploy information protection for SaaS apps
 
 While protecting access to apps and session activities are important, the data that SaaS apps contain may be one of the most critical resources to protect. Deploying information protection for SaaS apps is a key step in preventing inadvertent or malicious exposure of sensitive information.
 

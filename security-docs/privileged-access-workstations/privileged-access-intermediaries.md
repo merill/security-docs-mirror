@@ -1,47 +1,38 @@
 ---
-layout: Conceptual
 title: Securing privileged access intermediaries - Privileged access | Microsoft Learn
+description: Securing intermediaries is only one part of the privileged access story.
 canonicalUrl: https://learn.microsoft.com/en-us/security/privileged-access-workstations/privileged-access-intermediaries
+platformId: 84ed0acb-cbe2-946e-a7eb-eee8ede977da
+locale: en-us
 uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 breadcrumb_path: /security/breadcrumb/toc.json
 feedback_system: None
 feedback_help_link_type: ''
 ms.author: raynew
 author: rayne-wiselman
-description: Securing intermediaries is only one part of the privileged access story.
 ms.service: security
 ms.subservice: privileged-access
 ms.topic: concept-article
-ms.date: 2020-12-15T00:00:00.0000000Z
+ms.date: 2020-12-15T00:00:00Z
 ms.reviewer: mas
-locale: en-us
 document_id: 6a11309a-e185-6c65-599d-132e83a15d5d
 document_version_independent_id: 6a11309a-e185-6c65-599d-132e83a15d5d
 original_content_git_url: https://github.com/MicrosoftDocs/security-pr/blob/live/security-docs/privileged-access-workstations/privileged-access-intermediaries.md
 site_name: Docs
 depot_name: MSDN.security-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.security-docs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_url: ''
 asset_id: privileged-access-workstations/privileged-access-intermediaries
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: security-docs/privileged-access-workstations/privileged-access-intermediaries.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/07bb3e10-d135-43ff-bc8b-360497cb39fa
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://authoring-docs-microsoft.poolparty.biz/devrel/12e559b9-eaf6-4aee-9af7-62334e15f863
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-platformId: 84ed0acb-cbe2-946e-a7eb-eee8ede977da
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/security/blob/main/security-docs/privileged-access-workstations/privileged-access-intermediaries.md
 ---
 
-# Securing privileged access intermediaries - Privileged access | Microsoft Learn
+# Securing privileged access intermediaries - Privileged access
 
 Security of intermediary devices is a critical component of [securing privileged access](overview).
 

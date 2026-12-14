@@ -1,41 +1,34 @@
 ---
-layout: Landing
 title: Microsoft AI Red Team | Microsoft Learn
+description: Learn to safeguard your organization's AI with guidance and best practices from the industry leading Microsoft AI Red Team.
 canonicalUrl: https://learn.microsoft.com/en-us/security/ai-red-team/
-summary: Learn to safeguard your organization's AI with guidance and best practices from the industry leading Microsoft AI Red Team.
+platformId: 64cae567-e12b-f186-1f91-65eee173d285
+locale: en-us
 uhfHeaderId: MSDocsHeader-Security
+page_type: landing
+summary: Learn to safeguard your organization's AI with guidance and best practices from the industry leading Microsoft AI Red Team.
+schema: Landing
 breadcrumb_path: /security/breadcrumb/toc.json
 feedback_system: Standard
 feedback_help_link_type: ''
 ms.author: raynew
 author: rayne-wiselman
-description: Learn to safeguard your organization's AI with guidance and best practices from the industry leading Microsoft AI Red Team.
 ms.service: security
 ms.topic: landing-page
 ms.reviewer: nborges
-ms.date: 2025-02-27T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-02-27T00:00:00Z
 document_id: f6110fa4-4dd0-c9ae-164c-fe76fdbb5a37
 document_version_independent_id: f6110fa4-4dd0-c9ae-164c-fe76fdbb5a37
 original_content_git_url: https://github.com/MicrosoftDocs/security-pr/blob/live/security-docs/ai-red-team/index.yml
 site_name: Docs
 depot_name: MSDN.security-docs
-page_type: landing
 toc_rel: toc.json
 feedback_product_url: ''
 feedback_help_link_url: ''
 asset_id: ai-red-team/index
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: security-docs/ai-red-team/index.yml
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://authoring-docs-microsoft.poolparty.biz/devrel/a3955c7b-f5ee-420d-aff5-d7119738f38b
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b31948f4-2f38-404b-ac93-c3c8c5b3ae33
-platformId: 64cae567-e12b-f186-1f91-65eee173d285
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/security/blob/main/security-docs/ai-red-team/index.yml
 ---
 
 # Microsoft AI Red Team

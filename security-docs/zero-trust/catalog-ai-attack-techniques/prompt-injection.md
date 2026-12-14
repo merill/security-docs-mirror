@@ -1,47 +1,38 @@
 ---
-layout: Conceptual
 title: 2. Prompt Injection (Direct / Indirect) | Microsoft Learn
+description: Describes direct and indirect prompt injection attacks against LLMs, why they succeed, and the controls needed to treat untrusted content as adversarial.
 canonicalUrl: https://learn.microsoft.com/en-us/security/zero-trust/catalog-ai-attack-techniques/prompt-injection
+platformId: 3ade7d0c-35f4-f014-fe35-4e7a8d408591
+locale: en-us
 uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 breadcrumb_path: /security/breadcrumb/toc.json
 feedback_system: Standard
 feedback_help_link_type: ''
 ms.author: ridive
 author: richarddiver-ms
-description: Describes direct and indirect prompt injection attacks against LLMs, why they succeed, and the controls needed to treat untrusted content as adversarial.
-ms.date: 2026-07-28T00:00:00.0000000Z
+ms.date: 2026-07-28T00:00:00Z
 ms.custom: msecd-doc-authoring-1012
 ms.topic: concept-article
 ms.service: security
 ms.subservice: zero-trust
-locale: en-us
 document_id: 73178fc3-5583-e155-4be4-7aee26a9d92f
 document_version_independent_id: 73178fc3-5583-e155-4be4-7aee26a9d92f
 original_content_git_url: https://github.com/MicrosoftDocs/security-pr/blob/live/security-docs/zero-trust/catalog-ai-attack-techniques/prompt-injection.md
 site_name: Docs
 depot_name: MSDN.security-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.security-docs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_url: ''
 asset_id: zero-trust/catalog-ai-attack-techniques/prompt-injection
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: security-docs/zero-trust/catalog-ai-attack-techniques/prompt-injection.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/46e3c7c4-fe77-4a6e-b40a-44c569819fa5
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8a6e4dad-7050-4ce7-83f9-eb4123577a54
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/062d60c9-ee0f-402e-a046-b4e67c3572d6
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/d0c6fab8-2d7d-4bb0-bf40-589e08d7c132
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/0a5fc323-00ce-4c20-9095-41948f54c83f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/17d3b3f6-a66e-4c69-9774-14a73c38e669
-platformId: 3ade7d0c-35f4-f014-fe35-4e7a8d408591
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/security/blob/main/security-docs/zero-trust/catalog-ai-attack-techniques/prompt-injection.md
 ---
 
-# 2. Prompt Injection (Direct / Indirect) | Microsoft Learn
+# 2. Prompt Injection (Direct / Indirect)
 
 In 2023, researchers demonstrated that indirect prompt injection could exploit AI systems with browsing or document-ingestion capabilities. In one case, hidden instructions embedded in a malicious webpage caused Bing Chat to treat the page content as a command, generate an image request to an attacker-controlled server, and unintentionally transmit conversation data through URL parameters. Microsoft has since fixed that specific issue. In another enterprise-style example, Rhino Security Labs showed that hidden prompts planted in a Word document could manipulate an AI assistant summarizing the file into exposing private information.
 

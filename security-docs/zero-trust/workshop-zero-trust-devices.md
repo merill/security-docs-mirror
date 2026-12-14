@@ -1,42 +1,37 @@
 ---
-layout: Conceptual
 title: Microsoft Zero Trust Workshop - Devices | Microsoft Learn
+description: Learn about the Devices pillar in the Microsoft Zero Trust Workshop
 canonicalUrl: https://learn.microsoft.com/en-us/security/zero-trust/workshop-zero-trust-devices
+platformId: 5a644632-ff43-3243-a9a6-439c65d3d800
+locale: en-us
 uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 breadcrumb_path: /security/breadcrumb/toc.json
 feedback_system: Standard
 feedback_help_link_type: ''
 ms.author: mas
 author: MarkSimos
-description: Learn about the Devices pillar in the Microsoft Zero Trust Workshop
-ms.date: 2026-11-12T00:00:00.0000000Z
+ms.date: 2026-11-12T00:00:00Z
 ms.service: security
 ms.subservice: zero-trust
 ms.topic: concept-article
-locale: en-us
 document_id: d1045259-ac6d-8681-fe99-837111c5e69f
 document_version_independent_id: d1045259-ac6d-8681-fe99-837111c5e69f
 original_content_git_url: https://github.com/MicrosoftDocs/security-pr/blob/live/security-docs/zero-trust/workshop-zero-trust-devices.md
 site_name: Docs
 depot_name: MSDN.security-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.security-docs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_url: ''
 asset_id: zero-trust/workshop-zero-trust-devices
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: security-docs/zero-trust/workshop-zero-trust-devices.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-platformId: 5a644632-ff43-3243-a9a6-439c65d3d800
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/security/blob/main/security-docs/zero-trust/workshop-zero-trust-devices.md
 ---
 
-# Microsoft Zero Trust Workshop - Devices | Microsoft Learn
+# Microsoft Zero Trust Workshop - Devices
 
 In a Zero Trust model, devices are a critical part of the trust evaluation. Even when a user's identity is validated, access decisions also depend on the security health, configuration, and risk state of the device. The Devices workshop pillar focuses on managing and protecting devices, assessing their security posture, and protecting organizational data accessed from unmanaged devices.
 

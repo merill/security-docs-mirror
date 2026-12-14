@@ -1,42 +1,37 @@
 ---
-layout: Conceptual
 title: Avoid security antipatterns | Microsoft Learn
+description: Learn common security adoption antipatterns in the Microsoft Security Adoption Framework (SAF) and how to avoid them across disciplines.
 canonicalUrl: https://learn.microsoft.com/en-us/security/zero-trust/security-adoption-antipatterns
+platformId: 990fc81a-0789-e56d-754a-1f4dd3739c18
+locale: en-us
 uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 breadcrumb_path: /security/breadcrumb/toc.json
 feedback_system: Standard
 feedback_help_link_type: ''
 ms.author: mas
 author: MarkSimos
-description: Learn common security adoption antipatterns in the Microsoft Security Adoption Framework (SAF) and how to avoid them across disciplines.
-ms.date: 2026-11-05T00:00:00.0000000Z
+ms.date: 2026-11-05T00:00:00Z
 ms.service: security
 ms.subservice: zero-trust
 ms.topic: concept-article
-locale: en-us
 document_id: 2242bb2e-7d85-ea9c-5b88-c806920d48c8
 document_version_independent_id: 2242bb2e-7d85-ea9c-5b88-c806920d48c8
 original_content_git_url: https://github.com/MicrosoftDocs/security-pr/blob/live/security-docs/zero-trust/security-adoption-antipatterns.md
 site_name: Docs
 depot_name: MSDN.security-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.security-docs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_url: ''
 asset_id: zero-trust/security-adoption-antipatterns
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: security-docs/zero-trust/security-adoption-antipatterns.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-platformId: 990fc81a-0789-e56d-754a-1f4dd3739c18
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/security/blob/main/security-docs/zero-trust/security-adoption-antipatterns.md
 ---
 
-# Avoid security antipatterns | Microsoft Learn
+# Avoid security antipatterns
 
 Security modernization can be slowed by recurring decision patterns that introduce avoidable risk, rework, and fragmentation. In the **Microsoft Security Adoption Framework (SAF)**, these recurring patterns are treated as antipatterns and are addressed by aligning business outcomes, security disciplines, and implementation decisions.
 

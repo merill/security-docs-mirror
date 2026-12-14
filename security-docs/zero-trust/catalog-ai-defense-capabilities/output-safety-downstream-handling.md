@@ -1,47 +1,38 @@
 ---
-layout: Conceptual
 title: 7. Output Safety and Downstream Handling | Microsoft Learn
+description: A practical guide to securing enterprise AI with layered defensive controls
 canonicalUrl: https://learn.microsoft.com/en-us/security/zero-trust/catalog-ai-defense-capabilities/output-safety-downstream-handling
+platformId: 356c491d-8c3b-ed7b-d892-f42cca1c77c5
+locale: en-us
 uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 breadcrumb_path: /security/breadcrumb/toc.json
 feedback_system: Standard
 feedback_help_link_type: ''
 ms.author: ridive
 author: richarddiver-ms
-description: A practical guide to securing enterprise AI with layered defensive controls
-ms.date: 2026-07-28T00:00:00.0000000Z
+ms.date: 2026-07-28T00:00:00Z
 ms.custom: msecd-doc-authoring-1012
 ms.topic: concept-article
 ms.service: security
 ms.subservice: zero-trust
-locale: en-us
 document_id: 0e961ae9-dca5-0100-f156-71cf4fb83122
 document_version_independent_id: 0e961ae9-dca5-0100-f156-71cf4fb83122
 original_content_git_url: https://github.com/MicrosoftDocs/security-pr/blob/live/security-docs/zero-trust/catalog-ai-defense-capabilities/output-safety-downstream-handling.md
 site_name: Docs
 depot_name: MSDN.security-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.security-docs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_url: ''
 asset_id: zero-trust/catalog-ai-defense-capabilities/output-safety-downstream-handling
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: security-docs/zero-trust/catalog-ai-defense-capabilities/output-safety-downstream-handling.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43093068-2dda-408b-b3fe-dfd705c84f78
-- https://authoring-docs-microsoft.poolparty.biz/devrel/e8fdebed-2921-4997-a75a-fa863723a535
-- https://authoring-docs-microsoft.poolparty.biz/devrel/a3955c7b-f5ee-420d-aff5-d7119738f38b
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/e453d60d-ba7e-43bc-8028-ec38e6b62512
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cf1e63a8-325f-42be-b60c-d84a95a42b1f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b31948f4-2f38-404b-ac93-c3c8c5b3ae33
-platformId: 356c491d-8c3b-ed7b-d892-f42cca1c77c5
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/security/blob/main/security-docs/zero-trust/catalog-ai-defense-capabilities/output-safety-downstream-handling.md
 ---
 
-# 7. Output Safety and Downstream Handling | Microsoft Learn
+# 7. Output Safety and Downstream Handling
 
 ## What this group defends against
 

@@ -1,16 +1,18 @@
 ---
-layout: Conceptual
 title: Step 2. Enroll devices into management with Intune | Microsoft Learn
+description: Use Intune and Autopilot to enroll devices into management to ensure the apps running on them are compliant and to prevent corporate data leaks.
 canonicalUrl: https://learn.microsoft.com/en-us/security/zero-trust/manage-devices-with-intune-enroll
+platformId: b8069e58-0f5c-4b41-8748-215dd57f186e
+locale: en-us
 uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 breadcrumb_path: /security/breadcrumb/toc.json
 feedback_system: Standard
 feedback_help_link_type: ''
 ms.author: raynew
 author: rayne-wiselman
 ms.subservice: zero-trust
-ms.date: 2025-03-14T00:00:00.0000000Z
-description: Use Intune and Autopilot to enroll devices into management to ensure the apps running on them are compliant and to prevent corporate data leaks.
+ms.date: 2025-03-14T00:00:00Z
 ms.topic: how-to
 ms.service: security
 ms.localizationpriority: high
@@ -20,36 +22,25 @@ ms.collection:
 - m365solution-managedevices
 - m365solution-scenario
 - zerotrust-solution
-ms.custom: 
-keywords: 
-locale: en-us
+ms.custom: ''
+keywords: ''
 document_id: 8d9832fc-095c-5df5-851e-f610c9b96b1c
 document_version_independent_id: 8d9832fc-095c-5df5-851e-f610c9b96b1c
 original_content_git_url: https://github.com/MicrosoftDocs/security-pr/blob/live/security-docs/zero-trust/manage-devices-with-intune-enroll.md
 site_name: Docs
 depot_name: MSDN.security-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.security-docs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_url: ''
 asset_id: zero-trust/manage-devices-with-intune-enroll
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: security-docs/zero-trust/manage-devices-with-intune-enroll.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4b132a0c-342a-42eb-91ff-8159e1ed413d
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f2b71146-ce8e-46a8-9965-8aa8b3aa8235
-platformId: b8069e58-0f5c-4b41-8748-215dd57f186e
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/security/blob/main/security-docs/zero-trust/manage-devices-with-intune-enroll.md
 ---
 
-# Step 2. Enroll devices into management with Intune | Microsoft Learn
+# Step 2. Enroll devices into management with Intune
 
 There are several ways to secure the endpoint, a term often used to refer to the combined entity including devices, apps, and user identity. Security policies must be enforced consistently and reliably not only on the apps but the device itself. Enrolling the device to Microsoft Intune and registering with a cloud identity provider, such as Microsoft Entra ID, is a great start.
 

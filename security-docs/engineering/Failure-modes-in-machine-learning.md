@@ -1,41 +1,36 @@
 ---
-layout: Conceptual
 title: Failure Modes in Machine Learning | Microsoft Learn
+description: Machine Learning Threat Taxonomy
 canonicalUrl: https://learn.microsoft.com/en-us/security/engineering/failure-modes-in-machine-learning
+platformId: 6a71266e-9857-4ead-f056-8dd733909e51
+locale: en-us
 uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 breadcrumb_path: /security/breadcrumb/toc.json
 feedback_system: Standard
 feedback_help_link_type: ''
 ms.author: raynew
 author: rayne-wiselman
-description: Machine Learning Threat Taxonomy
-ms.date: 2025-03-12T00:00:00.0000000Z
+ms.date: 2025-03-12T00:00:00Z
 ms.topic: concept-article
 ms.service: security
-locale: en-us
 document_id: 29887b97-c480-bc67-f19f-667417a1d4e8
 document_version_independent_id: 29887b97-c480-bc67-f19f-667417a1d4e8
 original_content_git_url: https://github.com/MicrosoftDocs/security-pr/blob/live/security-docs/engineering/Failure-modes-in-machine-learning.md
 site_name: Docs
 depot_name: MSDN.security-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.security-docs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_url: ''
 asset_id: engineering/failure-modes-in-machine-learning
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: security-docs/engineering/Failure-modes-in-machine-learning.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d6f38669-3d05-40f2-afd8-e49f7dd20884
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/55265cca-de9b-48dc-a77a-9047cc39a575
-platformId: 6a71266e-9857-4ead-f056-8dd733909e51
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/security/blob/main/security-docs/engineering/Failure-modes-in-machine-learning.md
 ---
 
-# Failure Modes in Machine Learning | Microsoft Learn
+# Failure Modes in Machine Learning
 
 | Microsoft Corporation | Berkman Klein Center for Internet and Society at Harvard University |
 | --- | --- |

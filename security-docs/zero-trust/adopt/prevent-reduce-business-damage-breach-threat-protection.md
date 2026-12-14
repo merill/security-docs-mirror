@@ -1,44 +1,38 @@
 ---
-layout: Conceptual
 title: Implement threat protection and XDR | Microsoft Learn
+description: Implement threat protection and XDR.
 canonicalUrl: https://learn.microsoft.com/en-us/security/zero-trust/adopt/prevent-reduce-business-damage-breach-threat-protection
+platformId: b43c7492-0632-a3de-3b2b-0564384199c8
+locale: en-us
 uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 breadcrumb_path: /security/breadcrumb/toc.json
 feedback_system: Standard
 feedback_help_link_type: ''
 ms.author: raynew
 author: rayne-wiselman
-description: Implement threat protection and XDR.
-ms.date: 2025-05-05T00:00:00.0000000Z
+ms.date: 2025-05-05T00:00:00Z
 ms.service: security
 ms.subservice: zero-trust
 ms.topic: solution-overview
-ms.collection:
-- zerotrust-adopt
-locale: en-us
+ms.collection: zerotrust-adopt
 document_id: 1fca8f65-d1be-dede-307e-30736ce4a804
 document_version_independent_id: 1fca8f65-d1be-dede-307e-30736ce4a804
 original_content_git_url: https://github.com/MicrosoftDocs/security-pr/blob/live/security-docs/zero-trust/adopt/prevent-reduce-business-damage-breach-threat-protection.md
 site_name: Docs
 depot_name: MSDN.security-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.security-docs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_url: ''
 asset_id: zero-trust/adopt/prevent-reduce-business-damage-breach-threat-protection
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: security-docs/zero-trust/adopt/prevent-reduce-business-damage-breach-threat-protection.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1577a46d-8446-40bd-bfae-0578362f4d94
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/cdf3f22d-5420-4d59-a2bf-66d6b3d9c828
-platformId: b43c7492-0632-a3de-3b2b-0564384199c8
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/security/blob/main/security-docs/zero-trust/adopt/prevent-reduce-business-damage-breach-threat-protection.md
 ---
 
-# Implement threat protection and XDR | Microsoft Learn
+# Implement threat protection and XDR
 
 As part of Zero Trust adoption guidance, this article describes how to protect your organization from cyberattacks and their possible resulting cost and reputation loss. This article is part of the [Prevent or reduce business damage from a breach](prevent-reduce-business-damage-breach) business scenario and focuses on how to create a threat protection and eXtended detection and response (XDR) infrastructure to detect and thwart cyberattacks in progress and minimize the business damage from a breach.
 

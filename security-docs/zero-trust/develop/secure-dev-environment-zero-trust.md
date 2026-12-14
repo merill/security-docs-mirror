@@ -1,49 +1,39 @@
 ---
-layout: Conceptual
 title: Secure the developer environment for Zero Trust | Microsoft Learn
+description: Learn to secure developer environments with branch security and trusting tools, extensions, and integrations to implement Zero Trust principles.
 canonicalUrl: https://learn.microsoft.com/en-us/security/zero-trust/develop/secure-dev-environment-zero-trust
+platformId: f6cda348-583e-00c5-8521-f3a5c66d37d5
+locale: en-us
 uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 breadcrumb_path: /security/breadcrumb/toc.json
 feedback_system: Standard
 feedback_help_link_type: ''
 ms.author: jricketts
 author: janicericketts
-description: Learn to secure developer environments with branch security and trusting tools, extensions, and integrations to implement Zero Trust principles.
 ms.subservice: zero-trust
 ms.topic: best-practice
-ms.date: 2025-02-24T00:00:00.0000000Z
+ms.date: 2025-02-24T00:00:00Z
 ms.custom: template-concept
 ms.service: security
-ms.collection:
-- zerotrust-dev
-locale: en-us
+ms.collection: zerotrust-dev
 document_id: a95a4c16-26bc-ee56-4c03-d0cbdc975ed6
 document_version_independent_id: a95a4c16-26bc-ee56-4c03-d0cbdc975ed6
 original_content_git_url: https://github.com/MicrosoftDocs/security-pr/blob/live/security-docs/zero-trust/develop/secure-dev-environment-zero-trust.md
 site_name: Docs
 depot_name: MSDN.security-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.security-docs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_url: ''
 asset_id: zero-trust/develop/secure-dev-environment-zero-trust
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: security-docs/zero-trust/develop/secure-dev-environment-zero-trust.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9bdc1705-9b40-49d6-8377-caa0b71fda66
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/062d60c9-ee0f-402e-a046-b4e67c3572d6
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://authoring-docs-microsoft.poolparty.biz/devrel/686ed158-d915-41e9-9760-efa46ba88f6d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/17d3b3f6-a66e-4c69-9774-14a73c38e669
-platformId: f6cda348-583e-00c5-8521-f3a5c66d37d5
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/security/blob/main/security-docs/zero-trust/develop/secure-dev-environment-zero-trust.md
 ---
 
-# Secure the developer environment for Zero Trust | Microsoft Learn
+# Secure the developer environment for Zero Trust
 
 This article helps you, as a developer, to secure your development environment so that you can implement [Zero Trust principles](../zero-trust-overview) (verify explicitly, use least privilege access, assume breach). It features content from our [Securing Enterprise DevOps Environments](https://aka.ms/SecureDevEnvironmentsEbook) eBook and highlights best practices for branch security and trusting tools, extensions, and integrations.
 

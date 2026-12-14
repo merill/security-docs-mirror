@@ -1,42 +1,37 @@
 ---
-layout: Conceptual
 title: Microsoft Zero Trust Workshop - Networking | Microsoft Learn
+description: Learn about the Networking pillar in the Microsoft Zero Trust Workshop
 canonicalUrl: https://learn.microsoft.com/en-us/security/zero-trust/workshop-zero-trust-networking
+platformId: 06a75e37-71e0-0f0b-13d5-b4c5586b290c
+locale: en-us
 uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 breadcrumb_path: /security/breadcrumb/toc.json
 feedback_system: Standard
 feedback_help_link_type: ''
 ms.author: mas
 author: MarkSimos
-description: Learn about the Networking pillar in the Microsoft Zero Trust Workshop
-ms.date: 2026-11-12T00:00:00.0000000Z
+ms.date: 2026-11-12T00:00:00Z
 ms.service: security
 ms.subservice: zero-trust
 ms.topic: concept-article
-locale: en-us
 document_id: bd7ea033-1178-7ede-81b2-455b7e5dd7ed
 document_version_independent_id: bd7ea033-1178-7ede-81b2-455b7e5dd7ed
 original_content_git_url: https://github.com/MicrosoftDocs/security-pr/blob/live/security-docs/zero-trust/workshop-zero-trust-networking.md
 site_name: Docs
 depot_name: MSDN.security-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.security-docs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_url: ''
 asset_id: zero-trust/workshop-zero-trust-networking
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: security-docs/zero-trust/workshop-zero-trust-networking.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-platformId: 06a75e37-71e0-0f0b-13d5-b4c5586b290c
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/security/blob/main/security-docs/zero-trust/workshop-zero-trust-networking.md
 ---
 
-# Microsoft Zero Trust Workshop - Networking | Microsoft Learn
+# Microsoft Zero Trust Workshop - Networking
 
 In a Zero Trust architecture, the network is not treated as a trusted boundary. It becomes a transport layer where each connection to an application or resource is explicitly verified, authorized, protected, and continuously monitored using identity, device, risk, application, and network context.
 

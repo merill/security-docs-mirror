@@ -1,15 +1,17 @@
 ---
-layout: Conceptual
 title: Integrate SaaS apps for Zero Trust with Microsoft 365 | Microsoft Learn
+description: Learn how to integrate SaaS apps for Zero Trust with Microsoft 365.
 canonicalUrl: https://learn.microsoft.com/en-us/security/zero-trust/integrate-saas-apps
+platformId: cfabae44-e141-0420-66d3-2c76b2ed4ec3
+locale: en-us
 uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 breadcrumb_path: /security/breadcrumb/toc.json
 feedback_system: Standard
 feedback_help_link_type: ''
 ms.author: macapara
 author: mjcaparas
-description: Learn how to integrate SaaS apps for Zero Trust with Microsoft 365.
-ms.date: 2024-04-18T00:00:00.0000000Z
+ms.date: 2024-04-18T00:00:00Z
 ms.service: security
 ms.subservice: zero-trust
 ms.topic: solution-overview
@@ -19,34 +21,23 @@ ms.collection:
 - m365solution-zero-trust
 - zerotrust-solution
 - highpri
-locale: en-us
 document_id: 87bc2ee3-48b0-f4bb-90e9-8784249e99f9
 document_version_independent_id: 87bc2ee3-48b0-f4bb-90e9-8784249e99f9
 original_content_git_url: https://github.com/MicrosoftDocs/security-pr/blob/live/security-docs/zero-trust/integrate-saas-apps.md
 site_name: Docs
 depot_name: MSDN.security-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.security-docs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_url: ''
 asset_id: zero-trust/integrate-saas-apps
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: security-docs/zero-trust/integrate-saas-apps.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1dd701e0-441f-4b0a-9806-aa47decc4e35
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1e69816a-aaaa-474e-a36f-3ec7790fadc3
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0a2fc935-5977-4aa6-9f55-0be03bd2acb8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-- https://authoring-docs-microsoft.poolparty.biz/devrel/ae012320-d2b3-47d8-abdc-898a64d069a9
-platformId: cfabae44-e141-0420-66d3-2c76b2ed4ec3
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/security/blob/main/security-docs/zero-trust/integrate-saas-apps.md
 ---
 
-# Integrate SaaS apps for Zero Trust with Microsoft 365 | Microsoft Learn
+# Integrate SaaS apps for Zero Trust with Microsoft 365
 
 The widespread increase in cloud adoption is transforming how organizations achieve business outcomes. This shift highlights the reliance on cloud-based apps resulting in higher demand for services such as Software as a Service (SaaS), Platform as a Service (PaaS), Infrastructure as a Service (IaaS), and cloud-based app development platforms. SaaS apps play a key role in ensuring that applications and resources are available and accessible from any device with an Internet connection.
 

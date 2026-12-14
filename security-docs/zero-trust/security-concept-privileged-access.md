@@ -1,42 +1,37 @@
 ---
-layout: Conceptual
 title: Privileged access | Microsoft Learn
+description: Get a primer overview of privileged access
 canonicalUrl: https://learn.microsoft.com/en-us/security/zero-trust/security-concept-privileged-access
+platformId: 1203f8b6-d16a-1194-f526-a2c3d256c2b6
+locale: en-us
 uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 breadcrumb_path: /security/breadcrumb/toc.json
 feedback_system: Standard
 feedback_help_link_type: ''
 ms.author: raynew
 author: rayne-wiselman
-description: Get a primer overview of privileged access
-ms.date: 2026-11-05T00:00:00.0000000Z
+ms.date: 2026-11-05T00:00:00Z
 ms.service: security
 ms.subservice: zero-trust
 ms.topic: concept-article
-locale: en-us
 document_id: ae528416-b5da-ec38-951d-c6b654de401d
 document_version_independent_id: ae528416-b5da-ec38-951d-c6b654de401d
 original_content_git_url: https://github.com/MicrosoftDocs/security-pr/blob/live/security-docs/zero-trust/security-concept-privileged-access.md
 site_name: Docs
 depot_name: MSDN.security-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.security-docs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_url: ''
 asset_id: zero-trust/security-concept-privileged-access
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: security-docs/zero-trust/security-concept-privileged-access.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-platformId: 1203f8b6-d16a-1194-f526-a2c3d256c2b6
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/security/blob/main/security-docs/zero-trust/security-concept-privileged-access.md
 ---
 
-# Privileged access | Microsoft Learn
+# Privileged access
 
 Privileged access sits across the [enterprise access model](security-adoption-discipline-identity-access-enterprise-model) and provides the only administrative path to the control plane. It defines who can configure systems, manage identities, enforce security, and ultimately shape the organization’s technology environment.
 

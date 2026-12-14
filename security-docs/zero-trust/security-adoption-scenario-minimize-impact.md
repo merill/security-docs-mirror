@@ -1,46 +1,37 @@
 ---
-layout: Conceptual
 title: Minimize business damage from security incidents | Microsoft Learn
+description: Use the Microsoft security adoption model to minimize impact from security threats based on Zero Trust principles and security best practices.
 canonicalUrl: https://learn.microsoft.com/en-us/security/zero-trust/security-adoption-scenario-minimize-impact
+platformId: bb4011cf-fc9b-1a4e-29fc-ffe86c5d0ee9
+locale: en-us
 uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 breadcrumb_path: /security/breadcrumb/toc.json
 feedback_system: Standard
 feedback_help_link_type: ''
 ms.author: raynew
 author: rayne-wiselman
-description: Use the Microsoft security adoption model to minimize impact from security threats based on Zero Trust principles and security best practices.
-ms.date: 2026-11-06T00:00:00.0000000Z
+ms.date: 2026-11-06T00:00:00Z
 ms.service: security
 ms.subservice: zero-trust
 ms.topic: concept-article
-locale: en-us
 document_id: 5f596ad2-9431-2d8d-2e90-a16dab3bf795
 document_version_independent_id: 5f596ad2-9431-2d8d-2e90-a16dab3bf795
 original_content_git_url: https://github.com/MicrosoftDocs/security-pr/blob/live/security-docs/zero-trust/security-adoption-scenario-minimize-impact.md
 site_name: Docs
 depot_name: MSDN.security-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.security-docs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_url: ''
 asset_id: zero-trust/security-adoption-scenario-minimize-impact
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: security-docs/zero-trust/security-adoption-scenario-minimize-impact.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/07bb3e10-d135-43ff-bc8b-360497cb39fa
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://authoring-docs-microsoft.poolparty.biz/devrel/12e559b9-eaf6-4aee-9af7-62334e15f863
-platformId: bb4011cf-fc9b-1a4e-29fc-ffe86c5d0ee9
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/security/blob/main/security-docs/zero-trust/security-adoption-scenario-minimize-impact.md
 ---
 
-# Minimize business damage from security incidents | Microsoft Learn
+# Minimize business damage from security incidents
 
 This article explains how to manage security incidents and minimize their impact by using Zero Trust principles, as part of the Microsoft [security adoption model](security-adoption-model).
 

@@ -1,44 +1,39 @@
 ---
-layout: Conceptual
 title: Why are privileged access devices important - Privileged access | Microsoft Learn
+description: Securing devices as part of the overall privileged access story
 canonicalUrl: https://learn.microsoft.com/en-us/security/privileged-access-workstations/privileged-access-devices
+platformId: 6e58bd76-1b0a-716e-01b0-18953af0704f
+locale: en-us
 uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 breadcrumb_path: /security/breadcrumb/toc.json
 feedback_system: None
 feedback_help_link_type: ''
 ms.author: raynew
 author: rayne-wiselman
-description: Securing devices as part of the overall privileged access story
 ms.service: security
 ms.subservice: privileged-access
 ms.topic: solution-overview
-ms.date: 2026-11-10T00:00:00.0000000Z
+ms.date: 2026-11-10T00:00:00Z
 ai-usage: ai-assisted
 ms.reviewer: frasim
-locale: en-us
 document_id: 560aa063-1da0-1a34-a768-1e1e57f3f5d7
 document_version_independent_id: 560aa063-1da0-1a34-a768-1e1e57f3f5d7
 original_content_git_url: https://github.com/MicrosoftDocs/security-pr/blob/live/security-docs/privileged-access-workstations/privileged-access-devices.md
 site_name: Docs
 depot_name: MSDN.security-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.security-docs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_url: ''
 asset_id: privileged-access-workstations/privileged-access-devices
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: security-docs/privileged-access-workstations/privileged-access-devices.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-platformId: 6e58bd76-1b0a-716e-01b0-18953af0704f
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/security/blob/main/security-docs/privileged-access-workstations/privileged-access-devices.md
 ---
 
-# Why are privileged access devices important - Privileged access | Microsoft Learn
+# Why are privileged access devices important - Privileged access
 
 This guidance is part of a complete [privileged access strategy](privileged-access-strategy) and is implemented as part of the [Privileged access deployment](privileged-access-deployment)
 

@@ -1,41 +1,36 @@
 ---
-layout: Conceptual
 title: August 2021 Deployment Notice - Microsoft Trusted Root Program | Microsoft Learn
+description: This document provides details about the changes made in August 2021 to the root store.
 canonicalUrl: https://learn.microsoft.com/en-us/security/trusted-root/2021/august2021
+platformId: d747638b-d1d9-9670-abd4-c69a7c512891
+locale: en-us
 uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 breadcrumb_path: /security/breadcrumb/toc.json
 feedback_system: Standard
 feedback_help_link_type: ''
 ms.author: hasokol
 author: hasokol-ms
-description: This document provides details about the changes made in August 2021 to the root store.
-ms.date: 2022-06-03T00:00:00.0000000Z
+ms.date: 2022-06-03T00:00:00Z
 ms.service: azure-information-protection
 ms.topic: release-notes
-locale: en-us
 document_id: 9ecf933f-d25d-26d5-28d0-fa94374fdfa5
 document_version_independent_id: 9ecf933f-d25d-26d5-28d0-fa94374fdfa5
 original_content_git_url: https://github.com/MicrosoftDocs/security-pr/blob/live/security-docs/trusted-root/2021/August2021.md
 site_name: Docs
 depot_name: MSDN.security-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.security-docs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_url: ''
 asset_id: trusted-root/2021/august2021
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: security-docs/trusted-root/2021/August2021.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/817763f1-a87f-4500-8c55-f33726ccb985
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/96abba6e-173c-4fc4-bcc8-79d583b4fe9f
-platformId: d747638b-d1d9-9670-abd4-c69a7c512891
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/security/blob/main/security-docs/trusted-root/2021/August2021.md
 ---
 
-# August 2021 Deployment Notice - Microsoft Trusted Root Program | Microsoft Learn
+# August 2021 Deployment Notice - Microsoft Trusted Root Program
 
 On Tuesday, August 24, 2021, Microsoft released an update to the Microsoft Trusted Root Certificate Program.
 

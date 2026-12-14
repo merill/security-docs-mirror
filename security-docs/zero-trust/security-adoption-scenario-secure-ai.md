@@ -1,46 +1,37 @@
 ---
-layout: Conceptual
 title: Adopt and secure AI and data | Microsoft Learn
+description: Use the Microsoft security adoption model to rapidly adopt and secure AI based on Zero Trust principles.
 canonicalUrl: https://learn.microsoft.com/en-us/security/zero-trust/security-adoption-scenario-secure-ai
+platformId: 546a3eb6-3478-a336-f62f-fb01ee73b9e1
+locale: en-us
 uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 breadcrumb_path: /security/breadcrumb/toc.json
 feedback_system: Standard
 feedback_help_link_type: ''
 ms.author: raynew
 author: rayne-wiselman
-description: Use the Microsoft security adoption model to rapidly adopt and secure AI based on Zero Trust principles.
-ms.date: 2026-11-06T00:00:00.0000000Z
+ms.date: 2026-11-06T00:00:00Z
 ms.service: security
 ms.subservice: zero-trust
 ms.topic: concept-article
-locale: en-us
 document_id: 2ffc74ed-6d1b-c4c7-d21a-b0d2fd8475b8
 document_version_independent_id: 2ffc74ed-6d1b-c4c7-d21a-b0d2fd8475b8
 original_content_git_url: https://github.com/MicrosoftDocs/security-pr/blob/live/security-docs/zero-trust/security-adoption-scenario-secure-ai.md
 site_name: Docs
 depot_name: MSDN.security-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.security-docs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_url: ''
 asset_id: zero-trust/security-adoption-scenario-secure-ai
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: security-docs/zero-trust/security-adoption-scenario-secure-ai.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://authoring-docs-microsoft.poolparty.biz/devrel/07bb3e10-d135-43ff-bc8b-360497cb39fa
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://authoring-docs-microsoft.poolparty.biz/devrel/12e559b9-eaf6-4aee-9af7-62334e15f863
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-platformId: 546a3eb6-3478-a336-f62f-fb01ee73b9e1
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/security/blob/main/security-docs/zero-trust/security-adoption-scenario-secure-ai.md
 ---
 
-# Adopt and secure AI and data | Microsoft Learn
+# Adopt and secure AI and data
 
 This article explains how to rapidly and securely adopt AI using Zero Trust principles, as part of the Microsoft [security adoption model](security-adoption-model).
 

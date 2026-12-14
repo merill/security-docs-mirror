@@ -1,43 +1,38 @@
 ---
-layout: Conceptual
 title: 'CISO Workshop: Accelerate Security Program Maturity | Microsoft Learn'
+description: 'Discover the CISO Workshop: A comprehensive guide to modernizing security programs with Zero Trust principles, maturity models, and real-world lessons.'
 canonicalUrl: https://learn.microsoft.com/en-us/security/zero-trust/workshop-business-security-leaders
+platformId: 8de10555-0c1b-bd64-3e86-02f00d41c34e
+locale: en-us
 uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 breadcrumb_path: /security/breadcrumb/toc.json
 feedback_system: Standard
 feedback_help_link_type: ''
 ms.author: mas
 author: MarkSimos
-description: 'Discover the CISO Workshop: A comprehensive guide to modernizing security programs with Zero Trust principles, maturity models, and real-world lessons.'
 ms.service: security
 ms.subservice: zero-trust
 ms.topic: concept-article
-ms.date: 2026-11-04T00:00:00.0000000Z
+ms.date: 2026-11-04T00:00:00Z
 ms.reviewer: mas
-locale: en-us
 document_id: 9136c489-d536-b413-eba0-9c72fa3529ef
 document_version_independent_id: 9136c489-d536-b413-eba0-9c72fa3529ef
 original_content_git_url: https://github.com/MicrosoftDocs/security-pr/blob/live/security-docs/zero-trust/workshop-business-security-leaders.md
 site_name: Docs
 depot_name: MSDN.security-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.security-docs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_url: ''
 asset_id: zero-trust/workshop-business-security-leaders
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: security-docs/zero-trust/workshop-business-security-leaders.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 8de10555-0c1b-bd64-3e86-02f00d41c34e
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/security/blob/main/security-docs/zero-trust/workshop-business-security-leaders.md
 ---
 
-# CISO Workshop: Accelerate Security Program Maturity | Microsoft Learn
+# CISO Workshop: Accelerate Security Program Maturity
 
 The CISO Workshop is one of our [Security Adoption Framework (SAF) workshops](workshop-business-overview) that are designed to help organizations modernize their security programs using Zero Trust strategy, security best practices, and real‑world lessons learned.
 

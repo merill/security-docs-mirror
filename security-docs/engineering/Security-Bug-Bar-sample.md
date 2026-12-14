@@ -1,41 +1,36 @@
 ---
-layout: Conceptual
 title: SDL Security Bug Bar (Sample) | Microsoft Learn
+description: This document outlines the basic criteria to consider when creating security processes, and serves as an example of a security bug bar as recommended within the SDL practices information found at https://microsoft.com/sdl.
 canonicalUrl: https://learn.microsoft.com/en-us/security/engineering/security-bug-bar-sample
+platformId: 958ca8ee-07c0-b7ea-7d1b-e823e118de85
+locale: en-us
 uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 breadcrumb_path: /security/breadcrumb/toc.json
 feedback_system: Standard
 feedback_help_link_type: ''
 ms.author: raynew
 author: rayne-wiselman
-description: This document outlines the basic criteria to consider when creating security processes, and serves as an example of a security bug bar as recommended within the SDL practices information found at https://microsoft.com/sdl.
-ms.date: 2025-03-12T00:00:00.0000000Z
+ms.date: 2025-03-12T00:00:00Z
 ms.service: security
 ms.topic: sample
-locale: en-us
 document_id: 6ebb06fd-fea2-1e18-c83f-b7209a897b76
 document_version_independent_id: 6ebb06fd-fea2-1e18-c83f-b7209a897b76
 original_content_git_url: https://github.com/MicrosoftDocs/security-pr/blob/live/security-docs/engineering/Security-Bug-Bar-sample.md
 site_name: Docs
 depot_name: MSDN.security-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.security-docs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_url: ''
 asset_id: engineering/security-bug-bar-sample
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: security-docs/engineering/Security-Bug-Bar-sample.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cbe4ca68-43ac-4375-aba5-5945a6394c20
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/ced846cc-6a3c-4c8f-9dfb-3de0e90e2742
-platformId: 958ca8ee-07c0-b7ea-7d1b-e823e118de85
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/security/blob/main/security-docs/engineering/Security-Bug-Bar-sample.md
 ---
 
-# SDL Security Bug Bar (Sample) | Microsoft Learn
+# SDL Security Bug Bar (Sample)
 
 **Note:** This sample document is for illustration purposes only. The content presented below outlines basic criteria to consider when creating security processes. It is not an exhaustive list of activities or criteria and should not be treated as such.
 
@@ -138,5 +133,5 @@ A permanent DoS is one that requires an administrator to start, restart, or rein
 
 **Content Disclaimer**
 
-| *This documentation is not an exhaustive reference on the SDL practices at Microsoft. Additional assurance work may be performed by product teams (but not necessarily documented) at their discretion. As a result, this example should not be considered as the exact process that Microsoft follows to secure all products. *<br><br>*This documentation is provided “as-is.” Information and views expressed in this document, including URL and other Internet website references, may change without notice. You bear the risk of using it. *<br><br>*This documentation does not provide you with any legal rights to any intellectual property in any Microsoft product. You may copy and use this document for your internal, reference purposes. *<br><br>*© 2018 Microsoft Corporation. All rights reserved.*<br><br>*Licensed under*[Creative Commons Attribution-NonCommercial-ShareAlike 3.0 Unported](https://creativecommons.org/licenses/by-nc-sa/3.0/) |
+| *This documentation is not an exhaustive reference on the SDL practices at Microsoft. Additional assurance work may be performed by product teams (but not necessarily documented) at their discretion. As a result, this example should not be considered as the exact process that Microsoft follows to secure all products.* <br><br>*This documentation is provided “as-is.” Information and views expressed in this document, including URL and other Internet website references, may change without notice. You bear the risk of using it.* <br><br>*This documentation does not provide you with any legal rights to any intellectual property in any Microsoft product. You may copy and use this document for your internal, reference purposes.* <br><br>*© 2018 Microsoft Corporation. All rights reserved.*<br><br>*Licensed under*[Creative Commons Attribution-NonCommercial-ShareAlike 3.0 Unported](https://creativecommons.org/licenses/by-nc-sa/3.0/) |
 | --- |

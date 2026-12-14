@@ -1,42 +1,37 @@
 ---
-layout: Conceptual
 title: Using SAF effectively | Microsoft Learn
+description: Learn how to use the Microsoft Security Adoption Framework (SAF) based on what you need to accomplish and your role in the organization.
 canonicalUrl: https://learn.microsoft.com/en-us/security/zero-trust/security-adoption-journey
+platformId: 39ee4c41-b0e2-e0ac-32b8-cc81fe657536
+locale: en-us
 uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 breadcrumb_path: /security/breadcrumb/toc.json
 feedback_system: Standard
 feedback_help_link_type: ''
 ms.author: raynew
 author: rayne-wiselman
-description: Learn how to use the Microsoft Security Adoption Framework (SAF) based on what you need to accomplish and your role in the organization.
-ms.date: 2026-11-06T00:00:00.0000000Z
+ms.date: 2026-11-06T00:00:00Z
 ms.service: security
 ms.subservice: zero-trust
 ms.topic: concept-article
-locale: en-us
 document_id: 7d2fc74b-3cb3-dde8-8e89-c79f69e48412
 document_version_independent_id: 7d2fc74b-3cb3-dde8-8e89-c79f69e48412
 original_content_git_url: https://github.com/MicrosoftDocs/security-pr/blob/live/security-docs/zero-trust/security-adoption-journey.md
 site_name: Docs
 depot_name: MSDN.security-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.security-docs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_url: ''
 asset_id: zero-trust/security-adoption-journey
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: security-docs/zero-trust/security-adoption-journey.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 39ee4c41-b0e2-e0ac-32b8-cc81fe657536
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/security/blob/main/security-docs/zero-trust/security-adoption-journey.md
 ---
 
-# Using SAF effectively | Microsoft Learn
+# Using SAF effectively
 
 The Microsoft Security Adoption Framework (SAF) is designed for business, technology, and security roles to use together. You don't need to read SAF in sequence. Start with the decision, outcome, risk, or capability that needs attention, and then connect that work to the relevant roles, disciplines, technologies, and technical solutions.
 

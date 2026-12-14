@@ -1,17 +1,19 @@
 ---
-layout: Conceptual
 title: Manage devices with Intune | Microsoft Learn
+description: Enroll your endpoint devices in Microsoft Intune as part of your Zero Trust security architecture, protecting against ransomware while building in protection for remote workers.
 canonicalUrl: https://learn.microsoft.com/en-us/security/zero-trust/manage-devices-with-intune-overview
+platformId: ca0f52ad-8765-f208-3e0b-e0e6f2f42e5a
+locale: en-us
 uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 breadcrumb_path: /security/breadcrumb/toc.json
 feedback_system: Standard
 feedback_help_link_type: ''
 ms.author: raynew
 author: rayne-wiselman
 ms.subservice: zero-trust
-ms.date: 2025-03-14T00:00:00.0000000Z
+ms.date: 2025-03-14T00:00:00Z
 ms.topic: solution-overview
-description: Enroll your endpoint devices in Microsoft Intune as part of your Zero Trust security architecture, protecting against ransomware while building in protection for remote workers.
 ms.service: security
 ms.localizationpriority: high
 ms.collection:
@@ -20,36 +22,25 @@ ms.collection:
 - m365solution-managedevices
 - m365solution-overview
 - zerotrust-solution
-ms.custom: 
-keywords: 
-locale: en-us
+ms.custom: ''
+keywords: ''
 document_id: ad6b7e77-1edb-5613-292e-2c62bbd5c97d
 document_version_independent_id: ad6b7e77-1edb-5613-292e-2c62bbd5c97d
 original_content_git_url: https://github.com/MicrosoftDocs/security-pr/blob/live/security-docs/zero-trust/manage-devices-with-intune-overview.md
 site_name: Docs
 depot_name: MSDN.security-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.security-docs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_url: ''
 asset_id: zero-trust/manage-devices-with-intune-overview
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: security-docs/zero-trust/manage-devices-with-intune-overview.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/07bb3e10-d135-43ff-bc8b-360497cb39fa
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-- https://authoring-docs-microsoft.poolparty.biz/devrel/12e559b9-eaf6-4aee-9af7-62334e15f863
-platformId: ca0f52ad-8765-f208-3e0b-e0e6f2f42e5a
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/security/blob/main/security-docs/zero-trust/manage-devices-with-intune-overview.md
 ---
 
-# Manage devices with Intune | Microsoft Learn
+# Manage devices with Intune
 
 A core component of enterprise-level security includes managing and protecting devices. Whether you’re building a Zero Trust security architecture, hardening your environment against ransomware, or building in protections to support remote workers, managing devices is part of the strategy. While Microsoft 365 includes several tools and methodologies for managing and protecting devices, this guidance walks through Microsoft’s recommendations using Microsoft Intune. This is the right guidance for you if you:
 

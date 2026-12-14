@@ -1,47 +1,38 @@
 ---
-layout: Conceptual
 title: Catalog of AI Attack Techniques for Enterprise Security | Microsoft Learn
+description: Introduces a catalog of fourteen AI attack techniques across five macro families, with controls, technologies, and OWASP/MITRE mappings for security teams.
 canonicalUrl: https://learn.microsoft.com/en-us/security/zero-trust/catalog-ai-attack-techniques/catalog-ai-attack-techniques
+platformId: dfb2a41b-a066-19ce-2400-c71c74ea595a
+locale: en-us
 uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 breadcrumb_path: /security/breadcrumb/toc.json
 feedback_system: Standard
 feedback_help_link_type: ''
 ms.author: ridive
 author: richarddiver-ms
-description: Introduces a catalog of fourteen AI attack techniques across five macro families, with controls, technologies, and OWASP/MITRE mappings for security teams.
-ms.date: 2026-07-28T00:00:00.0000000Z
+ms.date: 2026-07-28T00:00:00Z
 ms.custom: msecd-doc-authoring-1012
 ms.topic: concept-article
 ms.service: security
 ms.subservice: zero-trust
-locale: en-us
 document_id: 91896bfb-704f-ef88-98a5-e13fe5ca534e
 document_version_independent_id: 91896bfb-704f-ef88-98a5-e13fe5ca534e
 original_content_git_url: https://github.com/MicrosoftDocs/security-pr/blob/live/security-docs/zero-trust/catalog-ai-attack-techniques/catalog-ai-attack-techniques.md
 site_name: Docs
 depot_name: MSDN.security-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.security-docs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_url: ''
 asset_id: zero-trust/catalog-ai-attack-techniques/catalog-ai-attack-techniques
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: security-docs/zero-trust/catalog-ai-attack-techniques/catalog-ai-attack-techniques.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/a3955c7b-f5ee-420d-aff5-d7119738f38b
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2624a017-7337-44fa-9494-a407bb0e59fa
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b31948f4-2f38-404b-ac93-c3c8c5b3ae33
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://authoring-docs-microsoft.poolparty.biz/devrel/a438284e-c3c3-4c36-ab0b-aa7c244b912c
-platformId: dfb2a41b-a066-19ce-2400-c71c74ea595a
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/security/blob/main/security-docs/zero-trust/catalog-ai-attack-techniques/catalog-ai-attack-techniques.md
 ---
 
-# Catalog of AI Attack Techniques for Enterprise Security | Microsoft Learn
+# Catalog of AI Attack Techniques for Enterprise Security
 
 As artificial intelligence is rapidly integrated into enterprise environments, organizations face a new set of complex risks that span technical vulnerabilities, human factors, and procedural weaknesses. This guide provides a comprehensive overview of the evolving AI threat landscape, detailing fourteen distinct attack techniques including prompt manipulation, data poisoning, insecure plugin design, supply chain vulnerabilities, excessive agent autonomy, and more.
 

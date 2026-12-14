@@ -1,38 +1,36 @@
 ---
-layout: Conceptual
 title: March 2023 Deployment Notice - Microsoft Trusted Root Program | Microsoft Learn
+description: This document provides details about the changes made in March 2023 to the root store.
 canonicalUrl: https://learn.microsoft.com/en-us/security/trusted-root/2023/march2023
+platformId: 0560956a-f0ed-ec1d-2048-2047e549586b
+locale: en-us
 uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 breadcrumb_path: /security/breadcrumb/toc.json
 feedback_system: Standard
 feedback_help_link_type: ''
 ms.author: hasokol
 author: hasokol-ms
-description: This document provides details about the changes made in March 2023 to the root store.
-ms.date: 2023-11-08T00:00:00.0000000Z
+ms.date: 2023-11-08T00:00:00Z
 ms.service: security
 ms.topic: release-notes
-locale: en-us
 document_id: b22d2572-b7f9-62cf-eab1-5bf7af1836c5
 document_version_independent_id: b22d2572-b7f9-62cf-eab1-5bf7af1836c5
 original_content_git_url: https://github.com/MicrosoftDocs/security-pr/blob/live/security-docs/trusted-root/2023/March2023.md
 site_name: Docs
 depot_name: MSDN.security-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.security-docs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_url: ''
 asset_id: trusted-root/2023/march2023
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: security-docs/trusted-root/2023/March2023.md
-cmProducts: []
-platformId: 0560956a-f0ed-ec1d-2048-2047e549586b
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/security/blob/main/security-docs/trusted-root/2023/March2023.md
 ---
 
-# March 2023 Deployment Notice - Microsoft Trusted Root Program | Microsoft Learn
+# March 2023 Deployment Notice - Microsoft Trusted Root Program
 
 On Tuesday, March 28, 2023, Microsoft released an update to the Microsoft Trusted Root Certificate Program.
 

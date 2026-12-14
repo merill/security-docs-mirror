@@ -1,15 +1,17 @@
 ---
-layout: Conceptual
 title: Integrate NIST CSF 2.0 governance into annual cybersecurity assessments - Microsoft Secure Future Initiative | Microsoft Learn
+description: Integrate NIST CSF 2.0 governance into annual cybersecurity assessments touches all pillars of the Secure Future Initiative (SFI). It provides a framework and functions for organizations to structure their annual cybersecurity assessments.
 canonicalUrl: https://learn.microsoft.com/en-us/security/zero-trust/sfi/integrate-nist-2-governance
+platformId: 47171067-9b24-2936-a0b6-9dbd4429d30c
+locale: en-us
 uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 breadcrumb_path: /security/breadcrumb/toc.json
 feedback_system: Standard
 feedback_help_link_type: ''
 ms.author: raynew
 author: rayne-wiselman
-description: Integrate NIST CSF 2.0 governance into annual cybersecurity assessments touches all pillars of the Secure Future Initiative (SFI). It provides a framework and functions for organizations to structure their annual cybersecurity assessments.
-ms.date: 2026-11-04T00:00:00.0000000Z
+ms.date: 2026-11-04T00:00:00Z
 ms.service: security
 ms.subservice: zero-trust
 ms.topic: design-pattern
@@ -17,32 +19,23 @@ ms.collection:
 - highpri
 - zerotrust
 - sfi-zerotrust
-locale: en-us
 document_id: 240b360e-4cd7-2b3a-ebf1-2bd75f787109
 document_version_independent_id: 240b360e-4cd7-2b3a-ebf1-2bd75f787109
 original_content_git_url: https://github.com/MicrosoftDocs/security-pr/blob/live/security-docs/zero-trust/sfi/integrate-nist-2-governance.md
 site_name: Docs
 depot_name: MSDN.security-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.security-docs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_url: ''
 asset_id: zero-trust/sfi/integrate-nist-2-governance
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: security-docs/zero-trust/sfi/integrate-nist-2-governance.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0661002d-4d3e-4257-b5a8-1276befa15d4
-- https://authoring-docs-microsoft.poolparty.biz/devrel/540ac133-a371-4dbb-8f94-28d6cc77a70b
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/05df39fb-4203-4146-99d8-5ff1e833520c
-- https://authoring-docs-microsoft.poolparty.biz/devrel/60bfc045-f127-4841-9d00-ea35495a5800
-platformId: 47171067-9b24-2936-a0b6-9dbd4429d30c
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/security/blob/main/security-docs/zero-trust/sfi/integrate-nist-2-governance.md
 ---
 
-# Integrate NIST CSF 2.0 governance into annual cybersecurity assessments - Microsoft Secure Future Initiative | Microsoft Learn
+# Integrate NIST CSF 2.0 governance into annual cybersecurity assessments - Microsoft Secure Future Initiative
 
 **Pillars: All** **Pattern name: Integrate NIST CSF 2.0 Governance into Annual Cybersecurity Assessments**
 

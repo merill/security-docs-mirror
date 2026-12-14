@@ -1,38 +1,36 @@
 ---
-layout: Conceptual
 title: September 2020 Deployment Notice for Microsoft Trusted Root Program | Microsoft Learn
+description: Describes what is included in the September 3, 2020 update to the Microsoft Trusted Root Certificate Program.
 canonicalUrl: https://learn.microsoft.com/en-us/security/trusted-root/2020/september2020-2
+platformId: c8890562-8e71-1d3f-fd34-d6515f1dc852
+locale: en-us
 uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 breadcrumb_path: /security/breadcrumb/toc.json
 feedback_system: Standard
 feedback_help_link_type: ''
 ms.author: raynew
 author: rayne-wiselman
-description: Describes what is included in the September 3, 2020 update to the Microsoft Trusted Root Certificate Program.
-ms.date: 2020-08-18T00:00:00.0000000Z
+ms.date: 2020-08-18T00:00:00Z
 ms.service: security
 ms.topic: release-notes
-locale: en-us
 document_id: fe9aab95-e462-d422-94cd-da301ba482d3
 document_version_independent_id: a717f08d-739f-73e9-2601-3b672af73527
 original_content_git_url: https://github.com/MicrosoftDocs/security-pr/blob/live/security-docs/trusted-root/2020/September2020-2.md
 site_name: Docs
 depot_name: MSDN.security-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.security-docs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_url: ''
 asset_id: trusted-root/2020/september2020-2
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: security-docs/trusted-root/2020/September2020-2.md
-cmProducts: []
-platformId: c8890562-8e71-1d3f-fd34-d6515f1dc852
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/security/blob/main/security-docs/trusted-root/2020/September2020-2.md
 ---
 
-# September 2020 Deployment Notice for Microsoft Trusted Root Program | Microsoft Learn
+# September 2020 Deployment Notice for Microsoft Trusted Root Program
 
 On Thursday, September 3rd, 2020, Microsoft will release an update to the Microsoft Trusted Root Certificate Program.
 

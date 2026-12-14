@@ -1,50 +1,43 @@
 ---
-layout: Conceptual
 title: Securing source code with GitHub Advanced Security | Microsoft Learn
+description: Securing source code with GitHub Advanced Security is an effective way to reduce software supply chain risk, limit credential exposure, and improve remediation speed across engineering systems.
 canonicalUrl: https://learn.microsoft.com/en-us/security/zero-trust/sfi/secure-source-code-github-advanced-security
+platformId: 24ce6ca4-b395-6b38-9d34-598d90aebd4c
+locale: en-us
 uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 breadcrumb_path: /security/breadcrumb/toc.json
 feedback_system: Standard
 feedback_help_link_type: ''
 ms.author: v-cjwoodling
 author: cjwoodling6
-description: Securing source code with GitHub Advanced Security is an effective way to reduce software supply chain risk, limit credential exposure, and improve remediation speed across engineering systems.
 ms.service: security
 ms.subservice: zero-trust
 ms.topic: concept-article
-ms.date: 2026-11-09T00:00:00.0000000Z
+ms.date: 2026-11-09T00:00:00Z
 ms.custom: msecd-doc-authoring-1028
 ms.collection:
 - highpri
 - zerotrust
 - sfi-zerotrust
 ai-usage: ai-generated
-locale: en-us
 document_id: 73f67c27-9180-2a13-9b5a-f6190e94b61e
 document_version_independent_id: 73f67c27-9180-2a13-9b5a-f6190e94b61e
 original_content_git_url: https://github.com/MicrosoftDocs/security-pr/blob/live/security-docs/zero-trust/sfi/secure-source-code-github-advanced-security.md
 site_name: Docs
 depot_name: MSDN.security-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.security-docs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_url: ''
 asset_id: zero-trust/sfi/secure-source-code-github-advanced-security
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: security-docs/zero-trust/sfi/secure-source-code-github-advanced-security.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9bdc1705-9b40-49d6-8377-caa0b71fda66
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5bd2b3fa-c186-4b92-a3c8-09f22a249d37
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/686ed158-d915-41e9-9760-efa46ba88f6d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/7eba7926-b7b2-4a7a-bf89-e6ac53b3e7f6
-platformId: 24ce6ca4-b395-6b38-9d34-598d90aebd4c
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/security/blob/main/security-docs/zero-trust/sfi/secure-source-code-github-advanced-security.md
 ---
 
-# Securing source code with GitHub Advanced Security | Microsoft Learn
+# Securing source code with GitHub Advanced Security
 
 **Pillar name: Protecting engineering systems** **Practice name: Shift security left in the development lifecycle**
 

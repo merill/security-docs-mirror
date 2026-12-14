@@ -1,45 +1,40 @@
 ---
-layout: Conceptual
 title: Configure Microsoft Entra agent identities for increased security | Microsoft Learn
+description: Improve your security posture with the Microsoft Entra Zero Trust assessment to secure AI agents and workloads.
 canonicalUrl: https://learn.microsoft.com/en-us/security/zero-trust/assessment/ai-pillar
+platformId: 9a85b869-a4a5-d964-8ea1-6bf93804cf53
+locale: en-us
 uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 breadcrumb_path: /security/breadcrumb/toc.json
 feedback_system: Standard
 feedback_help_link_type: ''
 ms.author: sarahlipsey
 author: shlipsey3
-description: Improve your security posture with the Microsoft Entra Zero Trust assessment to secure AI agents and workloads.
 ms.topic: concept-article
-ms.date: 2026-06-04T00:00:00.0000000Z
+ms.date: 2026-06-04T00:00:00Z
 ms.service: security
 ms.subservice: zero-trust
 manager: pmwongera
 ms.reviewer: ramical
 ai-usage: ai-assisted
-locale: en-us
 document_id: 58c8c136-06d8-b082-f0dd-5b862604052a
 document_version_independent_id: 58c8c136-06d8-b082-f0dd-5b862604052a
 original_content_git_url: https://github.com/MicrosoftDocs/security-pr/blob/live/security-docs/zero-trust/assessment/ai-pillar.md
 site_name: Docs
 depot_name: MSDN.security-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.security-docs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_url: ''
 asset_id: zero-trust/assessment/ai-pillar
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: security-docs/zero-trust/assessment/ai-pillar.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: 9a85b869-a4a5-d964-8ea1-6bf93804cf53
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/security/blob/main/security-docs/zero-trust/assessment/ai-pillar.md
 ---
 
-# Configure Microsoft Entra agent identities for increased security | Microsoft Learn
+# Configure Microsoft Entra agent identities for increased security
 
 AI agents acquire access tokens for organizational resources on every interaction, including mail, files, line-of-business APIs, and downstream agents. Unlike interactive users, agents usually don't present the same sign-in signals, such as user MFA, managed device state, or location context. Securing the AI control plane is therefore essential to your Zero Trust journey.
 

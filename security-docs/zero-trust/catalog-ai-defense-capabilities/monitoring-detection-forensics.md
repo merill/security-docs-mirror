@@ -1,43 +1,38 @@
 ---
-layout: Conceptual
 title: 8. Monitoring, Detection, and Forensics | Microsoft Learn
+description: Guidance for monitoring AI systems, detecting anomalous behavior, and preserving evidence for investigation and response
 canonicalUrl: https://learn.microsoft.com/en-us/security/zero-trust/catalog-ai-defense-capabilities/monitoring-detection-forensics
+platformId: 43d1e792-c3ef-d9f1-3744-47ba007f6a4c
+locale: en-us
 uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 breadcrumb_path: /security/breadcrumb/toc.json
 feedback_system: Standard
 feedback_help_link_type: ''
 ms.author: ridive
 author: richarddiver-ms
-description: Guidance for monitoring AI systems, detecting anomalous behavior, and preserving evidence for investigation and response
-ms.date: 2026-07-28T00:00:00.0000000Z
+ms.date: 2026-07-28T00:00:00Z
 ms.custom: msecd-doc-authoring-1012
 ms.topic: concept-article
 ms.service: security
 ms.subservice: zero-trust
-locale: en-us
 document_id: 30864da4-c898-b5ca-9dfe-2792b3eed3c1
 document_version_independent_id: 30864da4-c898-b5ca-9dfe-2792b3eed3c1
 original_content_git_url: https://github.com/MicrosoftDocs/security-pr/blob/live/security-docs/zero-trust/catalog-ai-defense-capabilities/monitoring-detection-forensics.md
 site_name: Docs
 depot_name: MSDN.security-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.security-docs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_url: ''
 asset_id: zero-trust/catalog-ai-defense-capabilities/monitoring-detection-forensics
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: security-docs/zero-trust/catalog-ai-defense-capabilities/monitoring-detection-forensics.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/07bb3e10-d135-43ff-bc8b-360497cb39fa
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/12e559b9-eaf6-4aee-9af7-62334e15f863
-platformId: 43d1e792-c3ef-d9f1-3744-47ba007f6a4c
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/security/blob/main/security-docs/zero-trust/catalog-ai-defense-capabilities/monitoring-detection-forensics.md
 ---
 
-# 8. Monitoring, Detection, and Forensics | Microsoft Learn
+# 8. Monitoring, Detection, and Forensics
 
 ## What this group defends against
 

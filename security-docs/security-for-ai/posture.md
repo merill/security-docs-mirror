@@ -1,8 +1,11 @@
 ---
-layout: Conceptual
 title: Build a strong security posture for AI | Microsoft Learn
+description: How to approach AI security for apps and data with Microsoft AI security capabilities.
 canonicalUrl: https://learn.microsoft.com/en-us/security/security-for-ai/posture
+platformId: d861c079-35f3-69b0-90e4-b8bcf25dd0b2
+locale: en-us
 uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 breadcrumb_path: /security/breadcrumb/toc.json
 feedback_system: Standard
 feedback_help_link_type: ''
@@ -11,8 +14,7 @@ author: guywi-ms
 manager: orspodek
 ms.service: security
 ms.subservice: ''
-description: How to approach AI security for apps and data with Microsoft AI security capabilities.
-ms.date: 2026-11-10T00:00:00.0000000Z
+ms.date: 2026-11-10T00:00:00Z
 ai-usage: ai-assisted
 ms.update-cycle: 180-days
 ms.topic: concept-article
@@ -21,34 +23,23 @@ ms.collection:
 - msftsolution-overview
 - zerotrust-solution
 - msec-ai-copilot
-locale: en-us
 document_id: 22e02d8c-c3d8-b60b-e65d-c4d990f7a435
 document_version_independent_id: 22e02d8c-c3d8-b60b-e65d-c4d990f7a435
 original_content_git_url: https://github.com/MicrosoftDocs/security-pr/blob/live/security-docs/security-for-ai/posture.md
 site_name: Docs
 depot_name: MSDN.security-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.security-docs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_url: ''
 asset_id: security-for-ai/posture
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: security-docs/security-for-ai/posture.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/062d60c9-ee0f-402e-a046-b4e67c3572d6
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://authoring-docs-microsoft.poolparty.biz/devrel/17d3b3f6-a66e-4c69-9774-14a73c38e669
-platformId: d861c079-35f3-69b0-90e4-b8bcf25dd0b2
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/security/blob/main/security-docs/security-for-ai/posture.md
 ---
 
-# Build a strong security posture for AI | Microsoft Learn
+# Build a strong security posture for AI
 
 Your AI security posture is an important part of your overall security strategy. AI places priority on specific elements of a cybersecurity strategy, such as data protection. This article helps you develop your strategy and priorities for securing AI. Subsequent articles in this collection help you identify the specific elements of cybersecurity to prioritize as you adopt AI companions, tools, and new apps.
 

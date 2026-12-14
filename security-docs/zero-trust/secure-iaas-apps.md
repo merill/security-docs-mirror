@@ -1,15 +1,17 @@
 ---
-layout: Conceptual
 title: Overview - Apply Zero Trust principles to IaaS applications in Amazon Web Services (AWS) | Microsoft Learn
+description: This article gives an overview of how to apply Zero Trust principles to IaaS applications in Amazon Web Services (AWS).
 canonicalUrl: https://learn.microsoft.com/en-us/security/zero-trust/secure-iaas-apps
+platformId: 05bea99f-2573-27dd-b62a-a13fc04b36a1
+locale: en-us
 uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 breadcrumb_path: /security/breadcrumb/toc.json
 feedback_system: Standard
 feedback_help_link_type: ''
 ms.author: raynew
 author: rayne-wiselman
-description: This article gives an overview of how to apply Zero Trust principles to IaaS applications in Amazon Web Services (AWS).
-ms.date: 2026-11-04T00:00:00.0000000Z
+ms.date: 2026-11-04T00:00:00Z
 ms.service: security
 ms.subservice: zero-trust
 ms.topic: how-to
@@ -18,34 +20,23 @@ ms.collection:
 - msftsolution-awsiaas
 - msftwolution-overview
 - zerotrust-azure
-locale: en-us
 document_id: 25bba602-b79e-f60a-f397-a0b64dfc6b5a
 document_version_independent_id: 25bba602-b79e-f60a-f397-a0b64dfc6b5a
 original_content_git_url: https://github.com/MicrosoftDocs/security-pr/blob/live/security-docs/zero-trust/secure-iaas-apps.md
 site_name: Docs
 depot_name: MSDN.security-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.security-docs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_url: ''
 asset_id: zero-trust/secure-iaas-apps
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: security-docs/zero-trust/secure-iaas-apps.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/07bb3e10-d135-43ff-bc8b-360497cb39fa
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8a94907f-2511-4271-b5ca-ec7f2e75067c
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/12e559b9-eaf6-4aee-9af7-62334e15f863
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bffa8e88-f633-409d-a24d-083bdbc68872
-platformId: 05bea99f-2573-27dd-b62a-a13fc04b36a1
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/security/blob/main/security-docs/zero-trust/secure-iaas-apps.md
 ---
 
-# Overview - Apply Zero Trust principles to IaaS applications in Amazon Web Services (AWS) | Microsoft Learn
+# Overview - Apply Zero Trust principles to IaaS applications in Amazon Web Services (AWS)
 
 This article provides steps to apply the principles of Zero Trust to IaaS applications in Amazon Web Services (AWS):
 

@@ -1,15 +1,17 @@
 ---
-layout: Conceptual
 title: How do I apply Zero Trust principles to Microsoft Copilot? | Microsoft Learn
+description: How to apply Zero Trust principles to Microsoft Copilot.
 canonicalUrl: https://learn.microsoft.com/en-us/security/zero-trust/copilots/zero-trust-microsoft-365-copilot
+platformId: f7e16d8b-0830-1cba-19b0-a5aab8b7e83d
+locale: en-us
 uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 breadcrumb_path: /security/breadcrumb/toc.json
 feedback_system: Standard
 feedback_help_link_type: ''
 ms.author: raynew
 author: rayne-wiselman
-description: How to apply Zero Trust principles to Microsoft Copilot.
-ms.date: 2026-05-21T00:00:00.0000000Z
+ms.date: 2026-05-21T00:00:00Z
 ms.update-cycle: 180-days
 ms.service: security
 ms.subservice: zero-trust
@@ -22,36 +24,24 @@ ms.collection:
 - zerotrust-copilot
 - msec-ai-copilot
 - trust-pod
-ms.custom:
-- copilot-learning-hub
-locale: en-us
+ms.custom: copilot-learning-hub
 document_id: e2fb87ab-10b5-703b-2b20-036223d72547
 document_version_independent_id: e2fb87ab-10b5-703b-2b20-036223d72547
 original_content_git_url: https://github.com/MicrosoftDocs/security-pr/blob/live/security-docs/zero-trust/copilots/zero-trust-microsoft-365-copilot.md
 site_name: Docs
 depot_name: MSDN.security-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.security-docs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_url: ''
 asset_id: zero-trust/copilots/zero-trust-microsoft-365-copilot
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: security-docs/zero-trust/copilots/zero-trust-microsoft-365-copilot.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/46e3c7c4-fe77-4a6e-b40a-44c569819fa5
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1dd701e0-441f-4b0a-9806-aa47decc4e35
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/d0c6fab8-2d7d-4bb0-bf40-589e08d7c132
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0a2fc935-5977-4aa6-9f55-0be03bd2acb8
-platformId: f7e16d8b-0830-1cba-19b0-a5aab8b7e83d
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/security/blob/main/security-docs/zero-trust/copilots/zero-trust-microsoft-365-copilot.md
 ---
 
-# How do I apply Zero Trust principles to Microsoft Copilot? | Microsoft Learn
+# How do I apply Zero Trust principles to Microsoft Copilot?
 
 **Summary:** To apply Zero Trust principles to Microsoft Copilot, apply seven layers of protection in your Microsoft 365 tenant:
 

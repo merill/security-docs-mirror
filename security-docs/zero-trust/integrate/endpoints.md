@@ -1,48 +1,38 @@
 ---
-layout: Conceptual
 title: Endpoint integration overview | Microsoft Learn
+description: Independent software vendors (ISVs) can integrate their solutions with Microsoft Defender for Endpoint and Microsoft Intune to help customers adopt a Zero Trust model and keep their organizations secure.
 canonicalUrl: https://learn.microsoft.com/en-us/security/zero-trust/integrate/endpoints
+platformId: c327f1a8-f846-9b5a-75ee-450891274c2e
+locale: en-us
 uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 breadcrumb_path: /security/breadcrumb/toc.json
 feedback_system: Standard
 feedback_help_link_type: ''
 ms.author: jricketts
 author: janicericketts
-description: Independent software vendors (ISVs) can integrate their solutions with Microsoft Defender for Endpoint and Microsoft Intune to help customers adopt a Zero Trust model and keep their organizations secure.
-ms.date: 2026-11-04T00:00:00.0000000Z
+ms.date: 2026-11-04T00:00:00Z
 ms.service: security
 ms.subservice: zero-trust
 ms.topic: integration
-ms.collection:
-- zerotrust-partner
-locale: en-us
+ms.collection: zerotrust-partner
 document_id: 33af8e73-0325-b9d9-49bd-fc04d27ad560
 document_version_independent_id: 67f7e919-b2c3-4fee-fd4b-f1ae0c6c259c
 original_content_git_url: https://github.com/MicrosoftDocs/security-pr/blob/live/security-docs/zero-trust/integrate/endpoints.md
 site_name: Docs
 depot_name: MSDN.security-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.security-docs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_url: ''
 asset_id: zero-trust/integrate/endpoints
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: security-docs/zero-trust/integrate/endpoints.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-platformId: c327f1a8-f846-9b5a-75ee-450891274c2e
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/security/blob/main/security-docs/zero-trust/integrate/endpoints.md
 ---
 
-# Endpoint integration overview | Microsoft Learn
+# Endpoint integration overview
 
 ![](../media/icon-endpoints-medium.png)
 

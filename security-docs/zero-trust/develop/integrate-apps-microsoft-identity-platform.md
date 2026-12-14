@@ -1,45 +1,39 @@
 ---
-layout: Conceptual
 title: Integrate apps with Microsoft Entra ID | Microsoft Learn
+description: Build and integrate apps to secure in the enterprise. Understand how to securely integrate your app with Microsoft Entra ID and the Microsoft identity platform.
 canonicalUrl: https://learn.microsoft.com/en-us/security/zero-trust/develop/integrate-apps-microsoft-identity-platform
+platformId: 8b188b06-3d69-e6d5-956d-fcc82f0db30d
+locale: en-us
 uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 breadcrumb_path: /security/breadcrumb/toc.json
 feedback_system: Standard
 feedback_help_link_type: ''
 ms.author: jricketts
 author: janicericketts
-description: Build and integrate apps to secure in the enterprise. Understand how to securely integrate your app with Microsoft Entra ID and the Microsoft identity platform.
-ms.date: 2025-04-18T00:00:00.0000000Z
+ms.date: 2025-04-18T00:00:00Z
 ms.subservice: zero-trust
 ms.topic: how-to
 ms.service: security
 ms.custom: template-concept
-ms.collection:
-- zerotrust-dev
-locale: en-us
+ms.collection: zerotrust-dev
 document_id: 310e9ffb-b50a-212d-71d7-c366b9c85cea
 document_version_independent_id: 310e9ffb-b50a-212d-71d7-c366b9c85cea
 original_content_git_url: https://github.com/MicrosoftDocs/security-pr/blob/live/security-docs/zero-trust/develop/integrate-apps-microsoft-identity-platform.md
 site_name: Docs
 depot_name: MSDN.security-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.security-docs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_url: ''
 asset_id: zero-trust/develop/integrate-apps-microsoft-identity-platform
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: security-docs/zero-trust/develop/integrate-apps-microsoft-identity-platform.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-platformId: 8b188b06-3d69-e6d5-956d-fcc82f0db30d
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/security/blob/main/security-docs/zero-trust/develop/integrate-apps-microsoft-identity-platform.md
 ---
 
-# Integrate apps with Microsoft Entra ID | Microsoft Learn
+# Integrate apps with Microsoft Entra ID
 
 As a developer, you can build and integrate apps that IT pros can secure in the enterprise. This article helps you to understand how to [use Zero Trust principles](overview) to securely integrate your app with Microsoft Entra ID and the Microsoft identity platform.
 

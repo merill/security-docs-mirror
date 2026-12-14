@@ -1,49 +1,40 @@
 ---
-layout: Conceptual
 title: What Is the Zero Trust Assessment? | Microsoft Learn
+description: Use the Zero Trust Assessment to check Microsoft 365 and Azure configuration across seven pillars, review findings, and plan security improvements.
 canonicalUrl: https://learn.microsoft.com/en-us/security/zero-trust/assessment/overview
+platformId: 08b7a66c-3fc0-d7b4-52bb-8faa1001ae6b
+locale: en-us
 uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 breadcrumb_path: /security/breadcrumb/toc.json
 feedback_system: Standard
 feedback_help_link_type: ''
 ms.author: mas
 author: MarkSimos
-description: Use the Zero Trust Assessment to check Microsoft 365 and Azure configuration across seven pillars, review findings, and plan security improvements.
 ms.service: security
 ms.subservice: zero-trust
 ms.topic: overview
-ms.date: 2026-11-11T00:00:00.0000000Z
+ms.date: 2026-11-11T00:00:00Z
 ms.custom: msecd-doc-authoring-1032
 ms.reviewer: joflore
 ai-usage: ai-assisted
-locale: en-us
 document_id: 6c83bbaa-56db-1823-ab2e-e4c568aaf992
 document_version_independent_id: 6c83bbaa-56db-1823-ab2e-e4c568aaf992
 original_content_git_url: https://github.com/MicrosoftDocs/security-pr/blob/live/security-docs/zero-trust/assessment/overview.md
 site_name: Docs
 depot_name: MSDN.security-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.security-docs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_url: ''
 asset_id: zero-trust/assessment/overview
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: security-docs/zero-trust/assessment/overview.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1dd701e0-441f-4b0a-9806-aa47decc4e35
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0a2fc935-5977-4aa6-9f55-0be03bd2acb8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-platformId: 08b7a66c-3fc0-d7b4-52bb-8faa1001ae6b
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/security/blob/main/security-docs/zero-trust/assessment/overview.md
 ---
 
-# What Is the Zero Trust Assessment? | Microsoft Learn
+# What Is the Zero Trust Assessment?
 
 The Zero Trust Assessment is a community PowerShell module that checks your Microsoft 365 tenant and Azure configuration against security recommendations. Use its reports to review findings and plan improvements across seven Zero Trust pillars.
 

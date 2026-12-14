@@ -1,47 +1,38 @@
 ---
-layout: Conceptual
 title: Developing a privileged access strategy - Privileged access | Microsoft Learn
+description: A good strategy is critical on your privileged access journey
 canonicalUrl: https://learn.microsoft.com/en-us/security/privileged-access-workstations/privileged-access-strategy
+platformId: fd101ee5-88ad-3feb-934c-ead45d111f50
+locale: en-us
 uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 breadcrumb_path: /security/breadcrumb/toc.json
 feedback_system: None
 feedback_help_link_type: ''
 ms.author: raynew
 author: rayne-wiselman
-description: A good strategy is critical on your privileged access journey
 ms.service: security
 ms.subservice: privileged-access
 ms.topic: best-practice
-ms.date: 2024-06-20T00:00:00.0000000Z
+ms.date: 2024-06-20T00:00:00Z
 ms.reviewer: mas
-locale: en-us
 document_id: 408cf419-f665-f7b1-d9a3-900173bcd614
 document_version_independent_id: 408cf419-f665-f7b1-d9a3-900173bcd614
 original_content_git_url: https://github.com/MicrosoftDocs/security-pr/blob/live/security-docs/privileged-access-workstations/privileged-access-strategy.md
 site_name: Docs
 depot_name: MSDN.security-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.security-docs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_url: ''
 asset_id: privileged-access-workstations/privileged-access-strategy
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: security-docs/privileged-access-workstations/privileged-access-strategy.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/486161dc-fa28-4625-9b1c-1a21d690bc8d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://authoring-docs-microsoft.poolparty.biz/devrel/07bb3e10-d135-43ff-bc8b-360497cb39fa
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5dd28c86-729c-4723-ab5a-57e26fcec2a8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://authoring-docs-microsoft.poolparty.biz/devrel/12e559b9-eaf6-4aee-9af7-62334e15f863
-platformId: fd101ee5-88ad-3feb-934c-ead45d111f50
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/security/blob/main/security-docs/privileged-access-workstations/privileged-access-strategy.md
 ---
 
-# Developing a privileged access strategy - Privileged access | Microsoft Learn
+# Developing a privileged access strategy - Privileged access
 
 Microsoft recommends adopting this privileged access strategy to rapidly lower the risks to your organization from high impact and high likelihood attacks on privileged access.
 

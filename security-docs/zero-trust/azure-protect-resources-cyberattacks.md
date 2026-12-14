@@ -1,15 +1,17 @@
 ---
-layout: Conceptual
 title: How do I protect my Azure resources from destructive cyberattacks? | Microsoft Learn
+description: Learn how to protect your Azure resources from destructive cyberattacks.
 canonicalUrl: https://learn.microsoft.com/en-us/security/zero-trust/azure-protect-resources-cyberattacks
+platformId: fd04390d-3799-a943-5b9d-29ee50e32a96
+locale: en-us
 uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 breadcrumb_path: /security/breadcrumb/toc.json
 feedback_system: Standard
 feedback_help_link_type: ''
 ms.author: raynew
 author: rayne-wiselman
-description: Learn how to protect your Azure resources from destructive cyberattacks.
-ms.date: 2024-06-17T00:00:00.0000000Z
+ms.date: 2024-06-17T00:00:00Z
 ms.service: security
 ms.reviewer: sdolgin
 ms.subservice: zero-trust
@@ -19,34 +21,23 @@ ms.collection:
 - msftsolution-scenario
 - zerotrust-solution
 - zerotrust-azure
-locale: en-us
 document_id: 50fcfd8f-9709-9d1e-b4f5-f9d52b6fc0f4
 document_version_independent_id: 50fcfd8f-9709-9d1e-b4f5-f9d52b6fc0f4
 original_content_git_url: https://github.com/MicrosoftDocs/security-pr/blob/live/security-docs/zero-trust/azure-protect-resources-cyberattacks.md
 site_name: Docs
 depot_name: MSDN.security-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.security-docs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_url: ''
 asset_id: zero-trust/azure-protect-resources-cyberattacks
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: security-docs/zero-trust/azure-protect-resources-cyberattacks.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2ed91286-6cf7-4b83-810d-75d0ee3b09dd
-- https://authoring-docs-microsoft.poolparty.biz/devrel/aebdc4a3-c54b-4eea-94e3-663d5e166f57
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/6735bd7e-4f7b-457d-b58c-29e6f0198677
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1baec8e6-ab38-4b56-bb59-f6282d94f311
-platformId: fd04390d-3799-a943-5b9d-29ee50e32a96
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/security/blob/main/security-docs/zero-trust/azure-protect-resources-cyberattacks.md
 ---
 
-# How do I protect my Azure resources from destructive cyberattacks? | Microsoft Learn
+# How do I protect my Azure resources from destructive cyberattacks?
 
 This article provides steps to apply the [principles of Zero Trust](zero-trust-overview) to protect your Microsoft Azure resources from destructive cyberattacks in the following ways:
 

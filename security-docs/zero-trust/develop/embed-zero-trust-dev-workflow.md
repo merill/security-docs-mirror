@@ -1,49 +1,39 @@
 ---
-layout: Conceptual
 title: Embed Zero Trust security into your developer workflow | Microsoft Learn
+description: Learn how to develop your apps using Zero Trust principles so that you can innovate quickly and securely.
 canonicalUrl: https://learn.microsoft.com/en-us/security/zero-trust/develop/embed-zero-trust-dev-workflow
+platformId: f887ecbe-ff50-9f49-b37d-0791b03064d8
+locale: en-us
 uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 breadcrumb_path: /security/breadcrumb/toc.json
 feedback_system: Standard
 feedback_help_link_type: ''
 ms.author: jricketts
 author: janicericketts
-description: Learn how to develop your apps using Zero Trust principles so that you can innovate quickly and securely.
 ms.subservice: zero-trust
 ms.topic: best-practice
 ms.service: security
-ms.date: 2025-04-18T00:00:00.0000000Z
+ms.date: 2025-04-18T00:00:00Z
 ms.custom: template-concept
-ms.collection:
-- zerotrust-dev
-locale: en-us
+ms.collection: zerotrust-dev
 document_id: 7d6c1886-8c5b-0be2-ab9c-0fa5e5e2369e
 document_version_independent_id: 7d6c1886-8c5b-0be2-ab9c-0fa5e5e2369e
 original_content_git_url: https://github.com/MicrosoftDocs/security-pr/blob/live/security-docs/zero-trust/develop/embed-zero-trust-dev-workflow.md
 site_name: Docs
 depot_name: MSDN.security-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.security-docs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_url: ''
 asset_id: zero-trust/develop/embed-zero-trust-dev-workflow
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: security-docs/zero-trust/develop/embed-zero-trust-dev-workflow.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9bdc1705-9b40-49d6-8377-caa0b71fda66
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/686ed158-d915-41e9-9760-efa46ba88f6d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: f887ecbe-ff50-9f49-b37d-0791b03064d8
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/security/blob/main/security-docs/zero-trust/develop/embed-zero-trust-dev-workflow.md
 ---
 
-# Embed Zero Trust security into your developer workflow | Microsoft Learn
+# Embed Zero Trust security into your developer workflow
 
 As a developer, you need to feel confident and secure to move at speed. The need for security starts as soon as you clone your code. In this article, you learn how to [develop using Zero Trust principles](overview) so that you can innovate quickly and securely. The [Zero Trust security strategy](../zero-trust-overview) and approach for designing and implementing applications comprises these principles:
 

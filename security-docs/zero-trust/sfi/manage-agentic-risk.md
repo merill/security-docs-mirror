@@ -1,15 +1,17 @@
 ---
-layout: Conceptual
 title: Reduce autonomous agentic AI risk | Microsoft Learn
+description: Learn about automnomous agentic AI system risk, and how to reduce it.
 canonicalUrl: https://learn.microsoft.com/en-us/security/zero-trust/sfi/manage-agentic-risk
+platformId: 8b71d952-e74e-0747-4df6-ec9c096b592a
+locale: en-us
 uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 breadcrumb_path: /security/breadcrumb/toc.json
 feedback_system: Standard
 feedback_help_link_type: ''
 ms.author: raynew
 author: rayne-wiselman
-description: Learn about automnomous agentic AI system risk, and how to reduce it.
-ms.date: 2026-11-04T00:00:00.0000000Z
+ms.date: 2026-11-04T00:00:00Z
 ms.service: security
 ms.subservice: zero-trust
 ms.topic: design-pattern
@@ -17,34 +19,23 @@ ms.collection:
 - highpri
 - zerotrust
 - sfi-zerotrust
-locale: en-us
 document_id: ef8fea68-e39e-3d15-97fb-c50aeb9156fb
 document_version_independent_id: ef8fea68-e39e-3d15-97fb-c50aeb9156fb
 original_content_git_url: https://github.com/MicrosoftDocs/security-pr/blob/live/security-docs/zero-trust/sfi/manage-agentic-risk.md
 site_name: Docs
 depot_name: MSDN.security-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.security-docs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_url: ''
 asset_id: zero-trust/sfi/manage-agentic-risk
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: security-docs/zero-trust/sfi/manage-agentic-risk.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/07bb3e10-d135-43ff-bc8b-360497cb39fa
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/062d60c9-ee0f-402e-a046-b4e67c3572d6
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/12e559b9-eaf6-4aee-9af7-62334e15f863
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://authoring-docs-microsoft.poolparty.biz/devrel/17d3b3f6-a66e-4c69-9774-14a73c38e669
-platformId: 8b71d952-e74e-0747-4df6-ec9c096b592a
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/security/blob/main/security-docs/zero-trust/sfi/manage-agentic-risk.md
 ---
 
-# Reduce autonomous agentic AI risk | Microsoft Learn
+# Reduce autonomous agentic AI risk
 
 **Pillar name: Monitor and detect threats** **Pattern name: Reduce autonomous agentic AI system risk**
 

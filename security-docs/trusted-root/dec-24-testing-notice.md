@@ -1,38 +1,36 @@
 ---
-layout: Conceptual
 title: December 2024 Test Environment Deployment Notice - Microsoft Trusted Root Program | Microsoft Learn
+description: This document provides details about the changes made to the test staging platform in December 2024.
 canonicalUrl: https://learn.microsoft.com/en-us/security/trusted-root/dec-24-testing-notice
+platformId: 0e76e4c0-55c2-54f9-cda6-8f86eaa6beed
+locale: en-us
 uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 breadcrumb_path: /security/breadcrumb/toc.json
 feedback_system: Standard
 feedback_help_link_type: ''
 ms.author: tahminaahmad
 author: tahminaahmad
-description: This document provides details about the changes made to the test staging platform in December 2024.
-ms.date: 2024-12-16T00:00:00.0000000Z
+ms.date: 2024-12-16T00:00:00Z
 ms.service: security
 ms.topic: release-notes
-locale: en-us
 document_id: 0aa799cf-0ea1-d984-6139-1f25de7cd3c0
 document_version_independent_id: 0aa799cf-0ea1-d984-6139-1f25de7cd3c0
 original_content_git_url: https://github.com/MicrosoftDocs/security-pr/blob/live/security-docs/trusted-root/dec-24-testing-notice.md
 site_name: Docs
 depot_name: MSDN.security-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.security-docs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_url: ''
 asset_id: trusted-root/dec-24-testing-notice
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: security-docs/trusted-root/dec-24-testing-notice.md
-cmProducts: []
-platformId: 0e76e4c0-55c2-54f9-cda6-8f86eaa6beed
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/security/blob/main/security-docs/trusted-root/dec-24-testing-notice.md
 ---
 
-# December 2024 Test Environment Deployment Notice - Microsoft Trusted Root Program | Microsoft Learn
+# December 2024 Test Environment Deployment Notice - Microsoft Trusted Root Program
 
 On December 9, 2024, the Microsoft Trusted Root Program updated the test staging platform with root certificates that are planned for a future release. Currently, the new certificates have a Distrust date of November 11, 2024. Once these certificates are tested and incorporated to a future release, the November 11, 2024, date will change to match the date when the new certificates are released. This will be no earlier than February 25, 2025.
 

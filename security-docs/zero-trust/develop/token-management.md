@@ -1,49 +1,39 @@
 ---
-layout: Conceptual
 title: Manage tokens for Zero Trust | Microsoft Learn
+description: Learn how to build security into applications with ID tokens, access tokens, and security tokens from the Microsoft identity platform.
 canonicalUrl: https://learn.microsoft.com/en-us/security/zero-trust/develop/token-management
+platformId: 07808fec-dbc3-89a1-0b8d-4223cf0750ca
+locale: en-us
 uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 breadcrumb_path: /security/breadcrumb/toc.json
 feedback_system: Standard
 feedback_help_link_type: ''
 ms.author: jricketts
 author: janicericketts
-description: Learn how to build security into applications with ID tokens, access tokens, and security tokens from the Microsoft identity platform.
 ms.subservice: zero-trust
 ms.topic: best-practice
-ms.date: 2025-02-24T00:00:00.0000000Z
+ms.date: 2025-02-24T00:00:00Z
 ms.custom: template-concept
 ms.service: security
-ms.collection:
-- zerotrust-dev
-locale: en-us
+ms.collection: zerotrust-dev
 document_id: 29529eb8-439b-6ba9-ff6f-dddefd697b73
 document_version_independent_id: 29529eb8-439b-6ba9-ff6f-dddefd697b73
 original_content_git_url: https://github.com/MicrosoftDocs/security-pr/blob/live/security-docs/zero-trust/develop/token-management.md
 site_name: Docs
 depot_name: MSDN.security-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.security-docs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_url: ''
 asset_id: zero-trust/develop/token-management
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: security-docs/zero-trust/develop/token-management.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5f286262-a4cb-47f4-92d3-dc24f172492b
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1e31b9be-b6e9-4221-a20b-d1460dbd5dfa
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90571f66-8410-4272-8117-79ce87fc2dcc
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8d63a4c4-4889-43b4-a98e-8e50dbfdb083
-platformId: 07808fec-dbc3-89a1-0b8d-4223cf0750ca
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/security/blob/main/security-docs/zero-trust/develop/token-management.md
 ---
 
-# Manage tokens for Zero Trust | Microsoft Learn
+# Manage tokens for Zero Trust
 
 In [Zero Trust application development](overview), it's important to specifically define your application's intention and its resource access requirements. Your app should request only the access it requires to function as intended. This article helps you, as a developer, to build security into your applications with [ID tokens](/en-us/entra/identity-platform/id-tokens), [access tokens](/en-us/entra/identity-platform/access-tokens), and [security tokens](/en-us/entra/identity-platform/security-tokens) that your app can receive from the [Microsoft identity platform](/en-us/entra/identity-platform/)*.*
 

@@ -1,41 +1,36 @@
 ---
-layout: Conceptual
 title: Microsoft Defender Challenge | Microsoft Learn
+description: This article provides information about the Microsoft Defender Challenge.
 canonicalUrl: https://learn.microsoft.com/en-us/security/challenge/defender-challenge
+platformId: 40d59cda-c92a-e0d5-7480-5e739724e153
+locale: en-us
 uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 breadcrumb_path: /security/breadcrumb/toc.json
 feedback_system: Standard
 feedback_help_link_type: ''
 ms.author: ralyon
 author: raelyon
-description: This article provides information about the Microsoft Defender Challenge.
 ms.service: security
 ms.topic: concept-article
-ms.date: 2026-07-29T00:00:00.0000000Z
+ms.date: 2026-07-29T00:00:00Z
 ai-usage: ai-assisted
-locale: en-us
 document_id: 32607dc3-60a6-7f79-4df6-8f3e9789377a
 document_version_independent_id: 32607dc3-60a6-7f79-4df6-8f3e9789377a
 original_content_git_url: https://github.com/MicrosoftDocs/security-pr/blob/live/security-docs/challenge/defender-challenge.md
 site_name: Docs
 depot_name: MSDN.security-docs
-page_type: conceptual
+schema: Conceptual
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.security-docs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_url: ''
 asset_id: challenge/defender-challenge
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: security-docs/challenge/defender-challenge.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-platformId: 40d59cda-c92a-e0d5-7480-5e739724e153
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/security/blob/main/security-docs/challenge/defender-challenge.md
 ---
 
-# Microsoft Defender Challenge | Microsoft Learn
+# Microsoft Defender Challenge
 
 ![Security credentials banner with text that says defend skill up get certified.](/en-us/security/media/challenge/hero-credentials-with-text.png)
 

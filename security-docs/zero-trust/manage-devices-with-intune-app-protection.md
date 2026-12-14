@@ -1,17 +1,19 @@
 ---
-layout: Conceptual
 title: Step 1. Implement App Protection Policies | Microsoft Learn
+description: Configure mobile app protection with App Protection policies (APP) to prevent specified corporate data from being copied and pasted to other apps.
 canonicalUrl: https://learn.microsoft.com/en-us/security/zero-trust/manage-devices-with-intune-app-protection
+platformId: 938cbba3-b2eb-c72f-4861-8ab85ec0f083
+locale: en-us
 uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 breadcrumb_path: /security/breadcrumb/toc.json
 feedback_system: Standard
 feedback_help_link_type: ''
 ms.author: raynew
 author: rayne-wiselman
 ms.subservice: zero-trust
-ms.date: 2025-03-14T00:00:00.0000000Z
+ms.date: 2025-03-14T00:00:00Z
 ms.topic: how-to
-description: Configure mobile app protection with App Protection policies (APP) to prevent specified corporate data from being copied and pasted to other apps.
 ms.service: security
 ms.localizationpriority: high
 ms.collection:
@@ -20,36 +22,25 @@ ms.collection:
 - m365solution-managedevices
 - m365solution-scenario
 - zerotrust-solution
-ms.custom: 
-keywords: 
-locale: en-us
+ms.custom: ''
+keywords: ''
 document_id: 7bf7286c-ce8e-7f08-5ac8-03f27f4a5f9f
 document_version_independent_id: 7bf7286c-ce8e-7f08-5ac8-03f27f4a5f9f
 original_content_git_url: https://github.com/MicrosoftDocs/security-pr/blob/live/security-docs/zero-trust/manage-devices-with-intune-app-protection.md
 site_name: Docs
 depot_name: MSDN.security-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.security-docs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_url: ''
 asset_id: zero-trust/manage-devices-with-intune-app-protection
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: security-docs/zero-trust/manage-devices-with-intune-app-protection.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/7ebba99b-05c3-4387-8883-f7bbf6632cb8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/006ab567-b18c-4cf1-9a25-c24daa46ede1
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 938cbba3-b2eb-c72f-4861-8ab85ec0f083
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/security/blob/main/security-docs/zero-trust/manage-devices-with-intune-app-protection.md
 ---
 
-# Step 1. Implement App Protection Policies | Microsoft Learn
+# Step 1. Implement App Protection Policies
 
 Microsoft Intune app protection policies, sometimes referred to as Mobile Application Management (MAM), protect corporate data even if a device itself is not managed. This allows you to enable bring-your-own (BYO) and personal devices at work where users might be reluctant to "enroll" their device into management. App protection policies ensure corporate data in the apps you specify can't be copied and pasted to other apps on the device.
 

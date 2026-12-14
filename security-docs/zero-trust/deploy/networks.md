@@ -1,45 +1,39 @@
 ---
-layout: Conceptual
 title: Secure networks with SASE, Zero Trust, and AI | Microsoft Learn
+description: Learn how to secure networks using a Zero Trust strategy with Secure Access Service Edge (SASE) and Secure Service Edge (SSE) solutions.
 canonicalUrl: https://learn.microsoft.com/en-us/security/zero-trust/deploy/networks
+platformId: 1ff41ffb-7da5-2682-9526-b476f9fd722b
+locale: en-us
 uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 breadcrumb_path: /security/breadcrumb/toc.json
 feedback_system: Standard
 feedback_help_link_type: ''
 ms.author: raynew
 author: rayne-wiselman
-description: Learn how to secure networks using a Zero Trust strategy with Secure Access Service Edge (SASE) and Secure Service Edge (SSE) solutions.
-ms.date: 2026-11-04T00:00:00.0000000Z
+ms.date: 2026-11-04T00:00:00Z
 ms.service: security
 manager: femila
 ms.subservice: zero-trust
 ms.topic: concept-article
-ms.collection:
-- zerotrust-pillar
-locale: en-us
+ms.collection: zerotrust-pillar
 document_id: bdd181bb-bc04-14db-acfb-aa588aa7b0d3
 document_version_independent_id: 2e28c852-dea5-0cb3-a791-f0c161a92c0c
 original_content_git_url: https://github.com/MicrosoftDocs/security-pr/blob/live/security-docs/zero-trust/deploy/networks.md
 site_name: Docs
 depot_name: MSDN.security-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.security-docs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_url: ''
 asset_id: zero-trust/deploy/networks
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: security-docs/zero-trust/deploy/networks.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-platformId: 1ff41ffb-7da5-2682-9526-b476f9fd722b
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/security/blob/main/security-docs/zero-trust/deploy/networks.md
 ---
 
-# Secure networks with SASE, Zero Trust, and AI | Microsoft Learn
+# Secure networks with SASE, Zero Trust, and AI
 
 Network security is evolving beyond the traditional perimeter, which was once tied to the physical boundaries of data centers. Today, the perimeter is dynamic—extending to users, devices, and data wherever they are. This shift drives the adoption of risk-based policies that isolate hosts, enforce encryption, segment networks, and places controls closer to applications and data.
 

@@ -1,15 +1,17 @@
 ---
-layout: Conceptual
 title: How do I apply Zero Trust principles to Microsoft Copilot Chat for web-grounded prompts? | Microsoft Learn
+description: How to apply Zero Trust principles to Microsoft Copilot Chat for web-grounded prompts.
 canonicalUrl: https://learn.microsoft.com/en-us/security/zero-trust/copilots/zero-trust-microsoft-copilot
+platformId: 972dea4c-e928-3e8d-d150-d23f6c82efd2
+locale: en-us
 uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 breadcrumb_path: /security/breadcrumb/toc.json
 feedback_system: Standard
 feedback_help_link_type: ''
 ms.author: raynew
 author: rayne-wiselman
-description: How to apply Zero Trust principles to Microsoft Copilot Chat for web-grounded prompts.
-ms.date: 2026-05-21T00:00:00.0000000Z
+ms.date: 2026-05-21T00:00:00Z
 ms.update-cycle: 180-days
 ms.service: security
 ms.subservice: zero-trust
@@ -22,34 +24,24 @@ ms.collection:
 - zerotrust-solution
 - zerotrust-copilot
 - trust-pod
-ms.custom:
-- copilot-learning-hub
-locale: en-us
+ms.custom: copilot-learning-hub
 document_id: f0858a97-bcad-9b0e-4fb8-afd9c4196162
 document_version_independent_id: f0858a97-bcad-9b0e-4fb8-afd9c4196162
 original_content_git_url: https://github.com/MicrosoftDocs/security-pr/blob/live/security-docs/zero-trust/copilots/zero-trust-microsoft-copilot.md
 site_name: Docs
 depot_name: MSDN.security-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.security-docs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_url: ''
 asset_id: zero-trust/copilots/zero-trust-microsoft-copilot
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: security-docs/zero-trust/copilots/zero-trust-microsoft-copilot.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/46e3c7c4-fe77-4a6e-b40a-44c569819fa5
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5287f575-02f0-405f-92b7-800456526b0c
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/d0c6fab8-2d7d-4bb0-bf40-589e08d7c132
-- https://authoring-docs-microsoft.poolparty.biz/devrel/06e86142-34c2-4b94-ab9c-9477c21f7152
-platformId: 972dea4c-e928-3e8d-d150-d23f6c82efd2
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/security/blob/main/security-docs/zero-trust/copilots/zero-trust-microsoft-copilot.md
 ---
 
-# How do I apply Zero Trust principles to Microsoft Copilot Chat for web-grounded prompts? | Microsoft Learn
+# How do I apply Zero Trust principles to Microsoft Copilot Chat for web-grounded prompts?
 
 **Summary:** To apply Zero Trust principles to Microsoft Copilot Chat, you need to:
 

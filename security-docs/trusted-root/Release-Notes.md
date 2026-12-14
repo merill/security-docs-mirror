@@ -1,38 +1,36 @@
 ---
-layout: Conceptual
 title: Release notes - Microsoft Trusted Root Certificate Program | Microsoft Learn
+description: This document gives details about the changes made monthly to the root store.
 canonicalUrl: https://learn.microsoft.com/en-us/security/trusted-root/release-notes
+platformId: 49fe9a95-9e85-cfb2-46c4-5f93554f8a2f
+locale: en-us
 uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 breadcrumb_path: /security/breadcrumb/toc.json
 feedback_system: Standard
 feedback_help_link_type: ''
 ms.author: hasokol
 author: hasokol-ms
-description: This document gives details about the changes made monthly to the root store.
-ms.date: 2025-02-20T00:00:00.0000000Z
+ms.date: 2025-02-20T00:00:00Z
 ms.service: security
 ms.topic: release-notes
-locale: en-us
 document_id: 8f49f89a-c1ac-60ae-b112-a314da7c2c01
 document_version_independent_id: d1111d9a-28b1-7a62-2471-9b962c926b51
 original_content_git_url: https://github.com/MicrosoftDocs/security-pr/blob/live/security-docs/trusted-root/Release-Notes.md
 site_name: Docs
 depot_name: MSDN.security-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.security-docs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_url: ''
 asset_id: trusted-root/release-notes
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: security-docs/trusted-root/Release-Notes.md
-cmProducts: []
-platformId: 49fe9a95-9e85-cfb2-46c4-5f93554f8a2f
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/security/blob/main/security-docs/trusted-root/Release-Notes.md
 ---
 
-# Release notes - Microsoft Trusted Root Certificate Program | Microsoft Learn
+# Release notes - Microsoft Trusted Root Certificate Program
 
 The Microsoft Trusted Root Certificate Program releases changes to our Root Store on a monthly cadence, except for December. The public can expect the following cadence for releases:
 

@@ -1,47 +1,38 @@
 ---
-layout: Conceptual
 title: Zero Trust Security with Microsoft Sentinel and Defender XDR | Microsoft Learn
+description: Transform your security posture with Microsoft Sentinel and Defender XDR. Benefit from AI-powered threat detection and incident response for Zero Trust.
 canonicalUrl: https://learn.microsoft.com/en-us/security/zero-trust/siem-xdr-implement
+platformId: c80b973b-804a-d42a-f0fb-c6abd85cb04b
+locale: en-us
 uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 breadcrumb_path: /security/breadcrumb/toc.json
 feedback_system: Standard
 feedback_help_link_type: ''
 ms.author: raynew
 author: rayne-wiselman
-description: Transform your security posture with Microsoft Sentinel and Defender XDR. Benefit from AI-powered threat detection and incident response for Zero Trust.
 ms.subservice: zero-trust
 manager: raynemw
-ms.date: 2025-02-05T00:00:00.0000000Z
+ms.date: 2025-02-05T00:00:00Z
 ms.topic: how-to
 ms.service: security
-locale: en-us
 document_id: c601f7d9-73a3-19eb-3c5b-1bfb5e95fc07
 document_version_independent_id: c601f7d9-73a3-19eb-3c5b-1bfb5e95fc07
 original_content_git_url: https://github.com/MicrosoftDocs/security-pr/blob/live/security-docs/zero-trust/siem-xdr-implement.md
 site_name: Docs
 depot_name: MSDN.security-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.security-docs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_url: ''
 asset_id: zero-trust/siem-xdr-implement
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: security-docs/zero-trust/siem-xdr-implement.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1577a46d-8446-40bd-bfae-0578362f4d94
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8a94907f-2511-4271-b5ca-ec7f2e75067c
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/cdf3f22d-5420-4d59-a2bf-66d6b3d9c828
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bffa8e88-f633-409d-a24d-083bdbc68872
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-platformId: c80b973b-804a-d42a-f0fb-c6abd85cb04b
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/security/blob/main/security-docs/zero-trust/siem-xdr-implement.md
 ---
 
-# Zero Trust Security with Microsoft Sentinel and Defender XDR | Microsoft Learn
+# Zero Trust Security with Microsoft Sentinel and Defender XDR
 
 Microsoft Defender XDR is an extended detection and response (XDR) solution that complements Microsoft Sentinel. An XDR pulls raw telemetry data from multiple services like cloud applications, email security, identity, and access management.
 

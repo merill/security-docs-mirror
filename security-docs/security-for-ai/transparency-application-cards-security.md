@@ -1,8 +1,11 @@
 ---
-layout: Conceptual
 title: 'Application cards: Transparency documentation for Microsoft AI security products | Microsoft Learn'
+description: Application cards for Microsoft AI security products, including Microsoft Security Copilot, Microsoft Purview, Microsoft Defender, and Microsoft Sentinel.
 canonicalUrl: https://learn.microsoft.com/en-us/security/security-for-ai/transparency-application-cards-security
+platformId: 566f7b39-ee7d-4b8f-88ff-91f57b6df2c7
+locale: en-us
 uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 breadcrumb_path: /security/breadcrumb/toc.json
 feedback_system: Standard
 feedback_help_link_type: ''
@@ -11,41 +14,29 @@ author: guywi-ms
 manager: orspodek
 ms.service: security
 ms.subservice: security-for-ai
-description: Application cards for Microsoft AI security products, including Microsoft Security Copilot, Microsoft Purview, Microsoft Defender, and Microsoft Sentinel.
-ms.date: 2026-06-17T00:00:00.0000000Z
+ms.date: 2026-06-17T00:00:00Z
 ms.topic: overview
 ms.collection:
 - msftsolution-security-for-ai
 - msec-ai-copilot
 ai-usage: ai-assisted
-locale: en-us
 document_id: 546ffef4-43bf-fc2c-b492-e44255604638
 document_version_independent_id: 546ffef4-43bf-fc2c-b492-e44255604638
 original_content_git_url: https://github.com/MicrosoftDocs/security-pr/blob/live/security-docs/security-for-ai/transparency-application-cards-security.md
 site_name: Docs
 depot_name: MSDN.security-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.security-docs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_url: ''
 asset_id: security-for-ai/transparency-application-cards-security
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: security-docs/security-for-ai/transparency-application-cards-security.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/57eae111-0f3b-497e-be07-450fd1409dea
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/03921bea-3752-4ddc-98c2-5aa70db91565
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8a94907f-2511-4271-b5ca-ec7f2e75067c
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ac8bf8ab-8134-4c9a-9f2e-58b31575b492
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/09911d3e-3eb9-4c8d-ab86-ce80d8d36bbd
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bffa8e88-f633-409d-a24d-083bdbc68872
-platformId: 566f7b39-ee7d-4b8f-88ff-91f57b6df2c7
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/security/blob/main/security-docs/security-for-ai/transparency-application-cards-security.md
 ---
 
-# Application cards: Transparency documentation for Microsoft AI security products | Microsoft Learn
+# Application cards: Transparency documentation for Microsoft AI security products
 
 Application cards provide transparency into how Microsoft's AI-powered applications work. Each card covers the application's intended uses, capabilities, limitations, and the choices that influence its performance and behavior.
 

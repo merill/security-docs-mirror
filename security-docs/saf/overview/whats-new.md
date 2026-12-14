@@ -1,44 +1,37 @@
 ---
-layout: Conceptual
 title: What's new in Microsoft security guidance | Microsoft Learn
+description: Discover significant customer-visible updates across Microsoft security guidance, including Zero Trust, SAF, AI security, security disciplines, standards, best practices, and applicable SFI lessons.
 canonicalUrl: https://learn.microsoft.com/en-us/security/saf/overview/whats-new
+platformId: 966354a2-9e4b-2660-bb07-70a38958acca
+locale: en-us
 uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 breadcrumb_path: /security/breadcrumb/toc.json
 feedback_system: Standard
 feedback_help_link_type: ''
 ms.author: mas
 author: MarkSimos
-description: Discover significant customer-visible updates across Microsoft security guidance, including Zero Trust, SAF, AI security, security disciplines, standards, best practices, and applicable SFI lessons.
-ms.date: 2026-11-13T00:00:00.0000000Z
+ms.date: 2026-11-13T00:00:00Z
 ms.service: security
 ms.subservice: zero-trust
 ms.topic: whats-new
-locale: en-us
 document_id: 5652bd00-8984-27a4-0287-f59232170013
 document_version_independent_id: 5652bd00-8984-27a4-0287-f59232170013
 original_content_git_url: https://github.com/MicrosoftDocs/security-pr/blob/live/security-docs/saf/overview/whats-new.md
 site_name: Docs
 depot_name: MSDN.security-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../zero-trust/toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.security-docs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_url: ''
 asset_id: saf/overview/whats-new
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: security-docs/saf/overview/whats-new.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43093068-2dda-408b-b3fe-dfd705c84f78
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/e453d60d-ba7e-43bc-8028-ec38e6b62512
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-platformId: 966354a2-9e4b-2660-bb07-70a38958acca
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/security/blob/main/security-docs/saf/overview/whats-new.md
 ---
 
-# What's new in Microsoft security guidance | Microsoft Learn
+# What's new in Microsoft security guidance
 
 Use this page to discover significant customer-visible updates across the Microsoft Security Guidance Center and find guidance that can help you improve strategy, architecture, implementation plans, engineering, and security operations.
 

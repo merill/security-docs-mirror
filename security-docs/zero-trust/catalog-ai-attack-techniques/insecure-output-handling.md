@@ -1,47 +1,38 @@
 ---
-layout: Conceptual
 title: 3. Insecure Output Handling (Developer) | Microsoft Learn
+description: Covers how unsanitized AI output can be exploited to exfiltrate data or execute malicious code, and how to treat AI responses as untrusted input.
 canonicalUrl: https://learn.microsoft.com/en-us/security/zero-trust/catalog-ai-attack-techniques/insecure-output-handling
+platformId: b80a4777-bddc-25d9-5389-23fc246392ab
+locale: en-us
 uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 breadcrumb_path: /security/breadcrumb/toc.json
 feedback_system: Standard
 feedback_help_link_type: ''
 ms.author: ridive
 author: richarddiver-ms
-description: Covers how unsanitized AI output can be exploited to exfiltrate data or execute malicious code, and how to treat AI responses as untrusted input.
-ms.date: 2026-07-28T00:00:00.0000000Z
+ms.date: 2026-07-28T00:00:00Z
 ms.custom: msecd-doc-authoring-1012
 ms.topic: concept-article
 ms.service: security
 ms.subservice: zero-trust
-locale: en-us
 document_id: bbfedc19-051d-1ba7-ca36-29f14c91d19a
 document_version_independent_id: bbfedc19-051d-1ba7-ca36-29f14c91d19a
 original_content_git_url: https://github.com/MicrosoftDocs/security-pr/blob/live/security-docs/zero-trust/catalog-ai-attack-techniques/insecure-output-handling.md
 site_name: Docs
 depot_name: MSDN.security-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.security-docs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_url: ''
 asset_id: zero-trust/catalog-ai-attack-techniques/insecure-output-handling
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: security-docs/zero-trust/catalog-ai-attack-techniques/insecure-output-handling.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43093068-2dda-408b-b3fe-dfd705c84f78
-- https://authoring-docs-microsoft.poolparty.biz/devrel/cbe4ca68-43ac-4375-aba5-5945a6394c20
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/46e3c7c4-fe77-4a6e-b40a-44c569819fa5
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/e453d60d-ba7e-43bc-8028-ec38e6b62512
-- https://authoring-docs-microsoft.poolparty.biz/devrel/ced846cc-6a3c-4c8f-9dfb-3de0e90e2742
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/d0c6fab8-2d7d-4bb0-bf40-589e08d7c132
-platformId: b80a4777-bddc-25d9-5389-23fc246392ab
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/security/blob/main/security-docs/zero-trust/catalog-ai-attack-techniques/insecure-output-handling.md
 ---
 
-# 3. Insecure Output Handling (Developer) | Microsoft Learn
+# 3. Insecure Output Handling (Developer)
 
 Security researchers demonstrated in 2023 how an LLM’s response could be turned into an exploit. In one case, an attacker performed a prompt injection on Bing Chat that caused it to output a snippet of markdown for an image with a specially crafted URL. When rendered in a user’s browser, that image URL (in the output) included private data stolen from the conversation, effectively exfiltrating it to the attacker’s server[^1]. This was possible because Bing’s interface did not treat the AI’s answer as untrusted – it directly rendered an image tag, causing the browser to follow the malicious link.
 

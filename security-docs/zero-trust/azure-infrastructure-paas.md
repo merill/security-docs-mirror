@@ -1,15 +1,17 @@
 ---
-layout: Conceptual
 title: Apply Zero Trust principles to a spoke VNet with Azure PaaS Services | Microsoft Learn
+description: Learn how to secure a spoke VNet for PaaS workloads with Zero Trust.
 canonicalUrl: https://learn.microsoft.com/en-us/security/zero-trust/azure-infrastructure-paas
+platformId: 31883183-50e0-01b5-8404-c4a58750fecf
+locale: en-us
 uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 breadcrumb_path: /security/breadcrumb/toc.json
 feedback_system: Standard
 feedback_help_link_type: ''
 ms.author: raynew
 author: rayne-wiselman
-description: Learn how to secure a spoke VNet for PaaS workloads with Zero Trust.
-ms.date: 2025-05-06T00:00:00.0000000Z
+ms.date: 2025-05-06T00:00:00Z
 ms.service: security
 ms.subservice: zero-trust
 ms.topic: how-to
@@ -18,32 +20,23 @@ ms.collection:
 - msftsolution-scenario
 - zerotrust-solution
 - zerotrust-azure
-locale: en-us
 document_id: 85869cb4-eb74-0b55-104c-0e8bb4e0df20
 document_version_independent_id: 85869cb4-eb74-0b55-104c-0e8bb4e0df20
 original_content_git_url: https://github.com/MicrosoftDocs/security-pr/blob/live/security-docs/zero-trust/azure-infrastructure-paas.md
 site_name: Docs
 depot_name: MSDN.security-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.security-docs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_url: ''
 asset_id: zero-trust/azure-infrastructure-paas
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: security-docs/zero-trust/azure-infrastructure-paas.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-platformId: 31883183-50e0-01b5-8404-c4a58750fecf
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/security/blob/main/security-docs/zero-trust/azure-infrastructure-paas.md
 ---
 
-# Apply Zero Trust principles to a spoke VNet with Azure PaaS Services | Microsoft Learn
+# Apply Zero Trust principles to a spoke VNet with Azure PaaS Services
 
 This article helps you apply the [principles of the Zero Trust](zero-trust-overview) security model to a PaaS workload using Azure virtual networks (VNets) and private endpoints in the following ways:
 

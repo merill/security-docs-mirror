@@ -1,15 +1,17 @@
 ---
-layout: Conceptual
 title: How do I apply Zero Trust principles to spoke virtual networks in Azure? | Microsoft Learn
+description: How to apply Zero Trust principles to a spoke virtual network for Azure IaaS workloads.
 canonicalUrl: https://learn.microsoft.com/en-us/security/zero-trust/azure-infrastructure-iaas
+platformId: 044a0b11-0261-30ca-3f07-e2e9732e35a0
+locale: en-us
 uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 breadcrumb_path: /security/breadcrumb/toc.json
 feedback_system: Standard
 feedback_help_link_type: ''
 ms.author: raynew
 author: rayne-wiselman
-description: How to apply Zero Trust principles to a spoke virtual network for Azure IaaS workloads.
-ms.date: 2026-11-04T00:00:00.0000000Z
+ms.date: 2026-11-04T00:00:00Z
 ms.service: security
 ms.subservice: zero-trust
 ms.topic: reference-architecture
@@ -18,34 +20,23 @@ ms.collection:
 - msftsolution-scenario
 - zerotrust-solution
 - zerotrust-azure
-locale: en-us
 document_id: b0f08525-6130-5350-7983-18c379555ac1
 document_version_independent_id: b0f08525-6130-5350-7983-18c379555ac1
 original_content_git_url: https://github.com/MicrosoftDocs/security-pr/blob/live/security-docs/zero-trust/azure-infrastructure-iaas.md
 site_name: Docs
 depot_name: MSDN.security-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.security-docs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_url: ''
 asset_id: zero-trust/azure-infrastructure-iaas
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: security-docs/zero-trust/azure-infrastructure-iaas.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2ed91286-6cf7-4b83-810d-75d0ee3b09dd
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://authoring-docs-microsoft.poolparty.biz/devrel/6735bd7e-4f7b-457d-b58c-29e6f0198677
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-platformId: 044a0b11-0261-30ca-3f07-e2e9732e35a0
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/security/blob/main/security-docs/zero-trust/azure-infrastructure-iaas.md
 ---
 
-# How do I apply Zero Trust principles to spoke virtual networks in Azure? | Microsoft Learn
+# How do I apply Zero Trust principles to spoke virtual networks in Azure?
 
 **Summary:** To apply Zero Trust principles to a spoke virtual network in Azure, you must leverage Role Based Access Control (RBAC), isolate subnets and virtual machines (resource groups, network security groups, and application security groups), secure traffic and resources within the VNet and virtual machine applications, and enable advanced threat detection, alerting, and protection.
 

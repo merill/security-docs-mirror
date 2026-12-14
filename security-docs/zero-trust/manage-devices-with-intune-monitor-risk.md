@@ -1,16 +1,18 @@
 ---
-layout: Conceptual
 title: Step 6. Monitor device risk and compliance for security baselines | Microsoft Learn
+description: Learn how to connect Microsoft Intune to Defender for Endpoint and monitor device risk as a condition for access.
 canonicalUrl: https://learn.microsoft.com/en-us/security/zero-trust/manage-devices-with-intune-monitor-risk
+platformId: c1409c44-c9c3-4151-0bc9-e7a3c8d21b06
+locale: en-us
 uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 breadcrumb_path: /security/breadcrumb/toc.json
 feedback_system: Standard
 feedback_help_link_type: ''
 ms.author: raynew
 author: rayne-wiselman
-description: Learn how to connect Microsoft Intune to Defender for Endpoint and monitor device risk as a condition for access.
 ms.subservice: zero-trust
-ms.date: 2025-03-14T00:00:00.0000000Z
+ms.date: 2025-03-14T00:00:00Z
 ms.topic: how-to
 ms.service: security
 ms.localizationpriority: high
@@ -21,36 +23,25 @@ ms.collection:
 - m365solution-managedevices
 - m365solution-scenario
 - zerotrust-solution
-ms.custom: 
-keywords: 
-locale: en-us
+ms.custom: ''
+keywords: ''
 document_id: 18eee31d-2947-9203-346c-a22dad32d0f9
 document_version_independent_id: 18eee31d-2947-9203-346c-a22dad32d0f9
 original_content_git_url: https://github.com/MicrosoftDocs/security-pr/blob/live/security-docs/zero-trust/manage-devices-with-intune-monitor-risk.md
 site_name: Docs
 depot_name: MSDN.security-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.security-docs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_url: ''
 asset_id: zero-trust/manage-devices-with-intune-monitor-risk
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: security-docs/zero-trust/manage-devices-with-intune-monitor-risk.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/07bb3e10-d135-43ff-bc8b-360497cb39fa
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/12e559b9-eaf6-4aee-9af7-62334e15f863
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: c1409c44-c9c3-4151-0bc9-e7a3c8d21b06
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/security/blob/main/security-docs/zero-trust/manage-devices-with-intune-monitor-risk.md
 ---
 
-# Step 6. Monitor device risk and compliance for security baselines | Microsoft Learn
+# Step 6. Monitor device risk and compliance for security baselines
 
 After your organization deploys Microsoft Defender for Endpoint, you can gain greater insights and protection of your devices by integrating Microsoft Intune with Defender for Endpoint. For mobile devices, this includes the ability to monitor device risk as a condition for access. For Windows devices, you can monitor compliance of these devices to security baselines.
 

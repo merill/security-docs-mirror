@@ -1,49 +1,39 @@
 ---
-layout: Conceptual
 title: Develop application permissions strategy | Microsoft Learn
+description: Learn how to define an application permission approach to credential management to authenticate, authorize, and manage permissions and consent.
 canonicalUrl: https://learn.microsoft.com/en-us/security/zero-trust/develop/developer-strategy-application-permissions
+platformId: 05a955e8-4073-6e52-4f70-efa8ad82221d
+locale: en-us
 uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 breadcrumb_path: /security/breadcrumb/toc.json
 feedback_system: Standard
 feedback_help_link_type: ''
 ms.author: jricketts
 author: janicericketts
-description: Learn how to define an application permission approach to credential management to authenticate, authorize, and manage permissions and consent.
 ms.subservice: zero-trust
 ms.topic: how-to
 ms.service: security
-ms.date: 2025-02-24T00:00:00.0000000Z
+ms.date: 2025-02-24T00:00:00Z
 ms.custom: template-concept
-ms.collection:
-- zerotrust-dev
-locale: en-us
+ms.collection: zerotrust-dev
 document_id: 44a72d59-cc39-fa0e-41db-7214c0ca4d4d
 document_version_independent_id: 44a72d59-cc39-fa0e-41db-7214c0ca4d4d
 original_content_git_url: https://github.com/MicrosoftDocs/security-pr/blob/live/security-docs/zero-trust/develop/developer-strategy-application-permissions.md
 site_name: Docs
 depot_name: MSDN.security-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.security-docs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_url: ''
 asset_id: zero-trust/develop/developer-strategy-application-permissions
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: security-docs/zero-trust/develop/developer-strategy-application-permissions.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9d7be3ef-f27c-4c7f-9eba-67c3cd429995
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/feeb50f3-b677-44f9-b3a6-5f2f58182b0d
-platformId: 05a955e8-4073-6e52-4f70-efa8ad82221d
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/security/blob/main/security-docs/zero-trust/develop/developer-strategy-application-permissions.md
 ---
 
-# Develop application permissions strategy | Microsoft Learn
+# Develop application permissions strategy
 
 As you learn to [develop using Zero Trust principles](overview), reference this article after your review [Acquire authorization to access resources](acquire-application-authorization-to-access-resources) and [Develop delegated permissions strategy](developer-strategy-delegated-permission). Define your application permissions approach to credential management when you use the Microsoft identity platform to [authenticate and authorize](/en-us/entra/identity-platform/authentication-vs-authorization) your applications and manage [permissions and consent](/en-us/entra/identity-platform/permissions-consent-overview).
 

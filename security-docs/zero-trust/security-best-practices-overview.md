@@ -1,46 +1,37 @@
 ---
-layout: Conceptual
 title: Microsoft security best practices | Microsoft Learn
+description: Explore Microsoft security best practices for Zero Trust, security adoption, secure baselines, assessments, technologies, standards and frameworks, and secure engineering.
 canonicalUrl: https://learn.microsoft.com/en-us/security/zero-trust/security-best-practices-overview
+platformId: e3b70a1a-fbec-5350-af1d-5660151738d3
+locale: en-us
 uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 breadcrumb_path: /security/breadcrumb/toc.json
 feedback_system: Standard
 feedback_help_link_type: ''
 ms.author: mas
 author: MarkSimos
-description: Explore Microsoft security best practices for Zero Trust, security adoption, secure baselines, assessments, technologies, standards and frameworks, and secure engineering.
-ms.date: 2026-11-08T00:00:00.0000000Z
+ms.date: 2026-11-08T00:00:00Z
 ms.service: security
 ms.subservice: zero-trust
 ms.topic: concept-article
-locale: en-us
 document_id: fa58daad-4451-5d5b-4dae-9eae4aed5195
 document_version_independent_id: fa58daad-4451-5d5b-4dae-9eae4aed5195
 original_content_git_url: https://github.com/MicrosoftDocs/security-pr/blob/live/security-docs/zero-trust/security-best-practices-overview.md
 site_name: Docs
 depot_name: MSDN.security-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.security-docs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_url: ''
 asset_id: zero-trust/security-best-practices-overview
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: security-docs/zero-trust/security-best-practices-overview.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/97159432-14a9-4307-a469-d2f2c75f0e33
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/50565c62-5f6b-4687-be38-323113c72c2e
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-platformId: e3b70a1a-fbec-5350-af1d-5660151738d3
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/security/blob/main/security-docs/zero-trust/security-best-practices-overview.md
 ---
 
-# Microsoft security best practices | Microsoft Learn
+# Microsoft security best practices
 
 **Security best practices apply at many levels.** They help organizations make informed decisions about managing security risk and improving resilience. Best practices can address people, processes, and technology across strategy, governance, architecture, implementation, and operations.
 

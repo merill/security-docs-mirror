@@ -1,47 +1,39 @@
 ---
-layout: Conceptual
 title: Protect APIs with registration, permissions, and consent | Microsoft Learn
+description: Learn best practices for protecting your API through registration, defining permissions and consent, and enforcing access to achieve your Zero Trust goals.
 canonicalUrl: https://learn.microsoft.com/en-us/security/zero-trust/develop/protect-api
+platformId: 06d82426-ac66-3f6b-0308-db489a071cfb
+locale: en-us
 uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 breadcrumb_path: /security/breadcrumb/toc.json
 feedback_system: Standard
 feedback_help_link_type: ''
 ms.author: jricketts
 author: janicericketts
-description: Learn best practices for protecting your API through registration, defining permissions and consent, and enforcing access to achieve your Zero Trust goals.
 ms.subservice: zero-trust
 ms.topic: best-practice
 ms.service: security
-ms.date: 2025-02-24T00:00:00.0000000Z
+ms.date: 2025-02-24T00:00:00Z
 ms.custom: template-concept
-ms.collection:
-- zerotrust-dev
-locale: en-us
+ms.collection: zerotrust-dev
 document_id: ee03118a-90be-63ec-3045-32ffcbda2a61
 document_version_independent_id: ee03118a-90be-63ec-3045-32ffcbda2a61
 original_content_git_url: https://github.com/MicrosoftDocs/security-pr/blob/live/security-docs/zero-trust/develop/protect-api.md
 site_name: Docs
 depot_name: MSDN.security-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.security-docs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_url: ''
 asset_id: zero-trust/develop/protect-api
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: security-docs/zero-trust/develop/protect-api.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: 06d82426-ac66-3f6b-0308-db489a071cfb
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/security/blob/main/security-docs/zero-trust/develop/protect-api.md
 ---
 
-# Protect APIs with registration, permissions, and consent | Microsoft Learn
+# Protect APIs with registration, permissions, and consent
 
 When you, as a developer, protect your API, you focus on authorization. To call your resource's API, applications need to [acquire application authorization](acquire-application-authorization-to-access-resources). The resource enforces the authorization. In this article, you learn best practices to achieve your [Zero Trust](overview) goals. It describes how to protect your API through registration, permission and consent definition, and access enforcement.
 

@@ -1,44 +1,39 @@
 ---
-layout: Conceptual
 title: Improve Compliance Monitoring with Microsoft Defender for Cloud | Microsoft Learn
+description: Learn how to centralize compliance signals, assign remediation owners, and monitor engineering compliance with Microsoft Defender for Cloud.
 canonicalUrl: https://learn.microsoft.com/en-us/security/zero-trust/sfi/compliance-monitoring
+platformId: b246ffc2-9d36-5705-065d-3b56e85409ad
+locale: en-us
 uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 breadcrumb_path: /security/breadcrumb/toc.json
 feedback_system: Standard
 feedback_help_link_type: ''
 ms.author: raynew
 author: rayne-wiselman
-description: Learn how to centralize compliance signals, assign remediation owners, and monitor engineering compliance with Microsoft Defender for Cloud.
 ms.service: security
 ms.subservice: zero-trust
 ms.topic: concept-article
-ms.date: 2026-11-09T00:00:00.0000000Z
+ms.date: 2026-11-09T00:00:00Z
 ms.custom: msecd-doc-authoring-1028
 ai-usage: ai-assisted
-locale: en-us
 document_id: b62e6090-12ef-d4d7-c7db-3c03a6a1b7fa
 document_version_independent_id: b62e6090-12ef-d4d7-c7db-3c03a6a1b7fa
 original_content_git_url: https://github.com/MicrosoftDocs/security-pr/blob/live/security-docs/zero-trust/sfi/compliance-monitoring.md
 site_name: Docs
 depot_name: MSDN.security-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.security-docs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_url: ''
 asset_id: zero-trust/sfi/compliance-monitoring
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: security-docs/zero-trust/sfi/compliance-monitoring.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/07bb3e10-d135-43ff-bc8b-360497cb39fa
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/12e559b9-eaf6-4aee-9af7-62334e15f863
-platformId: b246ffc2-9d36-5705-065d-3b56e85409ad
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/security/blob/main/security-docs/zero-trust/sfi/compliance-monitoring.md
 ---
 
-# Improve Compliance Monitoring with Microsoft Defender for Cloud | Microsoft Learn
+# Improve Compliance Monitoring with Microsoft Defender for Cloud
 
 **Pillar name: Protect engineering systems**
 

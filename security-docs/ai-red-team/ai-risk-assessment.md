@@ -1,43 +1,38 @@
 ---
-layout: Conceptual
 title: AI Risk Assessment for ML Engineers | Microsoft Learn
+description: Best practices and guidance to secure AI systems
 canonicalUrl: https://learn.microsoft.com/en-us/security/ai-red-team/ai-risk-assessment
+platformId: 08e27de3-9cd8-b6ec-0a7a-e0a73d29bf92
+locale: en-us
 uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 breadcrumb_path: /security/breadcrumb/toc.json
 feedback_system: None
 feedback_help_link_type: ''
 ms.author: raynew
 author: rayne-wiselman
-description: Best practices and guidance to secure AI systems
 ms.service: security
 ms.subservice: ai-red-team
 ms.topic: how-to
-ms.date: 2024-03-19T00:00:00.0000000Z
+ms.date: 2024-03-19T00:00:00Z
 ms.reviewer: nborges
-locale: en-us
 document_id: 9bafa749-92f2-5435-0306-9b60b7093aa6
 document_version_independent_id: 9bafa749-92f2-5435-0306-9b60b7093aa6
 original_content_git_url: https://github.com/MicrosoftDocs/security-pr/blob/live/security-docs/ai-red-team/ai-risk-assessment.md
 site_name: Docs
 depot_name: MSDN.security-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.security-docs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_url: ''
 asset_id: ai-red-team/ai-risk-assessment
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: security-docs/ai-red-team/ai-risk-assessment.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d6f38669-3d05-40f2-afd8-e49f7dd20884
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/55265cca-de9b-48dc-a77a-9047cc39a575
-platformId: 08e27de3-9cd8-b6ec-0a7a-e0a73d29bf92
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/security/blob/main/security-docs/ai-red-team/ai-risk-assessment.md
 ---
 
-# AI Risk Assessment for ML Engineers | Microsoft Learn
+# AI Risk Assessment for ML Engineers
 
 Despite the compelling reasons to secure ML systems, [Microsoft’s survey](https://arxiv.org/pdf/2002.05646.pdf) spanning 28 businesses found that most industry practitioners have yet to come to terms with adversarial machine learning (ML). Twenty-five out of the 28 businesses indicated that they don’t have the right tools in place to secure their ML systems. What’s more, they're explicitly looking for guidance. We found that the lack of preparation isn't limited to smaller organizations – they range from Fortune 500 companies, governments to non-profit organizations. Customers acknowledge the need to secure AI systems but simply don't know how.
 

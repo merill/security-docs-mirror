@@ -1,50 +1,43 @@
 ---
-layout: Conceptual
 title: Developer Security Stories with Azure DevOps | Microsoft Learn
+description: This approach improves shared accountability, enables earlier remediation, and reinforces Secure by Design principles across the product lifecycle.
 canonicalUrl: https://learn.microsoft.com/en-us/security/zero-trust/sfi/developer-security-stories
+platformId: 1f4ff507-c24e-badc-47f0-1d246da0cb51
+locale: en-us
 uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 breadcrumb_path: /security/breadcrumb/toc.json
 feedback_system: Standard
 feedback_help_link_type: ''
 ms.author: v-cjwoodling
 author: cjwoodling6
-description: This approach improves shared accountability, enables earlier remediation, and reinforces Secure by Design principles across the product lifecycle.
 ms.service: security
 ms.subservice: zero-trust
 ms.topic: concept-article
-ms.date: 2026-11-09T00:00:00.0000000Z
+ms.date: 2026-11-09T00:00:00Z
 ms.custom: msecd-doc-authoring-1028
 ms.collection:
 - highpri
 - zerotrust
 - sfi-zerotrust
 ai-usage: ai-generated
-locale: en-us
 document_id: 8a687d57-d866-d1ad-ffc8-c4b46b529ea1
 document_version_independent_id: 8a687d57-d866-d1ad-ffc8-c4b46b529ea1
 original_content_git_url: https://github.com/MicrosoftDocs/security-pr/blob/live/security-docs/zero-trust/sfi/developer-security-stories.md
 site_name: Docs
 depot_name: MSDN.security-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.security-docs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_url: ''
 asset_id: zero-trust/sfi/developer-security-stories
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: security-docs/zero-trust/sfi/developer-security-stories.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5bd2b3fa-c186-4b92-a3c8-09f22a249d37
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://authoring-docs-microsoft.poolparty.biz/devrel/7eba7926-b7b2-4a7a-bf89-e6ac53b3e7f6
-platformId: 1f4ff507-c24e-badc-47f0-1d246da0cb51
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/security/blob/main/security-docs/zero-trust/sfi/developer-security-stories.md
 ---
 
-# Developer Security Stories with Azure DevOps | Microsoft Learn
+# Developer Security Stories with Azure DevOps
 
 **Pillar name: Protect engineering systems** **Practice name: Tracking security work as backlog items**
 

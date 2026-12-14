@@ -1,46 +1,37 @@
 ---
-layout: Conceptual
 title: Microsoft security products and platforms | Microsoft Learn
+description: Learn how Microsoft security products and platforms provide capabilities that help organizations implement security across identities, endpoints, applications, data, infrastructure, networks, AI, and security operations.
 canonicalUrl: https://learn.microsoft.com/en-us/security/zero-trust/security-platform
+platformId: 58c66ac8-6631-7c5b-4bce-f4f9face7de1
+locale: en-us
 uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 breadcrumb_path: /security/breadcrumb/toc.json
 feedback_system: Standard
 feedback_help_link_type: ''
 ms.author: mas
 author: MarkSimos
-description: Learn how Microsoft security products and platforms provide capabilities that help organizations implement security across identities, endpoints, applications, data, infrastructure, networks, AI, and security operations.
-ms.date: 2026-11-09T00:00:00.0000000Z
+ms.date: 2026-11-09T00:00:00Z
 ms.service: security
 ms.subservice: zero-trust
 ms.topic: concept-article
-locale: en-us
 document_id: edcbeeba-990f-bd80-cf68-f7b7a06870f4
 document_version_independent_id: edcbeeba-990f-bd80-cf68-f7b7a06870f4
 original_content_git_url: https://github.com/MicrosoftDocs/security-pr/blob/live/security-docs/zero-trust/security-platform.md
 site_name: Docs
 depot_name: MSDN.security-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.security-docs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_url: ''
 asset_id: zero-trust/security-platform
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: security-docs/zero-trust/security-platform.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/07bb3e10-d135-43ff-bc8b-360497cb39fa
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://authoring-docs-microsoft.poolparty.biz/devrel/12e559b9-eaf6-4aee-9af7-62334e15f863
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-platformId: 58c66ac8-6631-7c5b-4bce-f4f9face7de1
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/security/blob/main/security-docs/zero-trust/security-platform.md
 ---
 
-# Microsoft security products and platforms | Microsoft Learn
+# Microsoft security products and platforms
 
 Microsoft security products and platforms provide capabilities to protect identities, endpoints, applications, data, infrastructure, networks, and AI and to support security operations across these environments. These products work together by sharing signals and context and integrating protection, policy, detection, investigation, and response capabilities.
 

@@ -1,41 +1,36 @@
 ---
-layout: Conceptual
 title: Microsoft Cybersecurity Defense Operations Center | Microsoft Learn
+description: Cybersecurity is a shared responsibility. In this brief, we share the state of online security, threat actors, and the sophisticated tactics they employ to advance their goals, and some of the best practices that Microsoft’s Cyber Defense Operations Center uses to combat these threats and help customers protect their sensitive applications and data.
 canonicalUrl: https://learn.microsoft.com/en-us/security/engineering/fy18-strategy-brief
+platformId: 320b48ec-f73e-9933-4aab-382857798ecb
+locale: en-us
 uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 breadcrumb_path: /security/breadcrumb/toc.json
 feedback_system: Standard
 feedback_help_link_type: ''
 ms.author: raynew
 author: rayne-wiselman
-description: Cybersecurity is a shared responsibility. In this brief, we share the state of online security, threat actors, and the sophisticated tactics they employ to advance their goals, and some of the best practices that Microsoft’s Cyber Defense Operations Center uses to combat these threats and help customers protect their sensitive applications and data.
-ms.date: 2025-03-12T00:00:00.0000000Z
+ms.date: 2025-03-12T00:00:00Z
 ms.service: security
 ms.topic: overview
-locale: en-us
 document_id: 06ea6a99-6339-b0b1-bb20-07c9cf96ad42
 document_version_independent_id: 06ea6a99-6339-b0b1-bb20-07c9cf96ad42
 original_content_git_url: https://github.com/MicrosoftDocs/security-pr/blob/live/security-docs/engineering/FY18-Strategy-Brief.md
 site_name: Docs
 depot_name: MSDN.security-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.security-docs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_url: ''
 asset_id: engineering/fy18-strategy-brief
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: security-docs/engineering/FY18-Strategy-Brief.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 320b48ec-f73e-9933-4aab-382857798ecb
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/security/blob/main/security-docs/engineering/FY18-Strategy-Brief.md
 ---
 
-# Microsoft Cybersecurity Defense Operations Center | Microsoft Learn
+# Microsoft Cybersecurity Defense Operations Center
 
 ![Sharing Microsoft's best practices to protect, detect, and respond to cybersecurity threats](/en-us/security/media/FY18CDOC-StrategyBrief-1.png)
 

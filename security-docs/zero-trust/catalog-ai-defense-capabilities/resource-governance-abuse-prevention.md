@@ -1,39 +1,38 @@
 ---
-layout: Conceptual
 title: 9. Resource Governance and Abuse Prevention | Microsoft Learn
+description: Explains how to prevent AI service disruption, runaway consumption, and unexpected costs through resource and budget controls
 canonicalUrl: https://learn.microsoft.com/en-us/security/zero-trust/catalog-ai-defense-capabilities/resource-governance-abuse-prevention
+platformId: a6762682-9d46-cf41-1548-ae6ae1377bd8
+locale: en-us
 uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 breadcrumb_path: /security/breadcrumb/toc.json
 feedback_system: Standard
 feedback_help_link_type: ''
 ms.author: ridive
 author: richarddiver-ms
-description: Explains how to prevent AI service disruption, runaway consumption, and unexpected costs through resource and budget controls
-ms.date: 2026-07-28T00:00:00.0000000Z
+ms.date: 2026-07-28T00:00:00Z
 ms.custom: msecd-doc-authoring-1012
 ms.topic: concept-article
 ms.service: security
 ms.subservice: zero-trust
-locale: en-us
 document_id: 17bbbfa4-7910-8822-e0ef-df36f03b0240
 document_version_independent_id: 17bbbfa4-7910-8822-e0ef-df36f03b0240
 original_content_git_url: https://github.com/MicrosoftDocs/security-pr/blob/live/security-docs/zero-trust/catalog-ai-defense-capabilities/resource-governance-abuse-prevention.md
 site_name: Docs
 depot_name: MSDN.security-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.security-docs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_url: ''
 asset_id: zero-trust/catalog-ai-defense-capabilities/resource-governance-abuse-prevention
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: security-docs/zero-trust/catalog-ai-defense-capabilities/resource-governance-abuse-prevention.md
-platformId: a6762682-9d46-cf41-1548-ae6ae1377bd8
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/security/blob/main/security-docs/zero-trust/catalog-ai-defense-capabilities/resource-governance-abuse-prevention.md
 ---
 
-# 9. Resource Governance and Abuse Prevention | Microsoft Learn
+# 9. Resource Governance and Abuse Prevention
 
 ## What this group defends against
 

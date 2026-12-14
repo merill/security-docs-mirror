@@ -1,8 +1,11 @@
 ---
-layout: Conceptual
 title: Make it hard for ransomware attacks to happen to your organization | Microsoft Learn
+description: How to stop ransomware attacks by making it hard for a cybercriminal to get into your environment. Use ransomware prevention to reduce your risks.
 canonicalUrl: https://learn.microsoft.com/en-us/security/ransomware/protect-against-ransomware-phase3
+platformId: e92fdba2-e6c4-9a60-12ad-79abf0ee8fe3
+locale: en-us
 uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 breadcrumb_path: /security/breadcrumb/toc.json
 feedback_system: Standard
 feedback_help_link_type: ''
@@ -11,40 +14,27 @@ author: poliveria
 manager: orspodek
 ms.service: security
 ms.subservice: ''
-ms.date: 2024-10-16T00:00:00.0000000Z
+ms.date: 2024-10-16T00:00:00Z
 ms.topic: concept-article
-ms.collection:
-- msftsolution-ransomware
+ms.collection: msftsolution-ransomware
 ms.custom: cx-rw
-description: How to stop ransomware attacks by making it hard for a cybercriminal to get into your environment. Use ransomware prevention to reduce your risks.
-locale: en-us
 document_id: 7506236f-4e29-d613-341c-db487e4984cc
 document_version_independent_id: 7506236f-4e29-d613-341c-db487e4984cc
 original_content_git_url: https://github.com/MicrosoftDocs/security-pr/blob/live/security-docs/ransomware/protect-against-ransomware-phase3.md
 site_name: Docs
 depot_name: MSDN.security-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.security-docs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_url: ''
 asset_id: ransomware/protect-against-ransomware-phase3
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: security-docs/ransomware/protect-against-ransomware-phase3.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://authoring-docs-microsoft.poolparty.biz/devrel/07bb3e10-d135-43ff-bc8b-360497cb39fa
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://authoring-docs-microsoft.poolparty.biz/devrel/12e559b9-eaf6-4aee-9af7-62334e15f863
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-platformId: e92fdba2-e6c4-9a60-12ad-79abf0ee8fe3
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/security/blob/main/security-docs/ransomware/protect-against-ransomware-phase3.md
 ---
 
-# Make it hard for ransomware attacks to happen to your organization | Microsoft Learn
+# Make it hard for ransomware attacks to happen to your organization
 
 In this phase, you make the threat actors work *harder* to access your on-premises or cloud systems by gradually removing risks at the points of entry.
 

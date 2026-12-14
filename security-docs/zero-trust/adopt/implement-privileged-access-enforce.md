@@ -1,47 +1,38 @@
 ---
-layout: Conceptual
 title: Phase 3-Enforce privileged access policies | Microsoft Learn
+description: Learn how to configure Conditional Access to control privileged access
 canonicalUrl: https://learn.microsoft.com/en-us/security/zero-trust/adopt/implement-privileged-access-enforce
+platformId: 357b4f6f-72e3-cd0e-2b60-5f1e7559c5f8
+locale: en-us
 uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 breadcrumb_path: /security/breadcrumb/toc.json
 feedback_system: Standard
 feedback_help_link_type: ''
 ms.author: raynew
 author: rayne-wiselman
-description: Learn how to configure Conditional Access to control privileged access
-ms.date: 2025-05-18T00:00:00.0000000Z
+ms.date: 2025-05-18T00:00:00Z
 ms.service: security
 ms.subservice: zero-trust
 ms.topic: concept-article
 ms.custom: sfi-image-nochange
-locale: en-us
 document_id: be604505-84d5-9151-7be7-d169b0aca839
 document_version_independent_id: be604505-84d5-9151-7be7-d169b0aca839
 original_content_git_url: https://github.com/MicrosoftDocs/security-pr/blob/live/security-docs/zero-trust/adopt/implement-privileged-access-enforce.md
 site_name: Docs
 depot_name: MSDN.security-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.security-docs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_url: ''
 asset_id: zero-trust/adopt/implement-privileged-access-enforce
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: security-docs/zero-trust/adopt/implement-privileged-access-enforce.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68e4b2d8-b70c-4019-b49a-d1f8881e2aea
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/67b2ba1a-6f74-4044-a48a-f0f8ad076b8f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-platformId: 357b4f6f-72e3-cd0e-2b60-5f1e7559c5f8
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/security/blob/main/security-docs/zero-trust/adopt/implement-privileged-access-enforce.md
 ---
 
-# Phase 3-Enforce privileged access policies | Microsoft Learn
+# Phase 3-Enforce privileged access policies
 
 This article is part of the [Implement a privileged access architecture](implement-privileged-access) solution guide.
 

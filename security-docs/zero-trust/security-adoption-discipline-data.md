@@ -1,46 +1,37 @@
 ---
-layout: Conceptual
 title: Establish a Data Security discipline during security adoption | Microsoft Learn
+description: Use the Microsoft security adoption model to modernize secure data across the business, based on Zero Trust principles.
 canonicalUrl: https://learn.microsoft.com/en-us/security/zero-trust/security-adoption-discipline-data
+platformId: a06aedbc-fe4a-7acc-b108-78720adab2d4
+locale: en-us
 uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 breadcrumb_path: /security/breadcrumb/toc.json
 feedback_system: Standard
 feedback_help_link_type: ''
 ms.author: raynew
 author: rayne-wiselman
-description: Use the Microsoft security adoption model to modernize secure data across the business, based on Zero Trust principles.
-ms.date: 2026-11-05T00:00:00.0000000Z
+ms.date: 2026-11-05T00:00:00Z
 ms.service: security
 ms.subservice: zero-trust
 ms.topic: concept-article
-locale: en-us
 document_id: 0f650eb7-e69b-abe5-3a3a-229722e69dd5
 document_version_independent_id: 0f650eb7-e69b-abe5-3a3a-229722e69dd5
 original_content_git_url: https://github.com/MicrosoftDocs/security-pr/blob/live/security-docs/zero-trust/security-adoption-discipline-data.md
 site_name: Docs
 depot_name: MSDN.security-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.security-docs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_url: ''
 asset_id: zero-trust/security-adoption-discipline-data
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: security-docs/zero-trust/security-adoption-discipline-data.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/486161dc-fa28-4625-9b1c-1a21d690bc8d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5dd28c86-729c-4723-ab5a-57e26fcec2a8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: a06aedbc-fe4a-7acc-b108-78720adab2d4
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/security/blob/main/security-docs/zero-trust/security-adoption-discipline-data.md
 ---
 
-# Establish a Data Security discipline during security adoption | Microsoft Learn
+# Establish a Data Security discipline during security adoption
 
 This article helps security and technology teams establish and modernize a Data Security discipline that protects data wherever it's created, stored, processed, shared, or used, while still enabling collaboration, analytics, cloud services, and AI adoption.
 

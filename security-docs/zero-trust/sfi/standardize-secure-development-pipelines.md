@@ -1,15 +1,17 @@
 ---
-layout: Conceptual
 title: Standardize secure development pipelines – Zero Trust | Microsoft Learn
+description: Standardize secure development pipelines is part of the protect engineering systems  pillar of the Secure Future Initiative (SFI), focusing on developing governed pipeline templates for implementing centrally managed production pipelines.
 canonicalUrl: https://learn.microsoft.com/en-us/security/zero-trust/sfi/standardize-secure-development-pipelines
+platformId: 3f1deaa5-61ab-12cd-dfc9-9cff40f2511d
+locale: en-us
 uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 breadcrumb_path: /security/breadcrumb/toc.json
 feedback_system: Standard
 feedback_help_link_type: ''
 ms.author: raynew
 author: rayne-wiselman
-description: Standardize secure development pipelines is part of the protect engineering systems  pillar of the Secure Future Initiative (SFI), focusing on developing governed pipeline templates for implementing centrally managed production pipelines.
-ms.date: 2026-11-04T00:00:00.0000000Z
+ms.date: 2026-11-04T00:00:00Z
 ms.service: security
 ms.subservice: zero-trust
 ms.topic: design-pattern
@@ -17,32 +19,23 @@ ms.collection:
 - highpri
 - zerotrust
 - sfi-zerotrust
-locale: en-us
 document_id: 27cdce43-a058-83a1-8c44-2287db1d2c38
 document_version_independent_id: 27cdce43-a058-83a1-8c44-2287db1d2c38
 original_content_git_url: https://github.com/MicrosoftDocs/security-pr/blob/live/security-docs/zero-trust/sfi/standardize-secure-development-pipelines.md
 site_name: Docs
 depot_name: MSDN.security-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.security-docs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_url: ''
 asset_id: zero-trust/sfi/standardize-secure-development-pipelines
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: security-docs/zero-trust/sfi/standardize-secure-development-pipelines.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5bd2b3fa-c186-4b92-a3c8-09f22a249d37
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://authoring-docs-microsoft.poolparty.biz/devrel/7eba7926-b7b2-4a7a-bf89-e6ac53b3e7f6
-platformId: 3f1deaa5-61ab-12cd-dfc9-9cff40f2511d
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/security/blob/main/security-docs/zero-trust/sfi/standardize-secure-development-pipelines.md
 ---
 
-# Standardize secure development pipelines – Zero Trust | Microsoft Learn
+# Standardize secure development pipelines – Zero Trust
 
 **Pillar name: Protect engineering systems** **Pattern name: Standardize secure development pipelines**
 

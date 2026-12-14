@@ -1,18 +1,20 @@
 ---
-layout: Conceptual
 title: Zero Trust guidance for small businesses | Microsoft Learn
+description: Zero Trust guidance for small and medium-sized business customers and Microsoft partners.
 canonicalUrl: https://learn.microsoft.com/en-us/security/zero-trust/guidance-smb-partner
+platformId: 6ff247ec-ba4b-2abf-3a51-e1370dee399a
+locale: en-us
 uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 breadcrumb_path: /security/breadcrumb/toc.json
 feedback_system: Standard
 feedback_help_link_type: ''
 ms.author: chrisda
 author: chrisda
-description: Zero Trust guidance for small and medium-sized business customers and Microsoft partners.
 ms.subservice: zero-trust
 manager: deniseb
 ms.topic: best-practice
-ms.date: 2025-02-19T00:00:00.0000000Z
+ms.date: 2025-02-19T00:00:00Z
 ms.service: security
 ms.localizationpriority: medium
 ms.collection:
@@ -24,32 +26,23 @@ ms.collection:
 - m365solution-zero-trust
 ms.custom: intro-overview
 ms.reviewer: bcarter
-locale: en-us
 document_id: 14fbac68-a698-e2ca-7e3b-a51613653dd3
 document_version_independent_id: 14fbac68-a698-e2ca-7e3b-a51613653dd3
 original_content_git_url: https://github.com/MicrosoftDocs/security-pr/blob/live/security-docs/zero-trust/guidance-smb-partner.md
 site_name: Docs
 depot_name: MSDN.security-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.security-docs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_url: ''
 asset_id: zero-trust/guidance-smb-partner
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: security-docs/zero-trust/guidance-smb-partner.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/82f69bd7-5cb0-4163-9fd6-9103bb1a8352
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f003597a-dab2-429a-8639-1d2acd9c0371
-platformId: 6ff247ec-ba4b-2abf-3a51-e1370dee399a
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/security/blob/main/security-docs/zero-trust/guidance-smb-partner.md
 ---
 
-# Zero Trust guidance for small businesses | Microsoft Learn
+# Zero Trust guidance for small businesses
 
 This article provides guidance and resources for deploying Zero Trust with Microsoft 365 Business Premium and other technologies commonly used by small to medium-sized businesses. These resources help you realize the principles of Zero Trust:
 

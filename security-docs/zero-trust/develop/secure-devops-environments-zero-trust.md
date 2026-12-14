@@ -1,49 +1,39 @@
 ---
-layout: Conceptual
 title: Secure DevOps environments for Zero Trust | Microsoft Learn
+description: Learn best practices to secure DevOps environments and prevent compromise of developer boxes, release pipelines, and production data.
 canonicalUrl: https://learn.microsoft.com/en-us/security/zero-trust/develop/secure-devops-environments-zero-trust
+platformId: 57f30165-68c2-a7d0-9306-ef496c6e99c4
+locale: en-us
 uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 breadcrumb_path: /security/breadcrumb/toc.json
 feedback_system: Standard
 feedback_help_link_type: ''
 ms.author: jricketts
 author: janicericketts
-description: Learn best practices to secure DevOps environments and prevent compromise of developer boxes, release pipelines, and production data.
 ms.subservice: zero-trust
 ms.topic: best-practice
-ms.date: 2025-02-24T00:00:00.0000000Z
+ms.date: 2025-02-24T00:00:00Z
 ms.custom: template-concept
 ms.service: security
-ms.collection:
-- zerotrust-dev
-locale: en-us
+ms.collection: zerotrust-dev
 document_id: e87e34ed-dd76-370e-c962-f677ad630994
 document_version_independent_id: e87e34ed-dd76-370e-c962-f677ad630994
 original_content_git_url: https://github.com/MicrosoftDocs/security-pr/blob/live/security-docs/zero-trust/develop/secure-devops-environments-zero-trust.md
 site_name: Docs
 depot_name: MSDN.security-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.security-docs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_url: ''
 asset_id: zero-trust/develop/secure-devops-environments-zero-trust
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: security-docs/zero-trust/develop/secure-devops-environments-zero-trust.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43093068-2dda-408b-b3fe-dfd705c84f78
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/e453d60d-ba7e-43bc-8028-ec38e6b62512
-platformId: 57f30165-68c2-a7d0-9306-ef496c6e99c4
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/security/blob/main/security-docs/zero-trust/develop/secure-devops-environments-zero-trust.md
 ---
 
-# Secure DevOps environments for Zero Trust | Microsoft Learn
+# Secure DevOps environments for Zero Trust
 
 Securing DevOps environments is no longer a choice for developers. Bad actors are shifting left so you must implement [Zero Trust principles](../zero-trust-overview) that include verify explicitly, use least privilege access, and assume breach in DevOps environments.
 

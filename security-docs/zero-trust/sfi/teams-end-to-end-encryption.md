@@ -1,50 +1,43 @@
 ---
-layout: Conceptual
 title: 'Secure your data with Microsoft Teams Encryption: Enforce layered encryption with selective end-to-end encryption | Microsoft Learn'
+description: Customers should adopt a default encryption model with policy-governed exceptions for E2EE, anchored in identity and compliance controls.
 canonicalUrl: https://learn.microsoft.com/en-us/security/zero-trust/sfi/teams-end-to-end-encryption
+platformId: be21cacd-fea1-8bcd-947f-da4c07b8031d
+locale: en-us
 uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 breadcrumb_path: /security/breadcrumb/toc.json
 feedback_system: Standard
 feedback_help_link_type: ''
 ms.author: v-cjwoodling
 author: cjwoodling6
-description: Customers should adopt a default encryption model with policy-governed exceptions for E2EE, anchored in identity and compliance controls.
 ms.service: security
 ms.subservice: zero-trust
 ms.topic: concept-article
-ms.date: 2026-11-04T00:00:00.0000000Z
+ms.date: 2026-11-04T00:00:00Z
 ms.custom: msecd-doc-authoring-1028
 ms.collection:
 - highpri
 - zerotrust
 - sfi-zerotrust
 ai-usage: ai-generated
-locale: en-us
 document_id: c36985cc-2e20-641c-a3dc-7a3daba81873
 document_version_independent_id: c36985cc-2e20-641c-a3dc-7a3daba81873
 original_content_git_url: https://github.com/MicrosoftDocs/security-pr/blob/live/security-docs/zero-trust/sfi/teams-end-to-end-encryption.md
 site_name: Docs
 depot_name: MSDN.security-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.security-docs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_url: ''
 asset_id: zero-trust/sfi/teams-end-to-end-encryption
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: security-docs/zero-trust/sfi/teams-end-to-end-encryption.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-platformId: be21cacd-fea1-8bcd-947f-da4c07b8031d
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/security/blob/main/security-docs/zero-trust/sfi/teams-end-to-end-encryption.md
 ---
 
-# Secure your data with Microsoft Teams Encryption: Enforce layered encryption with selective end-to-end encryption | Microsoft Learn
+# Secure your data with Microsoft Teams Encryption: Enforce layered encryption with selective end-to-end encryption
 
 **Pillar name: Protect networks**
 

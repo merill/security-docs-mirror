@@ -1,15 +1,17 @@
 ---
-layout: Conceptual
 title: Apply Zero Trust principles to encrypting Azure-based network communication | Microsoft Learn
+description: Learn how to apply Zero Trust principles to encrypting Azure-based network communication.
 canonicalUrl: https://learn.microsoft.com/en-us/security/zero-trust/azure-networking-encryption
+platformId: 222f0959-b6b5-0ddf-336e-194d1ed732be
+locale: en-us
 uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 breadcrumb_path: /security/breadcrumb/toc.json
 feedback_system: Standard
 feedback_help_link_type: ''
 ms.author: duau
 author: duongau
-description: Learn how to apply Zero Trust principles to encrypting Azure-based network communication.
-ms.date: 2026-11-04T00:00:00.0000000Z
+ms.date: 2026-11-04T00:00:00Z
 ms.service: security
 ms.subservice: zero-trust
 ms.reviewer: adtork, maroja, maalgeba
@@ -19,34 +21,23 @@ ms.collection:
 - msftsolution-scenario
 - zerotrust-solution
 - zerotrust-azure
-locale: en-us
 document_id: f0b9e607-7b69-2699-0ffc-3c460c0193c2
 document_version_independent_id: f0b9e607-7b69-2699-0ffc-3c460c0193c2
 original_content_git_url: https://github.com/MicrosoftDocs/security-pr/blob/live/security-docs/zero-trust/azure-networking-encryption.md
 site_name: Docs
 depot_name: MSDN.security-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.security-docs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_url: ''
 asset_id: zero-trust/azure-networking-encryption
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: security-docs/zero-trust/azure-networking-encryption.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/e2c04606-9985-4e10-b018-2943639291c7
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f257d737-c427-4ae9-949f-35f6148166cf
-platformId: 222f0959-b6b5-0ddf-336e-194d1ed732be
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/security/blob/main/security-docs/zero-trust/azure-networking-encryption.md
 ---
 
-# Apply Zero Trust principles to encrypting Azure-based network communication | Microsoft Learn
+# Apply Zero Trust principles to encrypting Azure-based network communication
 
 This article provides guidance for applying the [principles of Zero Trust](zero-trust-overview) for encrypting network communication to, from, and across Azure environments in the following ways.
 

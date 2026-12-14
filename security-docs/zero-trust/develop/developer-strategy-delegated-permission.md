@@ -1,49 +1,39 @@
 ---
-layout: Conceptual
 title: Develop delegated permissions strategy | Microsoft Learn
+description: As a developer, implement the best approach for managing permissions in your application and develop with Zero Trust.
 canonicalUrl: https://learn.microsoft.com/en-us/security/zero-trust/develop/developer-strategy-delegated-permission
+platformId: 3582341e-e63a-3774-9b69-4c95ba7bc22d
+locale: en-us
 uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 breadcrumb_path: /security/breadcrumb/toc.json
 feedback_system: Standard
 feedback_help_link_type: ''
 ms.author: jricketts
 author: janicericketts
-description: As a developer, implement the best approach for managing permissions in your application and develop with Zero Trust.
 ms.subservice: zero-trust
 ms.service: security
 ms.topic: concept-article
-ms.date: 2025-02-24T00:00:00.0000000Z
+ms.date: 2025-02-24T00:00:00Z
 ms.custom: template-concept
-ms.collection:
-- zerotrust-dev
-locale: en-us
+ms.collection: zerotrust-dev
 document_id: f2f607c6-96c7-fd7c-3747-602629c9cfe4
 document_version_independent_id: f2f607c6-96c7-fd7c-3747-602629c9cfe4
 original_content_git_url: https://github.com/MicrosoftDocs/security-pr/blob/live/security-docs/zero-trust/develop/developer-strategy-delegated-permission.md
 site_name: Docs
 depot_name: MSDN.security-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.security-docs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_url: ''
 asset_id: zero-trust/develop/developer-strategy-delegated-permission
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: security-docs/zero-trust/develop/developer-strategy-delegated-permission.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5fc61396-d075-4560-aece-fdbda73d243f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5f286262-a4cb-47f4-92d3-dc24f172492b
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1e31b9be-b6e9-4221-a20b-d1460dbd5dfa
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/ad9437c1-8cda-4537-ad69-b4b263652e13
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90571f66-8410-4272-8117-79ce87fc2dcc
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8d63a4c4-4889-43b4-a98e-8e50dbfdb083
-platformId: 3582341e-e63a-3774-9b69-4c95ba7bc22d
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/security/blob/main/security-docs/zero-trust/develop/developer-strategy-delegated-permission.md
 ---
 
-# Develop delegated permissions strategy | Microsoft Learn
+# Develop delegated permissions strategy
 
 This article helps you, as a developer, to implement the best approach for managing permissions in your application and [develop using Zero Trust principles](overview). As described in [Acquire authorization to access resources](acquire-application-authorization-to-access-resources), *delegated permissions* are used with delegated access to allow an application to act on behalf of a user, accessing only what the user can access. To access any data associated with the permission, use *Application permissions* with direct access to allow an application. Only administrators and owners of [service principals](/en-us/entra/identity-platform/how-applications-are-added#what-are-service-principals-and-where-do-they-come-from) can consent to application permissions.
 

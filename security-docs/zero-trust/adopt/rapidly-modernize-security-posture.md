@@ -1,47 +1,39 @@
 ---
-layout: Conceptual
 title: Rapidly modernize your security posture for Zero Trust | Microsoft Learn
+description: Learn how to rapidly modernize your security posture for Zero Trust.
 canonicalUrl: https://learn.microsoft.com/en-us/security/zero-trust/adopt/rapidly-modernize-security-posture
+platformId: 856b9617-993d-df83-ed04-36b703acb85f
+locale: en-us
 uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 breadcrumb_path: /security/breadcrumb/toc.json
 feedback_system: Standard
 feedback_help_link_type: ''
 ms.author: raynew
 author: rayne-wiselman
-description: Learn how to rapidly modernize your security posture for Zero Trust.
-ms.date: 2025-05-05T00:00:00.0000000Z
+ms.date: 2025-05-05T00:00:00Z
 ms.service: security
 ms.subservice: zero-trust
 ms.topic: example-scenario
-ms.collection:
-- zerotrust-adopt
+ms.collection: zerotrust-adopt
 ms.localizationpriority: medium
-locale: en-us
 document_id: 97267e87-704e-b0b6-4366-56bd4a9fc130
 document_version_independent_id: 97267e87-704e-b0b6-4366-56bd4a9fc130
 original_content_git_url: https://github.com/MicrosoftDocs/security-pr/blob/live/security-docs/zero-trust/adopt/rapidly-modernize-security-posture.md
 site_name: Docs
 depot_name: MSDN.security-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.security-docs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_url: ''
 asset_id: zero-trust/adopt/rapidly-modernize-security-posture
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: security-docs/zero-trust/adopt/rapidly-modernize-security-posture.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-platformId: 856b9617-993d-df83-ed04-36b703acb85f
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/security/blob/main/security-docs/zero-trust/adopt/rapidly-modernize-security-posture.md
 ---
 
-# Rapidly modernize your security posture for Zero Trust | Microsoft Learn
+# Rapidly modernize your security posture for Zero Trust
 
 As part of Zero Trust adoption guidance, this article describes the business scenario of rapidly modernizing your security posture. Rather than focusing on the technical work required to implement a Zero Trust architecture, this scenario focuses on how to develop your strategy and priorities and then how to systematically implement your priorities, piece by piece, while measuring and reporting your progress.
 

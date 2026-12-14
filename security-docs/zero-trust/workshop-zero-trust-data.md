@@ -1,46 +1,37 @@
 ---
-layout: Conceptual
 title: Microsoft Zero Trust Workshop - Data | Microsoft Learn
+description: Learn about the Data pillar in the Microsoft Zero Trust Workshop
 canonicalUrl: https://learn.microsoft.com/en-us/security/zero-trust/workshop-zero-trust-data
+platformId: 60dba2d8-5492-91e5-fbee-c592437df8b2
+locale: en-us
 uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 breadcrumb_path: /security/breadcrumb/toc.json
 feedback_system: Standard
 feedback_help_link_type: ''
 ms.author: mas
 author: MarkSimos
-description: Learn about the Data pillar in the Microsoft Zero Trust Workshop
-ms.date: 2026-11-12T00:00:00.0000000Z
+ms.date: 2026-11-12T00:00:00Z
 ms.service: security
 ms.subservice: zero-trust
 ms.topic: concept-article
-locale: en-us
 document_id: 57fa04b7-7bdf-d1cb-5bd1-bbc0b90a51f2
 document_version_independent_id: 57fa04b7-7bdf-d1cb-5bd1-bbc0b90a51f2
 original_content_git_url: https://github.com/MicrosoftDocs/security-pr/blob/live/security-docs/zero-trust/workshop-zero-trust-data.md
 site_name: Docs
 depot_name: MSDN.security-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.security-docs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_url: ''
 asset_id: zero-trust/workshop-zero-trust-data
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: security-docs/zero-trust/workshop-zero-trust-data.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1dd701e0-441f-4b0a-9806-aa47decc4e35
-- https://authoring-docs-microsoft.poolparty.biz/devrel/64b65f6c-101f-411a-9b83-9f577fab52d0
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0a2fc935-5977-4aa6-9f55-0be03bd2acb8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1a667fd1-8145-4b11-af0f-9f5de205a6e5
-platformId: 60dba2d8-5492-91e5-fbee-c592437df8b2
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/security/blob/main/security-docs/zero-trust/workshop-zero-trust-data.md
 ---
 
-# Microsoft Zero Trust Workshop - Data | Microsoft Learn
+# Microsoft Zero Trust Workshop - Data
 
 Data is the asset that attackers ultimately target, so in a Zero Trust model protection must travel with the data itself. Every access decision should account for what the data is, how sensitive it is, where it resides, and who or what is requesting it.
 

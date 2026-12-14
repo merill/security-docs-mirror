@@ -1,44 +1,37 @@
 ---
-layout: Conceptual
 title: Map NIST Cybersecurity Framework 2.0 to SAF | Microsoft Learn
+description: Use NIST Cybersecurity Framework 2.0 outcomes, Profiles, and Tiers with Microsoft Security Adoption Framework roles, disciplines, technologies, and implementation guidance.
 canonicalUrl: https://learn.microsoft.com/en-us/security/saf/framework-mappings/nist-cybersecurity-framework
+platformId: 746a2443-d33c-3845-6de4-09cdcd2c5298
+locale: en-us
 uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 breadcrumb_path: /security/breadcrumb/toc.json
 feedback_system: Standard
 feedback_help_link_type: ''
 ms.author: mas
 author: MarkSimos
-description: Use NIST Cybersecurity Framework 2.0 outcomes, Profiles, and Tiers with Microsoft Security Adoption Framework roles, disciplines, technologies, and implementation guidance.
-ms.date: 2026-11-09T00:00:00.0000000Z
+ms.date: 2026-11-09T00:00:00Z
 ms.service: security
 ms.subservice: zero-trust
 ms.topic: concept-article
-locale: en-us
 document_id: df9fe62c-b963-6e62-5a38-6ebc4fab4812
 document_version_independent_id: df9fe62c-b963-6e62-5a38-6ebc4fab4812
 original_content_git_url: https://github.com/MicrosoftDocs/security-pr/blob/live/security-docs/saf/framework-mappings/nist-cybersecurity-framework.md
 site_name: Docs
 depot_name: MSDN.security-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../zero-trust/toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.security-docs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_url: ''
 asset_id: saf/framework-mappings/nist-cybersecurity-framework
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: security-docs/saf/framework-mappings/nist-cybersecurity-framework.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0661002d-4d3e-4257-b5a8-1276befa15d4
-- https://authoring-docs-microsoft.poolparty.biz/devrel/540ac133-a371-4dbb-8f94-28d6cc77a70b
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/05df39fb-4203-4146-99d8-5ff1e833520c
-- https://authoring-docs-microsoft.poolparty.biz/devrel/60bfc045-f127-4841-9d00-ea35495a5800
-platformId: 746a2443-d33c-3845-6de4-09cdcd2c5298
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/security/blob/main/security-docs/saf/framework-mappings/nist-cybersecurity-framework.md
 ---
 
-# Map NIST Cybersecurity Framework 2.0 to SAF | Microsoft Learn
+# Map NIST Cybersecurity Framework 2.0 to SAF
 
 Organizations use the National Institute of Standards and Technology (NIST) Cybersecurity Framework (CSF) 2.0 to understand, assess, prioritize, and communicate cybersecurity outcomes. The Microsoft Security Adoption Framework (SAF) helps organize the work and role actions needed to move from current to target outcomes.
 

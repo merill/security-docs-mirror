@@ -1,46 +1,37 @@
 ---
-layout: Conceptual
 title: Secure your foundations | Microsoft Learn
+description: Use Microsoft security guidance to reduce exposure, prioritize risk, and strengthen the identities, data, applications, infrastructure, networks, endpoints, and other security foundations that AI depends on.
 canonicalUrl: https://learn.microsoft.com/en-us/security/saf/scenarios/ai-security/security-foundations
+platformId: 58187395-9971-98b2-9886-4142d2ed6b05
+locale: en-us
 uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 breadcrumb_path: /security/breadcrumb/toc.json
 feedback_system: Standard
 feedback_help_link_type: ''
 ms.author: mas
 author: MarkSimos
-description: Use Microsoft security guidance to reduce exposure, prioritize risk, and strengthen the identities, data, applications, infrastructure, networks, endpoints, and other security foundations that AI depends on.
-ms.date: 2026-11-17T00:00:00.0000000Z
+ms.date: 2026-11-17T00:00:00Z
 ms.service: security
 ms.subservice: zero-trust
 ms.topic: concept-article
-locale: en-us
 document_id: 50fe4080-a39c-6ca3-f557-fef8a5b81359
 document_version_independent_id: 50fe4080-a39c-6ca3-f557-fef8a5b81359
 original_content_git_url: https://github.com/MicrosoftDocs/security-pr/blob/live/security-docs/saf/scenarios/ai-security/security-foundations.md
 site_name: Docs
 depot_name: MSDN.security-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../../zero-trust/toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.security-docs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_url: ''
 asset_id: saf/scenarios/ai-security/security-foundations
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: security-docs/saf/scenarios/ai-security/security-foundations.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43093068-2dda-408b-b3fe-dfd705c84f78
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1ae5c491-970a-4062-8301-6336e69f9026
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://authoring-docs-microsoft.poolparty.biz/devrel/e453d60d-ba7e-43bc-8028-ec38e6b62512
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f2c3e52e-3667-4e8a-bf11-20b9eaccdc8c
-platformId: 58187395-9971-98b2-9886-4142d2ed6b05
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/security/blob/main/security-docs/saf/scenarios/ai-security/security-foundations.md
 ---
 
-# Secure your foundations | Microsoft Learn
+# Secure your foundations
 
 AI applications and agents depend on the same identities, data, applications, infrastructure, networks, endpoints, development practices, and operations as the rest of the enterprise.
 

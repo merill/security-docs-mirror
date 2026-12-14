@@ -1,46 +1,37 @@
 ---
-layout: Conceptual
 title: Security Foundations for SAF | Microsoft Learn
+description: Learn how Security Foundations in the Microsoft Security Adoption Framework provide durable guidance context for security modernization decisions.
 canonicalUrl: https://learn.microsoft.com/en-us/security/saf/foundations/overview
+platformId: 6430777a-fca6-3a9f-5728-c8b06a03eed0
+locale: en-us
 uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 breadcrumb_path: /security/breadcrumb/toc.json
 feedback_system: Standard
 feedback_help_link_type: ''
 ms.author: mas
 author: MarkSimos
-description: Learn how Security Foundations in the Microsoft Security Adoption Framework provide durable guidance context for security modernization decisions.
-ms.date: 2026-11-04T00:00:00.0000000Z
+ms.date: 2026-11-04T00:00:00Z
 ms.service: security
 ms.subservice: zero-trust
 ms.topic: concept-article
-locale: en-us
 document_id: ae07d1f8-4704-25c0-070e-c44eed71b7e5
 document_version_independent_id: ae07d1f8-4704-25c0-070e-c44eed71b7e5
 original_content_git_url: https://github.com/MicrosoftDocs/security-pr/blob/live/security-docs/saf/foundations/overview.md
 site_name: Docs
 depot_name: MSDN.security-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../zero-trust/toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.security-docs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_url: ''
 asset_id: saf/foundations/overview
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: security-docs/saf/foundations/overview.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://authoring-docs-microsoft.poolparty.biz/devrel/a3955c7b-f5ee-420d-aff5-d7119738f38b
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/0850fefd-e402-4507-ae98-46cfdfc2e16c
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b31948f4-2f38-404b-ac93-c3c8c5b3ae33
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6ecf98a5-97c7-4249-b209-a9d9e42633a0
-platformId: 6430777a-fca6-3a9f-5728-c8b06a03eed0
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/security/blob/main/security-docs/saf/foundations/overview.md
 ---
 
-# Security Foundations for SAF | Microsoft Learn
+# Security Foundations for SAF
 
 Security Foundations in the Microsoft Security Adoption Framework (SAF) provide the durable context behind modernization decisions.
 

@@ -1,45 +1,36 @@
 ---
-layout: Conceptual
 title: How Microsoft Secure Future Initiative (SFI) informs SAF | Microsoft Learn
+description: Learn how lessons, principles, and priorities from Microsoft's Secure Future Initiative inform Security Adoption Framework guidance.
 canonicalUrl: https://learn.microsoft.com/en-us/security/saf/foundations/sfi/saf-mapping
+platformId: 01c9b90f-6486-ffcc-c26a-8216b1f42359
+locale: en-us
 uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 breadcrumb_path: /security/breadcrumb/toc.json
 feedback_system: Standard
 feedback_help_link_type: ''
 ms.author: mas
 author: MarkSimos
-description: Learn how lessons, principles, and priorities from Microsoft's Secure Future Initiative inform Security Adoption Framework guidance.
-ms.date: 2026-11-09T00:00:00.0000000Z
+ms.date: 2026-11-09T00:00:00Z
 ms.service: security
 ms.subservice: zero-trust
 ms.topic: concept-article
-locale: en-us
 document_id: 474abbea-e3ab-22e9-dc6d-3cb3da31eeee
 document_version_independent_id: 474abbea-e3ab-22e9-dc6d-3cb3da31eeee
 original_content_git_url: https://github.com/MicrosoftDocs/security-pr/blob/live/security-docs/saf/foundations/sfi/saf-mapping.md
 site_name: Docs
 depot_name: MSDN.security-docs
-page_type: conceptual
+schema: Conceptual
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.security-docs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_url: ''
 asset_id: saf/foundations/sfi/saf-mapping
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: security-docs/saf/foundations/sfi/saf-mapping.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/a3955c7b-f5ee-420d-aff5-d7119738f38b
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b31948f4-2f38-404b-ac93-c3c8c5b3ae33
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 01c9b90f-6486-ffcc-c26a-8216b1f42359
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/security/blob/main/security-docs/saf/foundations/sfi/saf-mapping.md
 ---
 
-# How Microsoft Secure Future Initiative (SFI) informs SAF | Microsoft Learn
+# How Microsoft Secure Future Initiative (SFI) informs SAF
 
 The Microsoft Secure Future Initiative (SFI) and Security Adoption Framework (SAF) serve different but complementary purposes:
 

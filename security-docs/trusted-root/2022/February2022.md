@@ -1,41 +1,36 @@
 ---
-layout: Conceptual
 title: February 2022 Deployment Notice - Microsoft Trusted Root Program | Microsoft Learn
+description: This document provides details about the changes made in February 2022 to the root store.
 canonicalUrl: https://learn.microsoft.com/en-us/security/trusted-root/2022/february2022
+platformId: b670f898-8b95-b9d0-79e9-92770722c361
+locale: en-us
 uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 breadcrumb_path: /security/breadcrumb/toc.json
 feedback_system: Standard
 feedback_help_link_type: ''
 ms.author: hasokol
 author: hasokol-ms
-description: This document provides details about the changes made in February 2022 to the root store.
-ms.date: 2022-06-03T00:00:00.0000000Z
+ms.date: 2022-06-03T00:00:00Z
 ms.service: security
 ms.topic: release-notes
-locale: en-us
 document_id: e2580720-7ea5-c19f-6d40-8d28fd8d6ccb
 document_version_independent_id: e2580720-7ea5-c19f-6d40-8d28fd8d6ccb
 original_content_git_url: https://github.com/MicrosoftDocs/security-pr/blob/live/security-docs/trusted-root/2022/February2022.md
 site_name: Docs
 depot_name: MSDN.security-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.security-docs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_url: ''
 asset_id: trusted-root/2022/february2022
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: security-docs/trusted-root/2022/February2022.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/4628cbd9-6f47-4ae1-b371-d34636609eaf
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/be21deb8-8c64-44b0-b71f-2dc56ca7364f
-platformId: b670f898-8b95-b9d0-79e9-92770722c361
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/security/blob/main/security-docs/trusted-root/2022/February2022.md
 ---
 
-# February 2022 Deployment Notice - Microsoft Trusted Root Program | Microsoft Learn
+# February 2022 Deployment Notice - Microsoft Trusted Root Program
 
 On Tuesday, February 22, 2022, Microsoft released an update to the Microsoft Trusted Root Certificate Program.
 

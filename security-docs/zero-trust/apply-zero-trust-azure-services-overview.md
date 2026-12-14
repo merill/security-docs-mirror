@@ -1,15 +1,17 @@
 ---
-layout: Conceptual
 title: How do I apply Zero Trust principles to Azure services? | Microsoft Learn
+description: An overview of the set of articles that describe how to apply Zero Trust principles to Microsoft Azure services.
 canonicalUrl: https://learn.microsoft.com/en-us/security/zero-trust/apply-zero-trust-azure-services-overview
+platformId: fa11158d-f3ee-460f-e761-b0a6f545912f
+locale: en-us
 uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 breadcrumb_path: /security/breadcrumb/toc.json
 feedback_system: Standard
 feedback_help_link_type: ''
 ms.author: raynew
 author: rayne-wiselman
-description: An overview of the set of articles that describe how to apply Zero Trust principles to Microsoft Azure services.
-ms.date: 2025-05-06T00:00:00.0000000Z
+ms.date: 2025-05-06T00:00:00Z
 ms.service: security
 ms.subservice: zero-trust
 ms.topic: overview
@@ -18,30 +20,23 @@ ms.collection:
 - msftsolution-overview
 - zerotrust-solution
 - zerotrust-azure
-locale: en-us
 document_id: 7399e67b-7225-6e1d-96ec-35303d2c8e03
 document_version_independent_id: 7399e67b-7225-6e1d-96ec-35303d2c8e03
 original_content_git_url: https://github.com/MicrosoftDocs/security-pr/blob/live/security-docs/zero-trust/apply-zero-trust-azure-services-overview.md
 site_name: Docs
 depot_name: MSDN.security-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.security-docs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_url: ''
 asset_id: zero-trust/apply-zero-trust-azure-services-overview
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: security-docs/zero-trust/apply-zero-trust-azure-services-overview.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-platformId: fa11158d-f3ee-460f-e761-b0a6f545912f
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/security/blob/main/security-docs/zero-trust/apply-zero-trust-azure-services-overview.md
 ---
 
-# How do I apply Zero Trust principles to Azure services? | Microsoft Learn
+# How do I apply Zero Trust principles to Azure services?
 
 **Summary:** To apply Zero Trust principles to Azure services, you need to determine the set of infrastructure components required to support your desired workload, and then apply Zero Trust principles to those components.
 

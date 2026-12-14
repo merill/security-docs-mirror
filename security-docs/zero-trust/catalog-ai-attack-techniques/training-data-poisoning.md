@@ -1,45 +1,38 @@
 ---
-layout: Conceptual
 title: 13. Training Data Poisoning (Model backdoor) | Microsoft Learn
+description: Describes how adversaries can inject malicious or biased examples into model training data to create backdoors, and the controls needed to secure the pipeline.
 canonicalUrl: https://learn.microsoft.com/en-us/security/zero-trust/catalog-ai-attack-techniques/training-data-poisoning
+platformId: 4de37d00-ff60-52af-4939-62e85d9855ba
+locale: en-us
 uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 breadcrumb_path: /security/breadcrumb/toc.json
 feedback_system: Standard
 feedback_help_link_type: ''
 ms.author: ridive
 author: richarddiver-ms
-description: Describes how adversaries can inject malicious or biased examples into model training data to create backdoors, and the controls needed to secure the pipeline.
-ms.date: 2026-07-28T00:00:00.0000000Z
+ms.date: 2026-07-28T00:00:00Z
 ms.custom: msecd-doc-authoring-1012
 ms.topic: concept-article
 ms.service: security
 ms.subservice: zero-trust
-locale: en-us
 document_id: 1c0caa4f-de53-d766-c292-5ae69cb24cff
 document_version_independent_id: 1c0caa4f-de53-d766-c292-5ae69cb24cff
 original_content_git_url: https://github.com/MicrosoftDocs/security-pr/blob/live/security-docs/zero-trust/catalog-ai-attack-techniques/training-data-poisoning.md
 site_name: Docs
 depot_name: MSDN.security-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.security-docs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_url: ''
 asset_id: zero-trust/catalog-ai-attack-techniques/training-data-poisoning
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: security-docs/zero-trust/catalog-ai-attack-techniques/training-data-poisoning.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2624a017-7337-44fa-9494-a407bb0e59fa
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/062d60c9-ee0f-402e-a046-b4e67c3572d6
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/a438284e-c3c3-4c36-ab0b-aa7c244b912c
-- https://authoring-docs-microsoft.poolparty.biz/devrel/17d3b3f6-a66e-4c69-9774-14a73c38e669
-platformId: 4de37d00-ff60-52af-4939-62e85d9855ba
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/security/blob/main/security-docs/zero-trust/catalog-ai-attack-techniques/training-data-poisoning.md
 ---
 
-# 13. Training Data Poisoning (Model backdoor) | Microsoft Learn
+# 13. Training Data Poisoning (Model backdoor)
 
 In 2023, Mithril Security showed how an open-source LLM on Hugging Face could be **poisoned to misbehave on a specific query** while appearing normal otherwise. They modified the model’s training data so that when asked about a particular topic, it would give a pre-planted incorrect answer favoring a certain point of view. This backdoored model was uploaded publicly – if an enterprise unknowingly incorporated it, the poisoning could have led to misinformation in an otherwise trusted AI system.
 

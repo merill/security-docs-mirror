@@ -1,43 +1,36 @@
 ---
-layout: Conceptual
 title: August 2020 Deployment Notice - Microsoft Trusted Root Program | Microsoft Learn
+description: This document provides details about the changes made in August 2020 to the root store.
 canonicalUrl: https://learn.microsoft.com/en-us/security/trusted-root/2020/august2020
+platformId: 6e7ca797-dd0f-de5b-f833-bdc3f247c8d5
+locale: en-us
 uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 breadcrumb_path: /security/breadcrumb/toc.json
 feedback_system: Standard
 feedback_help_link_type: ''
 ms.author: kasirota
 author: kasirota
-description: This document provides details about the changes made in August 2020 to the root store.
-ms.date: 2020-08-18T00:00:00.0000000Z
+ms.date: 2020-08-18T00:00:00Z
 ms.service: security
 ms.topic: release-notes
-locale: en-us
 document_id: c69cce54-8ce4-c30c-1ec7-02087dad7962
 document_version_independent_id: 33ff34a5-229a-b01b-178e-bc32da7bbfdf
 original_content_git_url: https://github.com/MicrosoftDocs/security-pr/blob/live/security-docs/trusted-root/2020/august2020.md
 site_name: Docs
 depot_name: MSDN.security-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.security-docs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_url: ''
 asset_id: trusted-root/2020/august2020
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: security-docs/trusted-root/2020/august2020.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/e0ffb20c-01c6-407b-a9bd-29111652a1dc
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/3904bce4-d817-48cf-85fd-b6146fca83b7
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: 6e7ca797-dd0f-de5b-f833-bdc3f247c8d5
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/security/blob/main/security-docs/trusted-root/2020/august2020.md
 ---
 
-# August 2020 Deployment Notice - Microsoft Trusted Root Program | Microsoft Learn
+# August 2020 Deployment Notice - Microsoft Trusted Root Program
 
 On Tuesday, August 25th, 2020, Microsoft will release a planned update to the Microsoft Trusted Root Certificate Program.
 

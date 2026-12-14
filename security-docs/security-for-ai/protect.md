@@ -1,8 +1,11 @@
 ---
-layout: Conceptual
 title: How do I protect AI apps and data? | Microsoft Learn
+description: How to use Microsoft capabilities to protect AI apps and data use in your environment.
 canonicalUrl: https://learn.microsoft.com/en-us/security/security-for-ai/protect
+platformId: ede4cae8-20c7-7bee-c932-8ce26fe1c6f1
+locale: en-us
 uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 breadcrumb_path: /security/breadcrumb/toc.json
 feedback_system: Standard
 feedback_help_link_type: ''
@@ -11,8 +14,7 @@ author: guywi-ms
 manager: orspodek
 ms.service: security
 ms.subservice: ''
-description: How to use Microsoft capabilities to protect AI apps and data use in your environment.
-ms.date: 2025-04-02T00:00:00.0000000Z
+ms.date: 2025-04-02T00:00:00Z
 ms.update-cycle: 180-days
 ms.topic: concept-article
 ms.collection:
@@ -20,34 +22,23 @@ ms.collection:
 - msftsolution-scenario
 - zerotrust-solution
 - msec-ai-copilot
-locale: en-us
 document_id: 03ddf71c-e0fc-e53f-5f13-c2133877e104
 document_version_independent_id: 03ddf71c-e0fc-e53f-5f13-c2133877e104
 original_content_git_url: https://github.com/MicrosoftDocs/security-pr/blob/live/security-docs/security-for-ai/protect.md
 site_name: Docs
 depot_name: MSDN.security-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.security-docs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_url: ''
 asset_id: security-for-ai/protect
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: security-docs/security-for-ai/protect.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9d7be3ef-f27c-4c7f-9eba-67c3cd429995
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/46e3c7c4-fe77-4a6e-b40a-44c569819fa5
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8e3fdb08-a059-4277-98f6-c0e21e940707
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/feeb50f3-b677-44f9-b3a6-5f2f58182b0d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/d0c6fab8-2d7d-4bb0-bf40-589e08d7c132
-- https://authoring-docs-microsoft.poolparty.biz/devrel/88291526-9c74-4f87-878c-de0a82134421
-platformId: ede4cae8-20c7-7bee-c932-8ce26fe1c6f1
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/security/blob/main/security-docs/security-for-ai/protect.md
 ---
 
-# How do I protect AI apps and data? | Microsoft Learn
+# How do I protect AI apps and data?
 
 This article describes how to use capabilities that are specific to protecting AI apps and the data these interact with.
 

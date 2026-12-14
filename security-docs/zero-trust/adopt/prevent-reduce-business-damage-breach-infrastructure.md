@@ -1,48 +1,38 @@
 ---
-layout: Conceptual
 title: Implement security breach prevention and recovery infrastructure | Microsoft Learn
+description: Implement security breach prevention and recovery infrastructure.
 canonicalUrl: https://learn.microsoft.com/en-us/security/zero-trust/adopt/prevent-reduce-business-damage-breach-infrastructure
+platformId: c3cc56c9-7934-6d2f-dfef-4aeeff43a6fa
+locale: en-us
 uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 breadcrumb_path: /security/breadcrumb/toc.json
 feedback_system: Standard
 feedback_help_link_type: ''
 ms.author: raynew
 author: rayne-wiselman
-description: Implement security breach prevention and recovery infrastructure.
-ms.date: 2025-05-05T00:00:00.0000000Z
+ms.date: 2025-05-05T00:00:00Z
 ms.service: security
 ms.subservice: zero-trust
 ms.topic: solution-overview
-ms.collection:
-- zerotrust-adopt
-locale: en-us
+ms.collection: zerotrust-adopt
 document_id: f11ecc1a-ca81-ef14-77d9-d7297841bd5a
 document_version_independent_id: f11ecc1a-ca81-ef14-77d9-d7297841bd5a
 original_content_git_url: https://github.com/MicrosoftDocs/security-pr/blob/live/security-docs/zero-trust/adopt/prevent-reduce-business-damage-breach-infrastructure.md
 site_name: Docs
 depot_name: MSDN.security-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.security-docs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_url: ''
 asset_id: zero-trust/adopt/prevent-reduce-business-damage-breach-infrastructure
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: security-docs/zero-trust/adopt/prevent-reduce-business-damage-breach-infrastructure.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/aebdc4a3-c54b-4eea-94e3-663d5e166f57
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1baec8e6-ab38-4b56-bb59-f6282d94f311
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-platformId: c3cc56c9-7934-6d2f-dfef-4aeeff43a6fa
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/security/blob/main/security-docs/zero-trust/adopt/prevent-reduce-business-damage-breach-infrastructure.md
 ---
 
-# Implement security breach prevention and recovery infrastructure | Microsoft Learn
+# Implement security breach prevention and recovery infrastructure
 
 As part of Zero Trust adoption guidance, this article is part of the [Prevent or reduce business damage from a breach](prevent-reduce-business-damage-breach) business scenario and describes how to protect your organization from cyberattacks. This article focuses on how to deploy additional security measures to prevent a breach and limit its spread and to create and test a business continuity and disaster recovery (BCDR) infrastructure to more quickly recover from a destructive breach.
 

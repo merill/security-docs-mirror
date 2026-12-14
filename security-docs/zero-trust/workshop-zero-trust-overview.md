@@ -1,42 +1,37 @@
 ---
-layout: Conceptual
 title: Microsoft Zero Trust Workshop | Microsoft Learn
+description: Learn about the Microsoft Zero Trust Workshop
 canonicalUrl: https://learn.microsoft.com/en-us/security/zero-trust/workshop-zero-trust-overview
+platformId: 6cf4fe0d-bc94-d790-7b61-894cbbe437f1
+locale: en-us
 uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 breadcrumb_path: /security/breadcrumb/toc.json
 feedback_system: Standard
 feedback_help_link_type: ''
 ms.author: mas
 author: MarkSimos
-description: Learn about the Microsoft Zero Trust Workshop
-ms.date: 2026-11-06T00:00:00.0000000Z
+ms.date: 2026-11-06T00:00:00Z
 ms.service: security
 ms.subservice: zero-trust
 ms.topic: concept-article
-locale: en-us
 document_id: 7c699f23-979b-ca06-04a3-757841937bf4
 document_version_independent_id: 7c699f23-979b-ca06-04a3-757841937bf4
 original_content_git_url: https://github.com/MicrosoftDocs/security-pr/blob/live/security-docs/zero-trust/workshop-zero-trust-overview.md
 site_name: Docs
 depot_name: MSDN.security-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.security-docs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_url: ''
 asset_id: zero-trust/workshop-zero-trust-overview
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: security-docs/zero-trust/workshop-zero-trust-overview.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 6cf4fe0d-bc94-d790-7b61-894cbbe437f1
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/security/blob/main/security-docs/zero-trust/workshop-zero-trust-overview.md
 ---
 
-# Microsoft Zero Trust Workshop | Microsoft Learn
+# Microsoft Zero Trust Workshop
 
 The [Microsoft Zero Trust Workshop](https://microsoft.github.io/zerotrustassessment/docs/intro) provides a guidance tool for organizations on a security journey. The Workshop helps you to define a coherent, actionable security strategy and deployment plan based on Zero Trust principles, across the IT landscape.
 

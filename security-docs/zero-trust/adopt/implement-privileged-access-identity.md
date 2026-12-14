@@ -1,46 +1,37 @@
 ---
-layout: Conceptual
 title: Phase 1-Secure the identity control plane | Microsoft Learn
+description: Learn how to configure the identity control plane in a privileged access architecture
 canonicalUrl: https://learn.microsoft.com/en-us/security/zero-trust/adopt/implement-privileged-access-identity
+platformId: f9e908f9-01f0-fd48-b551-1c50f1b9df04
+locale: en-us
 uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 breadcrumb_path: /security/breadcrumb/toc.json
 feedback_system: Standard
 feedback_help_link_type: ''
 ms.author: raynew
 author: rayne-wiselman
-description: Learn how to configure the identity control plane in a privileged access architecture
-ms.date: 2025-05-24T00:00:00.0000000Z
+ms.date: 2025-05-24T00:00:00Z
 ms.service: security
 ms.subservice: zero-trust
 ms.topic: concept-article
-locale: en-us
 document_id: 5f64ce5d-b55a-366d-2ea9-baff9f8c3654
 document_version_independent_id: 5f64ce5d-b55a-366d-2ea9-baff9f8c3654
 original_content_git_url: https://github.com/MicrosoftDocs/security-pr/blob/live/security-docs/zero-trust/adopt/implement-privileged-access-identity.md
 site_name: Docs
 depot_name: MSDN.security-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.security-docs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_url: ''
 asset_id: zero-trust/adopt/implement-privileged-access-identity
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: security-docs/zero-trust/adopt/implement-privileged-access-identity.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-platformId: f9e908f9-01f0-fd48-b551-1c50f1b9df04
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/security/blob/main/security-docs/zero-trust/adopt/implement-privileged-access-identity.md
 ---
 
-# Phase 1-Secure the identity control plane | Microsoft Learn
+# Phase 1-Secure the identity control plane
 
 This article is part of the [Implement a privileged access architecture](implement-privileged-access) solution guide.
 

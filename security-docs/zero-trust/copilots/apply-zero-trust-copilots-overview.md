@@ -1,15 +1,17 @@
 ---
-layout: Conceptual
 title: Overview - Use Zero Trust security to prepare for AI companions, including Microsoft Copilots | Microsoft Learn
+description: Learn how to apply the principles of Zero Trust to your environment to prepare for AI tools that include Web-grounded prompts, Microsoft 365-grounded prompts, and prompts grounded in data from your security tools.
 canonicalUrl: https://learn.microsoft.com/en-us/security/zero-trust/copilots/apply-zero-trust-copilots-overview
+platformId: fd8df7cf-2d50-4472-7c5c-ce0a5c0967a1
+locale: en-us
 uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 breadcrumb_path: /security/breadcrumb/toc.json
 feedback_system: Standard
 feedback_help_link_type: ''
 ms.author: raynew
 author: rayne-wiselman
-description: Learn how to apply the principles of Zero Trust to your environment to prepare for AI tools that include Web-grounded prompts, Microsoft 365-grounded prompts, and prompts grounded in data from your security tools.
-ms.date: 2025-02-06T00:00:00.0000000Z
+ms.date: 2025-02-06T00:00:00Z
 ms.update-cycle: 180-days
 ms.service: security
 ms.subservice: zero-trust
@@ -22,32 +24,23 @@ ms.collection:
 - zerotrust-copilot
 - msec-ai-copilot
 - trust-pod
-locale: en-us
 document_id: a95ccfe1-7f00-109d-e495-d469362fd496
 document_version_independent_id: a95ccfe1-7f00-109d-e495-d469362fd496
 original_content_git_url: https://github.com/MicrosoftDocs/security-pr/blob/live/security-docs/zero-trust/copilots/apply-zero-trust-copilots-overview.md
 site_name: Docs
 depot_name: MSDN.security-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.security-docs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_url: ''
 asset_id: zero-trust/copilots/apply-zero-trust-copilots-overview
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: security-docs/zero-trust/copilots/apply-zero-trust-copilots-overview.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/46e3c7c4-fe77-4a6e-b40a-44c569819fa5
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1dd701e0-441f-4b0a-9806-aa47decc4e35
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/d0c6fab8-2d7d-4bb0-bf40-589e08d7c132
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0a2fc935-5977-4aa6-9f55-0be03bd2acb8
-platformId: fd8df7cf-2d50-4472-7c5c-ce0a5c0967a1
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/security/blob/main/security-docs/zero-trust/copilots/apply-zero-trust-copilots-overview.md
 ---
 
-# Overview - Use Zero Trust security to prepare for AI companions, including Microsoft Copilots | Microsoft Learn
+# Overview - Use Zero Trust security to prepare for AI companions, including Microsoft Copilots
 
 Security, especially data protection, is a top concern when introducing AI tools into an organization. Security recommendations for AI are anchored in Zero Trust. As a leader in security, Microsoft provides a practical roadmap and clear guidance for Zero Trust. By implementing recommended protections as you introduce AI tools and companions, you're building a foundation of Zero Trust security.
 

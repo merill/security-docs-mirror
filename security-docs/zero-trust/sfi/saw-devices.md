@@ -1,44 +1,39 @@
 ---
-layout: Conceptual
 title: Secure Admin Workstations with Microsoft Entra ID | Microsoft Learn
+description: Learn how secure admin workstations isolate privileged access with hardened devices, Microsoft Entra ID controls, and continuous compliance monitoring.
 canonicalUrl: https://learn.microsoft.com/en-us/security/zero-trust/sfi/saw-devices
+platformId: a572a7dd-0ae2-23f1-e21e-5d728074ddcc
+locale: en-us
 uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 breadcrumb_path: /security/breadcrumb/toc.json
 feedback_system: Standard
 feedback_help_link_type: ''
 ms.author: raynew
 author: rayne-wiselman
-description: Learn how secure admin workstations isolate privileged access with hardened devices, Microsoft Entra ID controls, and continuous compliance monitoring.
 ms.service: security
 ms.subservice: zero-trust
 ms.topic: concept-article
-ms.date: 2026-11-04T00:00:00.0000000Z
+ms.date: 2026-11-04T00:00:00Z
 ms.custom: msecd-doc-authoring-1028
 ai-usage: ai-assisted
-locale: en-us
 document_id: 296c1c96-e7d5-32fa-7d93-30a2a3cc00f1
 document_version_independent_id: 296c1c96-e7d5-32fa-7d93-30a2a3cc00f1
 original_content_git_url: https://github.com/MicrosoftDocs/security-pr/blob/live/security-docs/zero-trust/sfi/saw-devices.md
 site_name: Docs
 depot_name: MSDN.security-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.security-docs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_url: ''
 asset_id: zero-trust/sfi/saw-devices
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: security-docs/zero-trust/sfi/saw-devices.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-platformId: a572a7dd-0ae2-23f1-e21e-5d728074ddcc
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/security/blob/main/security-docs/zero-trust/sfi/saw-devices.md
 ---
 
-# Secure Admin Workstations with Microsoft Entra ID | Microsoft Learn
+# Secure Admin Workstations with Microsoft Entra ID
 
 **Pillar name: Protect tenants and isolate systems**
 

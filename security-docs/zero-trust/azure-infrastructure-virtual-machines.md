@@ -1,15 +1,17 @@
 ---
-layout: Conceptual
 title: How do I apply Zero Trust principles to Azure virtual machines? | Microsoft Learn
+description: How to apply Zero Trust principles to virtual machines in Azure.
 canonicalUrl: https://learn.microsoft.com/en-us/security/zero-trust/azure-infrastructure-virtual-machines
+platformId: f6e7af0d-18a3-eab5-ab49-60309a63f2bc
+locale: en-us
 uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 breadcrumb_path: /security/breadcrumb/toc.json
 feedback_system: Standard
 feedback_help_link_type: ''
 ms.author: raynew
 author: rayne-wiselman
-description: How to apply Zero Trust principles to virtual machines in Azure.
-ms.date: 2026-11-04T00:00:00.0000000Z
+ms.date: 2026-11-04T00:00:00Z
 ms.service: security
 ms.subservice: zero-trust
 ms.topic: best-practice
@@ -18,32 +20,23 @@ ms.collection:
 - msftsolution-scenario
 - zerotrust-solution
 - zerotrust-azure
-locale: en-us
 document_id: dce6ab95-3326-fcf5-2c09-b6f0853595df
 document_version_independent_id: dce6ab95-3326-fcf5-2c09-b6f0853595df
 original_content_git_url: https://github.com/MicrosoftDocs/security-pr/blob/live/security-docs/zero-trust/azure-infrastructure-virtual-machines.md
 site_name: Docs
 depot_name: MSDN.security-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.security-docs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_url: ''
 asset_id: zero-trust/azure-infrastructure-virtual-machines
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: security-docs/zero-trust/azure-infrastructure-virtual-machines.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2ed91286-6cf7-4b83-810d-75d0ee3b09dd
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/6735bd7e-4f7b-457d-b58c-29e6f0198677
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-platformId: f6e7af0d-18a3-eab5-ab49-60309a63f2bc
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/security/blob/main/security-docs/zero-trust/azure-infrastructure-virtual-machines.md
 ---
 
-# How do I apply Zero Trust principles to Azure virtual machines? | Microsoft Learn
+# How do I apply Zero Trust principles to Azure virtual machines?
 
 **Summary:** To apply Zero Trust principles to Azure virtual machines, you must configure logical isolation with dedicated resource groups, leverage Role Based Access Control (RBAC), secure virtual machine boot components, enable customer-managed keys and double encryption, control installed applications, configure secure access and maintenance of virtual machines, and enable advanced threat detection and protection.
 

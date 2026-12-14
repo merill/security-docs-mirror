@@ -1,8 +1,11 @@
 ---
-layout: Conceptual
 title: What is ransomware? | Microsoft Learn
+description: Learn what ransomware is, how it works, and how to protect against it with links to the Microsoft products that help prevent ransomware.
 canonicalUrl: https://learn.microsoft.com/en-us/security/ransomware/human-operated-ransomware
+platformId: 09f214e3-6287-a7d1-bebc-b02c7e6bcba3
+locale: en-us
 uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 breadcrumb_path: /security/breadcrumb/toc.json
 feedback_system: Standard
 feedback_help_link_type: ''
@@ -11,40 +14,27 @@ author: poliveria
 manager: orspodek
 ms.service: security
 ms.subservice: ''
-ms.collection:
-- msftsolution-ransomware
+ms.collection: msftsolution-ransomware
 ms.custom: cx-rw
 ms.topic: concept-article
-description: Learn what ransomware is, how it works, and how to protect against it with links to the Microsoft products that help prevent ransomware.
-ms.date: 2024-10-16T00:00:00.0000000Z
-locale: en-us
+ms.date: 2024-10-16T00:00:00Z
 document_id: af0d0c96-0724-3c7f-fbec-e1a1fdbfeb20
 document_version_independent_id: af0d0c96-0724-3c7f-fbec-e1a1fdbfeb20
 original_content_git_url: https://github.com/MicrosoftDocs/security-pr/blob/live/security-docs/ransomware/human-operated-ransomware.md
 site_name: Docs
 depot_name: MSDN.security-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.security-docs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_url: ''
 asset_id: ransomware/human-operated-ransomware
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: security-docs/ransomware/human-operated-ransomware.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1577a46d-8446-40bd-bfae-0578362f4d94
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/46e3c7c4-fe77-4a6e-b40a-44c569819fa5
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/cdf3f22d-5420-4d59-a2bf-66d6b3d9c828
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/d0c6fab8-2d7d-4bb0-bf40-589e08d7c132
-platformId: 09f214e3-6287-a7d1-bebc-b02c7e6bcba3
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/security/blob/main/security-docs/ransomware/human-operated-ransomware.md
 ---
 
-# What is ransomware? | Microsoft Learn
+# What is ransomware?
 
 In practice, a *ransomware attack* blocks access to your data until a ransom is paid.
 

@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: DoD Zero Trust Strategy for the visibility and analytics pillar | Microsoft Learn
+description: Learn how to minimize attack surface, reduce risks, enable collaboration, safeguard data, and disrupt adversaries.
 canonicalUrl: https://learn.microsoft.com/en-us/security/zero-trust/dod-zero-trust-strategy-visibility
+platformId: 89ea6c30-8a90-5ecc-baa4-2ce2d8390fad
+locale: en-us
 uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 breadcrumb_path: /security/breadcrumb/toc.json
 feedback_system: Standard
 feedback_help_link_type: ''
 ms.author: jricketts
 author: jricketts
-description: Learn how to minimize attack surface, reduce risks, enable collaboration, safeguard data, and disrupt adversaries.
 ms.service: security
 ms.topic: best-practice
-ms.date: 2026-11-04T00:00:00.0000000Z
+ms.date: 2026-11-04T00:00:00Z
 ms.subservice: zero-trust
 manager: martinco
 ms.reviewer: andrmass
-locale: en-us
 document_id: 22c1adff-a00a-9e67-27b2-c46a15e71e97
 document_version_independent_id: 22c1adff-a00a-9e67-27b2-c46a15e71e97
 original_content_git_url: https://github.com/MicrosoftDocs/security-pr/blob/live/security-docs/zero-trust/dod-zero-trust-strategy-visibility.md
 site_name: Docs
 depot_name: MSDN.security-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.security-docs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_url: ''
 asset_id: zero-trust/dod-zero-trust-strategy-visibility
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: security-docs/zero-trust/dod-zero-trust-strategy-visibility.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8a94907f-2511-4271-b5ca-ec7f2e75067c
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1577a46d-8446-40bd-bfae-0578362f4d94
-- https://authoring-docs-microsoft.poolparty.biz/devrel/07bb3e10-d135-43ff-bc8b-360497cb39fa
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bffa8e88-f633-409d-a24d-083bdbc68872
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/cdf3f22d-5420-4d59-a2bf-66d6b3d9c828
-- https://authoring-docs-microsoft.poolparty.biz/devrel/12e559b9-eaf6-4aee-9af7-62334e15f863
-platformId: 89ea6c30-8a90-5ecc-baa4-2ce2d8390fad
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/security/blob/main/security-docs/zero-trust/dod-zero-trust-strategy-visibility.md
 ---
 
-# DoD Zero Trust Strategy for the visibility and analytics pillar | Microsoft Learn
+# DoD Zero Trust Strategy for the visibility and analytics pillar
 
 The [DoD Zero Trust Strategy and Roadmap](https://www.defense.gov/News/Releases/Release/Article/3225919/department-of-defense-releases-zero-trust-strategy-and-roadmap/) outlines a path for Department of Defense components and Defense Industrial Base (DIB) partners to adopt a new cybersecurity framework based on Zero Trust principles. Zero Trust eliminates traditional perimeters and trust assumptions, enabling a more efficient architecture that enhances security, user experiences, and mission performance.
 

@@ -1,8 +1,11 @@
 ---
-layout: Conceptual
 title: How do I govern AI apps and data for regulatory compliance? | Microsoft Learn
+description: How to use Microsoft capabilities to meet regulatory compliance requirements with AI apps and data.
 canonicalUrl: https://learn.microsoft.com/en-us/security/security-for-ai/govern
+platformId: 8f68d543-c7db-c5f9-34a1-3c72a5020677
+locale: en-us
 uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 breadcrumb_path: /security/breadcrumb/toc.json
 feedback_system: Standard
 feedback_help_link_type: ''
@@ -11,8 +14,7 @@ author: guywi-ms
 manager: orspodek
 ms.service: security
 ms.subservice: ''
-description: How to use Microsoft capabilities to meet regulatory compliance requirements with AI apps and data.
-ms.date: 2025-04-02T00:00:00.0000000Z
+ms.date: 2025-04-02T00:00:00Z
 ms.update-cycle: 180-days
 ms.topic: concept-article
 ms.collection:
@@ -20,34 +22,23 @@ ms.collection:
 - msftsolution-scenario
 - zerotrust-solution
 - msec-ai-copilot
-locale: en-us
 document_id: 29fb322b-af4c-aaa6-ec34-4a2686aa1870
 document_version_independent_id: 29fb322b-af4c-aaa6-ec34-4a2686aa1870
 original_content_git_url: https://github.com/MicrosoftDocs/security-pr/blob/live/security-docs/security-for-ai/govern.md
 site_name: Docs
 depot_name: MSDN.security-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.security-docs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_url: ''
 asset_id: security-for-ai/govern
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: security-docs/security-for-ai/govern.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/eab1aabc-e18c-405b-ac29-e35eb0b15e3b
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8e3fdb08-a059-4277-98f6-c0e21e940707
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/46e3c7c4-fe77-4a6e-b40a-44c569819fa5
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/574d2eb1-e22a-49c0-b4eb-64e86dbeee6b
-- https://authoring-docs-microsoft.poolparty.biz/devrel/88291526-9c74-4f87-878c-de0a82134421
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/d0c6fab8-2d7d-4bb0-bf40-589e08d7c132
-platformId: 8f68d543-c7db-c5f9-34a1-3c72a5020677
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/security/blob/main/security-docs/security-for-ai/govern.md
 ---
 
-# How do I govern AI apps and data for regulatory compliance? | Microsoft Learn
+# How do I govern AI apps and data for regulatory compliance?
 
 AI regulations and standards are emerging across regions and industries, providing a robust framework for organizations to assess, implement, and test their controls to develop and use trustworthy AI. This article helps risk and compliance teams prepare for the compliance effort. It describes how to:
 

@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: CISA Zero Trust Maturity Model for the identity pillar | Microsoft Learn
+description: For the identity pillar, enable Zero Trust capabilities with integrated security tools for a secure and resilient cybersecurity framework.
 canonicalUrl: https://learn.microsoft.com/en-us/security/zero-trust/cisa-zero-trust-maturity-model-identity
+platformId: 009be953-60e3-03e7-9547-b115e9b2779d
+locale: en-us
 uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 breadcrumb_path: /security/breadcrumb/toc.json
 feedback_system: Standard
 feedback_help_link_type: ''
 ms.author: jricketts
 author: jricketts
-description: For the identity pillar, enable Zero Trust capabilities with integrated security tools for a secure and resilient cybersecurity framework.
 ms.service: security
 ms.topic: best-practice
-ms.date: 2026-11-04T00:00:00.0000000Z
+ms.date: 2026-11-04T00:00:00Z
 ms.subservice: zero-trust
 manager: martinco
 ms.reviewer: kbrewer
-locale: en-us
 document_id: 5c8bc471-b7de-49ad-b59d-3a714297da6d
 document_version_independent_id: 5c8bc471-b7de-49ad-b59d-3a714297da6d
 original_content_git_url: https://github.com/MicrosoftDocs/security-pr/blob/live/security-docs/zero-trust/cisa-zero-trust-maturity-model-identity.md
 site_name: Docs
 depot_name: MSDN.security-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.security-docs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_url: ''
 asset_id: zero-trust/cisa-zero-trust-maturity-model-identity
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: security-docs/zero-trust/cisa-zero-trust-maturity-model-identity.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270
-platformId: 009be953-60e3-03e7-9547-b115e9b2779d
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/security/blob/main/security-docs/zero-trust/cisa-zero-trust-maturity-model-identity.md
 ---
 
-# CISA Zero Trust Maturity Model for the identity pillar | Microsoft Learn
+# CISA Zero Trust Maturity Model for the identity pillar
 
 A unified identity provider (IdP) is crucial to manage access effectively; it ensures users and entities have the right access to resources without excessive permissions. Integrating identity, credential, and access management solutions create strong authentication, tailored context-based authorization, and identity risk assessment.
 

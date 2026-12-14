@@ -1,15 +1,17 @@
 ---
-layout: Conceptual
 title: How do I apply Zero Trust principles to hub virtual networks in Azure? | Microsoft Learn
+description: How to apply Zero Trust principles to a hub virtual network for Azure IaaS workloads.
 canonicalUrl: https://learn.microsoft.com/en-us/security/zero-trust/azure-infrastructure-networking
+platformId: 928c2578-25bc-78cf-f1ad-57323276fdbf
+locale: en-us
 uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 breadcrumb_path: /security/breadcrumb/toc.json
 feedback_system: Standard
 feedback_help_link_type: ''
 ms.author: raynew
 author: rayne-wiselman
-description: How to apply Zero Trust principles to a hub virtual network for Azure IaaS workloads.
-ms.date: 2026-11-04T00:00:00.0000000Z
+ms.date: 2026-11-04T00:00:00Z
 ms.service: security
 ms.subservice: zero-trust
 ms.topic: best-practice
@@ -19,34 +21,23 @@ ms.collection:
 - zerotrust-solution
 - zerotrust-azure
 ms.custom: sfi-image-nochange
-locale: en-us
 document_id: 8f7e220a-9f8b-ee58-30d2-5423c24bb86f
 document_version_independent_id: 8f7e220a-9f8b-ee58-30d2-5423c24bb86f
 original_content_git_url: https://github.com/MicrosoftDocs/security-pr/blob/live/security-docs/zero-trust/azure-infrastructure-networking.md
 site_name: Docs
 depot_name: MSDN.security-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.security-docs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_url: ''
 asset_id: zero-trust/azure-infrastructure-networking
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: security-docs/zero-trust/azure-infrastructure-networking.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/20ed8455-bc18-4537-87a4-83784e7b2a39
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/85ee13c4-5d0b-41b0-895d-b7e834668123
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9a7f703b-30bb-4d62-9eb4-97213f571849
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/7e79a0d4-3b49-4899-aac2-fbdd26ca15a8
-platformId: 928c2578-25bc-78cf-f1ad-57323276fdbf
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/security/blob/main/security-docs/zero-trust/azure-infrastructure-networking.md
 ---
 
-# How do I apply Zero Trust principles to hub virtual networks in Azure? | Microsoft Learn
+# How do I apply Zero Trust principles to hub virtual networks in Azure?
 
 **Summary:** To apply Zero Trust principles to a hub virtual network in Azure, you must secure Azure Firewall Premium, deploy Azure DDoS Protection Standard, configure network gateway routing to the firewall, and configure threat protection.
 

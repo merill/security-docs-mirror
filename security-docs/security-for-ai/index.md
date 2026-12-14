@@ -1,9 +1,13 @@
 ---
-layout: Landing
 title: Build a strong security posture for AI | Microsoft Learn
+description: Learn how to build a security posture for AI, including discovering, protecting, and governing your AI apps and data
 canonicalUrl: https://learn.microsoft.com/en-us/security/security-for-ai/
-summary: Build a security posture for AI, including discovering, protecting, and governing your AI apps and data
+platformId: eaf0c317-bfda-7d1d-5e2f-25ccadccba37
+locale: en-us
 uhfHeaderId: MSDocsHeader-Security
+page_type: landing
+summary: Build a security posture for AI, including discovering, protecting, and governing your AI apps and data
+schema: Landing
 breadcrumb_path: /security/breadcrumb/toc.json
 feedback_system: Standard
 feedback_help_link_type: ''
@@ -12,31 +16,20 @@ author: guywi-ms
 manager: orspodek
 ms.service: security
 ms.subservice: ''
-description: Learn how to build a security posture for AI, including discovering, protecting, and governing your AI apps and data
 services: na
-ms.date: 2025-03-24T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-03-24T00:00:00Z
 document_id: 1acc48a0-1ae9-bf08-f9cb-09e47451c2db
 document_version_independent_id: 1acc48a0-1ae9-bf08-f9cb-09e47451c2db
 original_content_git_url: https://github.com/MicrosoftDocs/security-pr/blob/live/security-docs/security-for-ai/index.yml
 site_name: Docs
 depot_name: MSDN.security-docs
-page_type: landing
 toc_rel: toc.json
 feedback_product_url: ''
 feedback_help_link_url: ''
 asset_id: security-for-ai/index
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: security-docs/security-for-ai/index.yml
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/46e3c7c4-fe77-4a6e-b40a-44c569819fa5
-- https://authoring-docs-microsoft.poolparty.biz/devrel/a3955c7b-f5ee-420d-aff5-d7119738f38b
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/d0c6fab8-2d7d-4bb0-bf40-589e08d7c132
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b31948f4-2f38-404b-ac93-c3c8c5b3ae33
-platformId: eaf0c317-bfda-7d1d-5e2f-25ccadccba37
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/security/blob/main/security-docs/security-for-ai/index.yml
 ---
 
 # Discover, protect, and govern AI apps and data

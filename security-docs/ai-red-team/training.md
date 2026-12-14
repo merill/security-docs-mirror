@@ -1,18 +1,20 @@
 ---
-layout: Conceptual
 title: 'AI Security Training: Case Studies and Tools for Generative AI | Microsoft Learn'
+description: Secure generative AI systems with Microsoft's AI Red Teaming 101 series. Learn vulnerabilities, attack techniques, and defense strategies. Gain hands-on experience.
 canonicalUrl: https://learn.microsoft.com/en-us/security/ai-red-team/training
+platformId: 854bef90-35f9-cef3-9cd5-d5a3354e8889
+locale: en-us
 uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 breadcrumb_path: /security/breadcrumb/toc.json
 feedback_system: None
 feedback_help_link_type: ''
 ms.author: mas
 author: MarkSimos
-description: Secure generative AI systems with Microsoft's AI Red Teaming 101 series. Learn vulnerabilities, attack techniques, and defense strategies. Gain hands-on experience.
 ms.service: security
 ms.subservice: ai-red-team
 ms.topic: how-to
-ms.date: 2026-11-17T00:00:00.0000000Z
+ms.date: 2026-11-17T00:00:00Z
 ai-usage: ai-assisted
 ms.reviewer: sayoung
 ms.custom:
@@ -20,30 +22,23 @@ ms.custom:
 - ai-gen-title
 - ai-seo-date:07/03/2025
 - ai-gen-description
-locale: en-us
 document_id: 7af9f7c9-8726-db0d-dea9-adffa1d144cc
 document_version_independent_id: 7af9f7c9-8726-db0d-dea9-adffa1d144cc
 original_content_git_url: https://github.com/MicrosoftDocs/security-pr/blob/live/security-docs/ai-red-team/training.md
 site_name: Docs
 depot_name: MSDN.security-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.security-docs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_url: ''
 asset_id: ai-red-team/training
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: security-docs/ai-red-team/training.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 854bef90-35f9-cef3-9cd5-d5a3354e8889
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/security/blob/main/security-docs/ai-red-team/training.md
 ---
 
-# AI Security Training: Case Studies and Tools for Generative AI | Microsoft Learn
+# AI Security Training: Case Studies and Tools for Generative AI
 
 Microsoft's **AI Red Teaming 101 training series** helps professionals secure generative AI systems against emerging threats. This series dives into vulnerabilities, attack techniques, and defense strategies, providing actionable insights and hands-on experience. Whether you're a security expert, machine learning engineer, or business leader, you'll gain practical knowledge through real-world case studies, modular episodes, and automated testing tools. Explore topics like prompt injection attacks, multi-turn adversarial techniques, and scalable defense methods to enhance your AI security expertise.
 

@@ -1,47 +1,38 @@
 ---
-layout: Conceptual
 title: Recommended policies for specific Microsoft 365 workloads | Microsoft Learn
+description: Describes the recommended Zero Trust policies to secure specific workloads in Microsoft 365.
 canonicalUrl: https://learn.microsoft.com/en-us/security/zero-trust/zero-trust-identity-device-access-policies-workloads
+platformId: f5c81e29-4cf4-5737-5136-512c2c807a5e
+locale: en-us
 uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 breadcrumb_path: /security/breadcrumb/toc.json
 feedback_system: Standard
 feedback_help_link_type: ''
 ms.author: chrisda
 author: chrisda
-description: Describes the recommended Zero Trust policies to secure specific workloads in Microsoft 365.
 ms.subservice: zero-trust
 ms.service: security
 ms.topic: best-practice
 ms.reviewer: martincoetzer
-ms.date: 2025-03-20T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-03-20T00:00:00Z
 document_id: 4fc4efce-1a7d-9298-8fe4-84e6a7fb1947
 document_version_independent_id: 4fc4efce-1a7d-9298-8fe4-84e6a7fb1947
 original_content_git_url: https://github.com/MicrosoftDocs/security-pr/blob/live/security-docs/zero-trust/zero-trust-identity-device-access-policies-workloads.md
 site_name: Docs
 depot_name: MSDN.security-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.security-docs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_url: ''
 asset_id: zero-trust/zero-trust-identity-device-access-policies-workloads
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: security-docs/zero-trust/zero-trust-identity-device-access-policies-workloads.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1dd701e0-441f-4b0a-9806-aa47decc4e35
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9d7be3ef-f27c-4c7f-9eba-67c3cd429995
-- https://authoring-docs-microsoft.poolparty.biz/devrel/3e34b70d-bca0-4369-a01b-71d1edfd427b
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0a2fc935-5977-4aa6-9f55-0be03bd2acb8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/feeb50f3-b677-44f9-b3a6-5f2f58182b0d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8ca32b3f-fa14-46df-b09a-9c4a591d6396
-platformId: f5c81e29-4cf4-5737-5136-512c2c807a5e
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/security/blob/main/security-docs/zero-trust/zero-trust-identity-device-access-policies-workloads.md
 ---
 
-# Recommended policies for specific Microsoft 365 workloads | Microsoft Learn
+# Recommended policies for specific Microsoft 365 workloads
 
 After you configure the [common security policies for Zero Trust](zero-trust-identity-device-access-policies-common) in your Microsoft 365 organization, you need to configure extra policies and settings for specific apps and workloads based on the three guiding principles of [Zero Trust](zero-trust-identity-device-access-policies-overview):
 

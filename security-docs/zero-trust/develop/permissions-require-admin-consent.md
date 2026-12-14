@@ -1,49 +1,41 @@
 ---
-layout: Conceptual
 title: Request permissions that require administrative consent | Microsoft Learn
+description: Learn about permission and consent when your app requires admin consent to implement Zero Trust principle of least privilege in your apps.
 canonicalUrl: https://learn.microsoft.com/en-us/security/zero-trust/develop/permissions-require-admin-consent
+platformId: 5390a9ad-42e8-2edc-599d-124b54417347
+locale: en-us
 uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 breadcrumb_path: /security/breadcrumb/toc.json
 feedback_system: Standard
 feedback_help_link_type: ''
 ms.author: jricketts
 author: janicericketts
-description: Learn about permission and consent when your app requires admin consent to implement Zero Trust principle of least privilege in your apps.
 ms.subservice: zero-trust
 ms.topic: concept-article
 ms.service: security
-ms.date: 2025-04-18T00:00:00.0000000Z
-ms.collection:
-- zerotrust-dev
+ms.date: 2025-04-18T00:00:00Z
+ms.collection: zerotrust-dev
 ms.custom:
 - template-concept
 - sfi-image-nochange
-locale: en-us
 document_id: 712eac59-975f-1ae3-b9b5-f48dc118b429
 document_version_independent_id: 712eac59-975f-1ae3-b9b5-f48dc118b429
 original_content_git_url: https://github.com/MicrosoftDocs/security-pr/blob/live/security-docs/zero-trust/develop/permissions-require-admin-consent.md
 site_name: Docs
 depot_name: MSDN.security-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.security-docs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_url: ''
 asset_id: zero-trust/develop/permissions-require-admin-consent
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: security-docs/zero-trust/develop/permissions-require-admin-consent.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68e4b2d8-b70c-4019-b49a-d1f8881e2aea
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/67b2ba1a-6f74-4044-a48a-f0f8ad076b8f
-platformId: 5390a9ad-42e8-2edc-599d-124b54417347
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/security/blob/main/security-docs/zero-trust/develop/permissions-require-admin-consent.md
 ---
 
-# Request permissions that require administrative consent | Microsoft Learn
+# Request permissions that require administrative consent
 
 In this article, we describe the permission and consent experience for a scenario where you, as a developer, are writing your application code to request [application permissions](developer-strategy-application-permissions) that require administrative consent. Example screenshots of permission and consent dialogs and the Microsoft Entra admin center give you an idea of what your users and tenant admins experience. Improve collaboration with admins to implement the [Zero Trust](overview) principle of least privilege in your applications.
 

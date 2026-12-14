@@ -1,49 +1,40 @@
 ---
-layout: Conceptual
 title: Get Started with the Zero Trust Assessment | Microsoft Learn
+description: Prepare your assessment host, install the PowerShell module, connect to your tenant, and run your first Zero Trust Assessment.
 canonicalUrl: https://learn.microsoft.com/en-us/security/zero-trust/assessment/get-started
+platformId: c9e5a8ad-c78f-d0e2-a9cf-5c91a99d6727
+locale: en-us
 uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 breadcrumb_path: /security/breadcrumb/toc.json
 feedback_system: Standard
 feedback_help_link_type: ''
 ms.author: jayrusso
 author: HULKsmashGithub
-description: Prepare your assessment host, install the PowerShell module, connect to your tenant, and run your first Zero Trust Assessment.
 ms.service: security
 ms.subservice: zero-trust
 ms.topic: how-to
-ms.date: 2026-11-11T00:00:00.0000000Z
+ms.date: 2026-11-11T00:00:00Z
 ms.reviewer: joflore
 ms.custom: sfi-ga-nochange, msecd-doc-authoring-1032
 ai-usage: ai-assisted
-locale: en-us
 document_id: 66a16d0a-172c-ccba-255d-be8c6873115f
 document_version_independent_id: 66a16d0a-172c-ccba-255d-be8c6873115f
 original_content_git_url: https://github.com/MicrosoftDocs/security-pr/blob/live/security-docs/zero-trust/assessment/get-started.md
 site_name: Docs
 depot_name: MSDN.security-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.security-docs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_url: ''
 asset_id: zero-trust/assessment/get-started
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: security-docs/zero-trust/assessment/get-started.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/5cf46315-b33f-4e99-8224-a1592697eff9
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/715d24c3-3683-4219-82c5-1e3c813fb7fc
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: c9e5a8ad-c78f-d0e2-a9cf-5c91a99d6727
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/security/blob/main/security-docs/zero-trust/assessment/get-started.md
 ---
 
-# Get Started with the Zero Trust Assessment | Microsoft Learn
+# Get Started with the Zero Trust Assessment
 
 Install the Zero Trust Assessment PowerShell module, connect to your tenant's services, and run an assessment to review your security configuration.
 

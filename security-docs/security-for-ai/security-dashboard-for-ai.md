@@ -1,8 +1,11 @@
 ---
-layout: Conceptual
 title: Assess your organization's AI risk with Microsoft Security Dashboard for AI | Microsoft Learn
+description: Use the Microsoft Security Dashboard for AI dashboard to discover, assess, and mitigate AI risks across your organization.
 canonicalUrl: https://learn.microsoft.com/en-us/security/security-for-ai/security-dashboard-for-ai
+platformId: 75e98eeb-011f-cc4f-b85a-708c7cca2255
+locale: en-us
 uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 breadcrumb_path: /security/breadcrumb/toc.json
 feedback_system: Standard
 feedback_help_link_type: ''
@@ -11,8 +14,7 @@ author: guywi-ms
 manager: orspodek
 ms.service: security
 ms.subservice: ''
-description: Use the Microsoft Security Dashboard for AI dashboard to discover, assess, and mitigate AI risks across your organization.
-ms.date: 2026-04-28T00:00:00.0000000Z
+ms.date: 2026-04-28T00:00:00Z
 ms.update-cycle: 90-days
 ms.topic: concept-article
 ms.collection:
@@ -21,34 +23,23 @@ ms.collection:
 - zerotrust-solution
 - msec-ai-copilot
 ai-usage: ai-assisted
-locale: en-us
 document_id: b98d10af-f1d5-511f-39a6-e2c53cd3eb9b
 document_version_independent_id: b98d10af-f1d5-511f-39a6-e2c53cd3eb9b
 original_content_git_url: https://github.com/MicrosoftDocs/security-pr/blob/live/security-docs/security-for-ai/security-dashboard-for-ai.md
 site_name: Docs
 depot_name: MSDN.security-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.security-docs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_url: ''
 asset_id: security-for-ai/security-dashboard-for-ai
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: security-docs/security-for-ai/security-dashboard-for-ai.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-- https://authoring-docs-microsoft.poolparty.biz/devrel/57eae111-0f3b-497e-be07-450fd1409dea
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ac8bf8ab-8134-4c9a-9f2e-58b31575b492
-platformId: 75e98eeb-011f-cc4f-b85a-708c7cca2255
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/security/blob/main/security-docs/security-for-ai/security-dashboard-for-ai.md
 ---
 
-# Assess your organization's AI risk with Microsoft Security Dashboard for AI | Microsoft Learn
+# Assess your organization's AI risk with Microsoft Security Dashboard for AI
 
 [Microsoft Security Dashboard for AI](https://ai.security.microsoft.com) is a unified security dashboard that helps security leaders understand and address the AI risk in their organization. The dashboard equips leadership with a governance tool that provides clear and comprehensive AI security insights and answers the most pressing questions about AI risk, including:
 

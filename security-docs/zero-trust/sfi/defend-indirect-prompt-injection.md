@@ -1,15 +1,17 @@
 ---
-layout: Conceptual
 title: Defend against indirect prompt injection attacks | Microsoft Learn
+description: Learn about defense-in-depth for indirect prompt injection attacks.
 canonicalUrl: https://learn.microsoft.com/en-us/security/zero-trust/sfi/defend-indirect-prompt-injection
+platformId: e435be37-3a10-17f7-7c77-d03ecda43c5f
+locale: en-us
 uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 breadcrumb_path: /security/breadcrumb/toc.json
 feedback_system: Standard
 feedback_help_link_type: ''
 ms.author: raynew
 author: rayne-wiselman
-description: Learn about defense-in-depth for indirect prompt injection attacks.
-ms.date: 2026-11-04T00:00:00.0000000Z
+ms.date: 2026-11-04T00:00:00Z
 ms.service: security
 ms.subservice: zero-trust
 ms.topic: design-pattern
@@ -17,32 +19,23 @@ ms.collection:
 - highpri
 - zerotrust
 - sfi-zerotrust
-locale: en-us
 document_id: b2489d72-494a-e850-9d1a-ad25b3263ca7
 document_version_independent_id: b2489d72-494a-e850-9d1a-ad25b3263ca7
 original_content_git_url: https://github.com/MicrosoftDocs/security-pr/blob/live/security-docs/zero-trust/sfi/defend-indirect-prompt-injection.md
 site_name: Docs
 depot_name: MSDN.security-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.security-docs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_url: ''
 asset_id: zero-trust/sfi/defend-indirect-prompt-injection
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: security-docs/zero-trust/sfi/defend-indirect-prompt-injection.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/07bb3e10-d135-43ff-bc8b-360497cb39fa
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1ae5c491-970a-4062-8301-6336e69f9026
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/12e559b9-eaf6-4aee-9af7-62334e15f863
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f2c3e52e-3667-4e8a-bf11-20b9eaccdc8c
-platformId: e435be37-3a10-17f7-7c77-d03ecda43c5f
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/security/blob/main/security-docs/zero-trust/sfi/defend-indirect-prompt-injection.md
 ---
 
-# Defend against indirect prompt injection attacks | Microsoft Learn
+# Defend against indirect prompt injection attacks
 
 **Pillar name: Monitor and detect threats** **Pattern name: Defend against indirect prompt injection attacks**
 

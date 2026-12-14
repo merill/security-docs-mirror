@@ -1,46 +1,37 @@
 ---
-layout: Conceptual
 title: Secure your agentic insider with SAF | Microsoft Learn
+description: Translate the secure your agentic insider theme into durable outcomes and use SAF and Microsoft guidance to govern agent identities, data access, actions, and behavior.
 canonicalUrl: https://learn.microsoft.com/en-us/security/saf/scenarios/ai-security/ai-agent-security
+platformId: a7c75e36-73c8-3146-f9e8-a454a8eab8c0
+locale: en-us
 uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 breadcrumb_path: /security/breadcrumb/toc.json
 feedback_system: Standard
 feedback_help_link_type: ''
 ms.author: mas
 author: MarkSimos
-description: Translate the secure your agentic insider theme into durable outcomes and use SAF and Microsoft guidance to govern agent identities, data access, actions, and behavior.
-ms.date: 2026-11-08T00:00:00.0000000Z
+ms.date: 2026-11-08T00:00:00Z
 ms.service: security
 ms.subservice: zero-trust
 ms.topic: concept-article
-locale: en-us
 document_id: 6df78385-8491-4d87-19d9-1bdc3b72f498
 document_version_independent_id: 6df78385-8491-4d87-19d9-1bdc3b72f498
 original_content_git_url: https://github.com/MicrosoftDocs/security-pr/blob/live/security-docs/saf/scenarios/ai-security/ai-agent-security.md
 site_name: Docs
 depot_name: MSDN.security-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../../zero-trust/toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.security-docs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_url: ''
 asset_id: saf/scenarios/ai-security/ai-agent-security
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: security-docs/saf/scenarios/ai-security/ai-agent-security.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://authoring-docs-microsoft.poolparty.biz/devrel/07bb3e10-d135-43ff-bc8b-360497cb39fa
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://authoring-docs-microsoft.poolparty.biz/devrel/12e559b9-eaf6-4aee-9af7-62334e15f863
-platformId: a7c75e36-73c8-3146-f9e8-a454a8eab8c0
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/security/blob/main/security-docs/saf/scenarios/ai-security/ai-agent-security.md
 ---
 
-# Secure your agentic insider with SAF | Microsoft Learn
+# Secure your agentic insider with SAF
 
 **Secure your agentic insider** is a current AI security transformation theme. The name can evolve, but the underlying challenge is durable: AI agents can use identities, access data, invoke tools, communicate with services and other agents, and take actions that affect business processes. Organizations must govern those capabilities as carefully as other trusted participants in the enterprise.
 

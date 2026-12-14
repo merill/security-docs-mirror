@@ -1,43 +1,36 @@
 ---
-layout: Conceptual
 title: Security roles and responsibilities in SAF | Microsoft Learn
+description: Understand the role model, accountabilities, and responsibilities that support security adoption in the Microsoft Security Adoption Framework (SAF).
 canonicalUrl: https://learn.microsoft.com/en-us/security/zero-trust/security-adoption-roles
+platformId: ad26ab66-89ed-a555-947b-a3c232e7ea4f
+locale: en-us
 uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 breadcrumb_path: /security/breadcrumb/toc.json
 feedback_system: Standard
 feedback_help_link_type: ''
 ms.author: raynew
 author: rayne-wiselman
-description: Understand the role model, accountabilities, and responsibilities that support security adoption in the Microsoft Security Adoption Framework (SAF).
 ms.topic: article
 ms.service: security
-ms.date: 2026-11-04T00:00:00.0000000Z
-locale: en-us
+ms.date: 2026-11-04T00:00:00Z
 document_id: 969fdb10-9d59-c8a8-4070-a0ef01b4b801
 document_version_independent_id: 969fdb10-9d59-c8a8-4070-a0ef01b4b801
 original_content_git_url: https://github.com/MicrosoftDocs/security-pr/blob/live/security-docs/zero-trust/security-adoption-roles.md
 site_name: Docs
 depot_name: MSDN.security-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.security-docs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_url: ''
 asset_id: zero-trust/security-adoption-roles
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: security-docs/zero-trust/security-adoption-roles.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://authoring-docs-microsoft.poolparty.biz/devrel/540ac133-a371-4dbb-8f94-28d6cc77a70b
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://authoring-docs-microsoft.poolparty.biz/devrel/60bfc045-f127-4841-9d00-ea35495a5800
-platformId: ad26ab66-89ed-a555-947b-a3c232e7ea4f
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/security/blob/main/security-docs/zero-trust/security-adoption-roles.md
 ---
 
-# Security roles and responsibilities in SAF | Microsoft Learn
+# Security roles and responsibilities in SAF
 
 Adopting security through the Microsoft Security Adoption Framework (SAF) is a strategic transformation that affects the entire organization and requires clear ownership and coordination across business, security, and technology teams. It's not a single technology deployment or a one-time project.
 

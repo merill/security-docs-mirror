@@ -1,41 +1,32 @@
 ---
-layout: Marketing
 title: Security hub - Security | Microsoft Learn
+description: Cybersecurity documentation, training, and certifications for security engineers, security operations analysts, and identity and access administrators.
 canonicalUrl: https://learn.microsoft.com/en-us/security/
+platformId: d22be191-382f-433b-9230-25938a4ca633
+locale: en-us
 uhfHeaderId: MSDocsHeader-Security
+page_type: marketing
+schema: Marketing
 breadcrumb_path: /security/breadcrumb/toc.json
 feedback_system: Standard
 feedback_help_link_type: ''
 ms.author: saadad
 author: sadadow
-description: Cybersecurity documentation, training, and certifications for security engineers, security operations analysts, and identity and access administrators.
 ms.service: security
 keywords: security, cybersecurity, security administration, security resources
 ms.topic: marketing-hub
-ms.date: 2026-11-10T00:00:00.0000000Z
-locale: en-us
+ms.date: 2026-11-10T00:00:00Z
 document_id: 81d487df-cfa5-09b9-3ce8-7ccd9b7894f2
 document_version_independent_id: 0ebdb39e-af1a-e713-e872-c8ff197c5ea1
 original_content_git_url: https://github.com/MicrosoftDocs/security-pr/blob/live/security-docs/index.yml
 site_name: Docs
 depot_name: MSDN.security-docs
-page_type: marketing
 feedback_product_url: ''
 feedback_help_link_url: ''
 asset_id: index
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: security-docs/index.yml
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/540ac133-a371-4dbb-8f94-28d6cc77a70b
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/46e3c7c4-fe77-4a6e-b40a-44c569819fa5
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/60bfc045-f127-4841-9d00-ea35495a5800
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/d0c6fab8-2d7d-4bb0-bf40-589e08d7c132
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-platformId: d22be191-382f-433b-9230-25938a4ca633
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/security/blob/main/security-docs/index.yml
 ---
 
 # Microsoft Security

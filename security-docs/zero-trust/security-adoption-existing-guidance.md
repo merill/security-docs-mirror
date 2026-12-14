@@ -1,42 +1,37 @@
 ---
-layout: Conceptual
 title: How existing security guidance fits into SAF | Microsoft Learn
+description: Learn how established Microsoft security guidance relates to the Microsoft Security Adoption Framework (SAF) and where to use each resource.
 canonicalUrl: https://learn.microsoft.com/en-us/security/zero-trust/security-adoption-existing-guidance
+platformId: 081aa481-2faf-afb0-d2cc-198a37683945
+locale: en-us
 uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 breadcrumb_path: /security/breadcrumb/toc.json
 feedback_system: Standard
 feedback_help_link_type: ''
 ms.author: mas
 author: MarkSimos
-description: Learn how established Microsoft security guidance relates to the Microsoft Security Adoption Framework (SAF) and where to use each resource.
-ms.date: 2026-11-06T00:00:00.0000000Z
+ms.date: 2026-11-06T00:00:00Z
 ms.service: security
 ms.subservice: zero-trust
 ms.topic: concept-article
-locale: en-us
 document_id: 41486e12-9a07-8a3b-6664-e4bac9121502
 document_version_independent_id: 41486e12-9a07-8a3b-6664-e4bac9121502
 original_content_git_url: https://github.com/MicrosoftDocs/security-pr/blob/live/security-docs/zero-trust/security-adoption-existing-guidance.md
 site_name: Docs
 depot_name: MSDN.security-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.security-docs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_url: ''
 asset_id: zero-trust/security-adoption-existing-guidance
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: security-docs/zero-trust/security-adoption-existing-guidance.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-platformId: 081aa481-2faf-afb0-d2cc-198a37683945
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/security/blob/main/security-docs/zero-trust/security-adoption-existing-guidance.md
 ---
 
-# How existing security guidance fits into SAF | Microsoft Learn
+# How existing security guidance fits into SAF
 
 The Microsoft Security Adoption Framework (SAF) builds on established Microsoft security guidance rather than replacing it. SAF provides the adoption structure that connects business outcomes, roles, security disciplines, technologies, and technical solutions.
 

@@ -1,47 +1,38 @@
 ---
-layout: Conceptual
 title: 5. Unbounded AI Consumption and Agentic DoS (DoS / Wallet Attack) | Microsoft Learn
+description: Describes how crafted prompts or runaway autonomous agents can exhaust compute, cost, or availability, and the safeguards needed to bound AI resource consumption.
 canonicalUrl: https://learn.microsoft.com/en-us/security/zero-trust/catalog-ai-attack-techniques/unbounded-ai-consumption-and-agentic-dos
+platformId: b4ec4fb3-2cd7-bebb-70d6-26c91a2cff5b
+locale: en-us
 uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 breadcrumb_path: /security/breadcrumb/toc.json
 feedback_system: Standard
 feedback_help_link_type: ''
 ms.author: ridive
 author: richarddiver-ms
-description: Describes how crafted prompts or runaway autonomous agents can exhaust compute, cost, or availability, and the safeguards needed to bound AI resource consumption.
-ms.date: 2026-07-28T00:00:00.0000000Z
+ms.date: 2026-07-28T00:00:00Z
 ms.custom: msecd-doc-authoring-1012
 ms.topic: concept-article
 ms.service: security
 ms.subservice: zero-trust
-locale: en-us
 document_id: 33c4bf8e-2244-7c77-5d18-17e970ac08b3
 document_version_independent_id: 33c4bf8e-2244-7c77-5d18-17e970ac08b3
 original_content_git_url: https://github.com/MicrosoftDocs/security-pr/blob/live/security-docs/zero-trust/catalog-ai-attack-techniques/unbounded-ai-consumption-and-agentic-dos.md
 site_name: Docs
 depot_name: MSDN.security-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.security-docs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_url: ''
 asset_id: zero-trust/catalog-ai-attack-techniques/unbounded-ai-consumption-and-agentic-dos
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: security-docs/zero-trust/catalog-ai-attack-techniques/unbounded-ai-consumption-and-agentic-dos.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/07bb3e10-d135-43ff-bc8b-360497cb39fa
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/0850fefd-e402-4507-ae98-46cfdfc2e16c
-- https://authoring-docs-microsoft.poolparty.biz/devrel/486161dc-fa28-4625-9b1c-1a21d690bc8d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/12e559b9-eaf6-4aee-9af7-62334e15f863
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6ecf98a5-97c7-4249-b209-a9d9e42633a0
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5dd28c86-729c-4723-ab5a-57e26fcec2a8
-platformId: b4ec4fb3-2cd7-bebb-70d6-26c91a2cff5b
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/security/blob/main/security-docs/zero-trust/catalog-ai-attack-techniques/unbounded-ai-consumption-and-agentic-dos.md
 ---
 
-# 5. Unbounded AI Consumption and Agentic DoS (DoS / Wallet Attack) | Microsoft Learn
+# 5. Unbounded AI Consumption and Agentic DoS (DoS / Wallet Attack)
 
 Note
 

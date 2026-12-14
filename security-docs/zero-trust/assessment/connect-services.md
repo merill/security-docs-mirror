@@ -1,49 +1,40 @@
 ---
-layout: Conceptual
 title: Connect to Zero Trust Assessment Services | Microsoft Learn
+description: Connect to Microsoft 365 and Azure services interactively or with an application certificate before running a Zero Trust Assessment.
 canonicalUrl: https://learn.microsoft.com/en-us/security/zero-trust/assessment/connect-services
+platformId: cb8f69ff-5dbc-c0b5-6723-73cf14e77dd3
+locale: en-us
 uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 breadcrumb_path: /security/breadcrumb/toc.json
 feedback_system: Standard
 feedback_help_link_type: ''
 ms.author: anstayk
 author: astaykov
-description: Connect to Microsoft 365 and Azure services interactively or with an application certificate before running a Zero Trust Assessment.
 ms.reviewer: joflore
 ms.service: security
 ms.subservice: zero-trust
 ms.topic: how-to
-ms.date: 2026-11-11T00:00:00.0000000Z
+ms.date: 2026-11-11T00:00:00Z
 ms.custom: msecd-doc-authoring-1032
 ai-usage: ai-generated
-locale: en-us
 document_id: d4ec7bf6-8bda-1e49-c0c4-84b1c71b6ff8
 document_version_independent_id: d4ec7bf6-8bda-1e49-c0c4-84b1c71b6ff8
 original_content_git_url: https://github.com/MicrosoftDocs/security-pr/blob/live/security-docs/zero-trust/assessment/connect-services.md
 site_name: Docs
 depot_name: MSDN.security-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.security-docs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_url: ''
 asset_id: zero-trust/assessment/connect-services
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: security-docs/zero-trust/assessment/connect-services.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1dd701e0-441f-4b0a-9806-aa47decc4e35
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0a2fc935-5977-4aa6-9f55-0be03bd2acb8
-platformId: cb8f69ff-5dbc-c0b5-6723-73cf14e77dd3
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/security/blob/main/security-docs/zero-trust/assessment/connect-services.md
 ---
 
-# Connect to Zero Trust Assessment Services | Microsoft Learn
+# Connect to Zero Trust Assessment Services
 
 Connect the Zero Trust Assessment to the Microsoft 365 and Azure services you want to assess. Use interactive sign-in for a user-run assessment or certificate authentication for app-only access without storing user credentials. Prepare the module and service permissions before connecting.
 

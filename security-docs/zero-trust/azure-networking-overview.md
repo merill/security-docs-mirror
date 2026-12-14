@@ -1,15 +1,17 @@
 ---
-layout: Conceptual
 title: How do I apply Zero Trust principles to Azure networking? | Microsoft Learn
+description: An overview of how to apply Zero Trust principles to Azure networking infrastructure.
 canonicalUrl: https://learn.microsoft.com/en-us/security/zero-trust/azure-networking-overview
+platformId: d23c4449-1827-ee73-5e75-71119d67b9b0
+locale: en-us
 uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 breadcrumb_path: /security/breadcrumb/toc.json
 feedback_system: Standard
 feedback_help_link_type: ''
 ms.author: duau
 author: duongau
-description: An overview of how to apply Zero Trust principles to Azure networking infrastructure.
-ms.date: 2024-05-29T00:00:00.0000000Z
+ms.date: 2024-05-29T00:00:00Z
 ms.service: security
 ms.subservice: zero-trust
 ms.reviewer: adtork, maroja, maalgeba
@@ -19,30 +21,23 @@ ms.collection:
 - msftsolution-scenario
 - zerotrust-solution
 - zerotrust-azure
-locale: en-us
 document_id: 02ca0121-1932-a950-fa1e-39c5e1714046
 document_version_independent_id: 02ca0121-1932-a950-fa1e-39c5e1714046
 original_content_git_url: https://github.com/MicrosoftDocs/security-pr/blob/live/security-docs/zero-trust/azure-networking-overview.md
 site_name: Docs
 depot_name: MSDN.security-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.security-docs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_url: ''
 asset_id: zero-trust/azure-networking-overview
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: security-docs/zero-trust/azure-networking-overview.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-platformId: d23c4449-1827-ee73-5e75-71119d67b9b0
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/security/blob/main/security-docs/zero-trust/azure-networking-overview.md
 ---
 
-# How do I apply Zero Trust principles to Azure networking? | Microsoft Learn
+# How do I apply Zero Trust principles to Azure networking?
 
 This series of articles help you apply the [principles of Zero Trust](zero-trust-overview) to your networking infrastructure in Microsoft Azure based on a multi-disciplinary approach. Zero Trust is a security strategy. It isn't a product or a service, but an approach in designing and implementing the following set of security principles:
 

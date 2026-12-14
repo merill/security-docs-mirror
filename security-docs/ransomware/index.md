@@ -1,9 +1,13 @@
 ---
-layout: Landing
 title: Microsoft defense against ransomware, extortion, and intrusion | Microsoft Learn
+description: Learn how to better protect your organization from ransomware, extortion, and intrusion
 canonicalUrl: https://learn.microsoft.com/en-us/security/ransomware/
-summary: Learn how to better protect your organization from ransomware, extortion, and intrusion
+platformId: d6c4febb-b2dc-01c4-e710-362a0652e6d2
+locale: en-us
 uhfHeaderId: MSDocsHeader-Security
+page_type: landing
+summary: Learn how to better protect your organization from ransomware, extortion, and intrusion
+schema: Landing
 breadcrumb_path: /security/breadcrumb/toc.json
 feedback_system: Standard
 feedback_help_link_type: ''
@@ -12,38 +16,25 @@ author: poliveria
 manager: orspodek
 ms.service: security
 ms.subservice: ''
-description: Learn how to better protect your organization from ransomware, extortion, and intrusion
 services: na
 ms.topic: landing-page
 ms.collection: na
-ms.date: 2024-10-11T00:00:00.0000000Z
+ms.date: 2024-10-11T00:00:00Z
 ms.custom:
 - cx-ti
 - cx-rw
-locale: en-us
 document_id: 39fb5fdd-a27c-7868-dc0c-58e23b391d19
 document_version_independent_id: 39fb5fdd-a27c-7868-dc0c-58e23b391d19
 original_content_git_url: https://github.com/MicrosoftDocs/security-pr/blob/live/security-docs/ransomware/index.yml
 site_name: Docs
 depot_name: MSDN.security-docs
-page_type: landing
 toc_rel: toc.json
 feedback_product_url: ''
 feedback_help_link_url: ''
 asset_id: ransomware/index
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: security-docs/ransomware/index.yml
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/03921bea-3752-4ddc-98c2-5aa70db91565
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1577a46d-8446-40bd-bfae-0578362f4d94
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/aec7dc3e-0dad-4b82-accf-63218d8767d5
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/09911d3e-3eb9-4c8d-ab86-ce80d8d36bbd
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/cdf3f22d-5420-4d59-a2bf-66d6b3d9c828
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f260444a-7ec6-4768-8e41-ad2438092724
-platformId: d6c4febb-b2dc-01c4-e710-362a0652e6d2
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/security/blob/main/security-docs/ransomware/index.yml
 ---
 
 # Microsoft defense against ransomware, extortion, and intrusion

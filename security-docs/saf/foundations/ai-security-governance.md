@@ -1,42 +1,37 @@
 ---
-layout: Conceptual
 title: AI security in the Security Adoption Framework | Microsoft Learn
+description: Understand how AI changes security and use the Microsoft Security Adoption Framework (SAF) to coordinate business, security, and technology responses.
 canonicalUrl: https://learn.microsoft.com/en-us/security/saf/foundations/ai-security-governance
+platformId: 586efcad-76f4-ea71-8cef-5dfbdc4c49ac
+locale: en-us
 uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 breadcrumb_path: /security/breadcrumb/toc.json
 feedback_system: Standard
 feedback_help_link_type: ''
 ms.author: mas
 author: MarkSimos
-description: Understand how AI changes security and use the Microsoft Security Adoption Framework (SAF) to coordinate business, security, and technology responses.
-ms.date: 2026-11-08T00:00:00.0000000Z
+ms.date: 2026-11-08T00:00:00Z
 ms.service: security
 ms.subservice: zero-trust
 ms.topic: concept-article
-locale: en-us
 document_id: af425108-7d92-acf0-3c7e-6f8369bbc78e
 document_version_independent_id: af425108-7d92-acf0-3c7e-6f8369bbc78e
 original_content_git_url: https://github.com/MicrosoftDocs/security-pr/blob/live/security-docs/saf/foundations/ai-security-governance.md
 site_name: Docs
 depot_name: MSDN.security-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../zero-trust/toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.security-docs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_url: ''
 asset_id: saf/foundations/ai-security-governance
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: security-docs/saf/foundations/ai-security-governance.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d6f38669-3d05-40f2-afd8-e49f7dd20884
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/55265cca-de9b-48dc-a77a-9047cc39a575
-platformId: 586efcad-76f4-ea71-8cef-5dfbdc4c49ac
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/security/blob/main/security-docs/saf/foundations/ai-security-governance.md
 ---
 
-# AI security in the Security Adoption Framework | Microsoft Learn
+# AI security in the Security Adoption Framework
 
 Artificial intelligence (AI) has a transformational effect on security, driving large and small changes across business scenarios, security disciplines, technologies, and security operations.
 

@@ -1,51 +1,41 @@
 ---
-layout: Conceptual
 title: Authorization best practices | Microsoft Learn
+description: As a developer, implement the best authorization, permission, and consent models for your applications.
 canonicalUrl: https://learn.microsoft.com/en-us/security/zero-trust/develop/developer-strategy-authorization-best-practices
+platformId: d59a0ec0-3aa6-2a3b-318a-ce2d0e54f197
+locale: en-us
 uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 breadcrumb_path: /security/breadcrumb/toc.json
 feedback_system: Standard
 feedback_help_link_type: ''
 ms.author: jricketts
 author: janicericketts
-description: As a developer, implement the best authorization, permission, and consent models for your applications.
 ms.subservice: zero-trust
 ms.topic: concept-article
 ms.service: security
-ms.date: 2025-02-24T00:00:00.0000000Z
-ms.collection:
-- zerotrust-dev
+ms.date: 2025-02-24T00:00:00Z
+ms.collection: zerotrust-dev
 ms.custom:
 - template-concept
 - sfi-image-nochange
-locale: en-us
 document_id: 5df82518-d16b-87ca-0b31-22b5a4c190c4
 document_version_independent_id: 5df82518-d16b-87ca-0b31-22b5a4c190c4
 original_content_git_url: https://github.com/MicrosoftDocs/security-pr/blob/live/security-docs/zero-trust/develop/developer-strategy-authorization-best-practices.md
 site_name: Docs
 depot_name: MSDN.security-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.security-docs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_url: ''
 asset_id: zero-trust/develop/developer-strategy-authorization-best-practices
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: security-docs/zero-trust/develop/developer-strategy-authorization-best-practices.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68cb9039-df60-49b0-8ef8-89ad96497f63
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5fc61396-d075-4560-aece-fdbda73d243f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/7428317a-e6c2-4461-ad3e-8a8ad3608734
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/725b6df3-93e8-472d-834e-e7e0d2953d35
-- https://authoring-docs-microsoft.poolparty.biz/devrel/ad9437c1-8cda-4537-ad69-b4b263652e13
-- https://authoring-docs-microsoft.poolparty.biz/devrel/e4f59707-f107-48f2-8d75-0afd91868cd7
-platformId: d59a0ec0-3aa6-2a3b-318a-ce2d0e54f197
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/security/blob/main/security-docs/zero-trust/develop/developer-strategy-authorization-best-practices.md
 ---
 
-# Authorization best practices | Microsoft Learn
+# Authorization best practices
 
 As you learn to [develop using Zero Trust principles](overview), this article continues from [Acquire authorization to access resources](acquire-application-authorization-to-access-resources), [Develop delegated permissions strategy](developer-strategy-delegated-permission), and [Develop application permissions strategy](developer-strategy-application-permissions). It helps you, as a developer, to implement the best authorization, permission, and consent models for your applications.
 

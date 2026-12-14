@@ -1,47 +1,38 @@
 ---
-layout: Conceptual
 title: Zero Trust Identity and Device Access Policies for Microsoft 365 | Microsoft Learn
+description: Learn about Zero Trust identity and device access policies for Microsoft 365, including configurations and benefits for secure deployments.
 canonicalUrl: https://learn.microsoft.com/en-us/security/zero-trust/zero-trust-identity-device-access-policies-common
+platformId: 4fc1ca99-ba00-67c6-ea6b-37d16c5f1408
+locale: en-us
 uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 breadcrumb_path: /security/breadcrumb/toc.json
 feedback_system: Standard
 feedback_help_link_type: ''
 ms.author: raynew
 author: rayne-wiselman
-description: Learn about Zero Trust identity and device access policies for Microsoft 365, including configurations and benefits for secure deployments.
 ms.subservice: zero-trust
 ms.service: security
 ms.topic: best-practice
 ms.reviewer: martincoetzer
-ms.date: 2025-06-18T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-06-18T00:00:00Z
 document_id: 5e99fe3e-6e2c-0cee-45d1-ec8fdbcb2891
 document_version_independent_id: 5e99fe3e-6e2c-0cee-45d1-ec8fdbcb2891
 original_content_git_url: https://github.com/MicrosoftDocs/security-pr/blob/live/security-docs/zero-trust/zero-trust-identity-device-access-policies-common.md
 site_name: Docs
 depot_name: MSDN.security-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.security-docs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_url: ''
 asset_id: zero-trust/zero-trust-identity-device-access-policies-common
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: security-docs/zero-trust/zero-trust-identity-device-access-policies-common.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1dd701e0-441f-4b0a-9806-aa47decc4e35
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0a2fc935-5977-4aa6-9f55-0be03bd2acb8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-platformId: 4fc1ca99-ba00-67c6-ea6b-37d16c5f1408
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/security/blob/main/security-docs/zero-trust/zero-trust-identity-device-access-policies-common.md
 ---
 
-# Zero Trust Identity and Device Access Policies for Microsoft 365 | Microsoft Learn
+# Zero Trust Identity and Device Access Policies for Microsoft 365
 
 Many organizations have questions when deploying Microsoft 365 in a secure fashion. The Conditional Access, app protection, and device compliance policies in this article are based on Microsoft's recommendations and the three guiding principles of [Zero Trust](zero-trust-overview).
 

@@ -1,49 +1,39 @@
 ---
-layout: Conceptual
 title: Identity and account types for single- and multitenant apps | Microsoft Learn
+description: In this article, we explain how developers can determine, during app registration, which users their app allows from single- and multitenants.
 canonicalUrl: https://learn.microsoft.com/en-us/security/zero-trust/develop/identity-supported-account-types
+platformId: e8343d2b-6e5c-2e25-92d9-b28a2fee3bf4
+locale: en-us
 uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 breadcrumb_path: /security/breadcrumb/toc.json
 feedback_system: Standard
 feedback_help_link_type: ''
 ms.author: jricketts
 author: janicericketts
-description: In this article, we explain how developers can determine, during app registration, which users their app allows from single- and multitenants.
 ms.subservice: zero-trust
 ms.topic: concept-article
 ms.service: security
-ms.date: 2025-04-18T00:00:00.0000000Z
+ms.date: 2025-04-18T00:00:00Z
 ms.custom: template-concept
-ms.collection:
-- zerotrust-dev
-locale: en-us
+ms.collection: zerotrust-dev
 document_id: 3860a7bf-9304-560b-8da4-fc9e997233c2
 document_version_independent_id: 3860a7bf-9304-560b-8da4-fc9e997233c2
 original_content_git_url: https://github.com/MicrosoftDocs/security-pr/blob/live/security-docs/zero-trust/develop/identity-supported-account-types.md
 site_name: Docs
 depot_name: MSDN.security-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.security-docs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_url: ''
 asset_id: zero-trust/develop/identity-supported-account-types
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: security-docs/zero-trust/develop/identity-supported-account-types.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/49ce37d9-33ea-421e-9eb9-c852f2d9c13f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d2e24716-af9a-48e2-bf0d-f248d9cc672a
-platformId: e8343d2b-6e5c-2e25-92d9-b28a2fee3bf4
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/security/blob/main/security-docs/zero-trust/develop/identity-supported-account-types.md
 ---
 
-# Identity and account types for single- and multitenant apps | Microsoft Learn
+# Identity and account types for single- and multitenant apps
 
 This article explains how you, as a developer, can choose if your app allows only users from your Microsoft Entra tenant, any Microsoft Entra tenant, or users with personal Microsoft accounts. You can configure your app to be either [single tenant or multitenant](/en-us/entra/identity-platform/single-and-multi-tenant-apps) during [app registration](/en-us/entra/identity-platform/quickstart-register-app) in Microsoft Entra. Ensure the [Zero Trust](overview) principle of least privilege access so that your app only requests permissions it needs.
 

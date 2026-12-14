@@ -1,44 +1,37 @@
 ---
-layout: Conceptual
 title: Avoid common issues in SecOps modernization | Microsoft Learn
+description: Understand common antipatterns in security operations modernization.
 canonicalUrl: https://learn.microsoft.com/en-us/security/zero-trust/security-adoption-discipline-security-operations-common-issues
+platformId: fced1460-1dc6-5b49-c4cf-49d19af63a84
+locale: en-us
 uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 breadcrumb_path: /security/breadcrumb/toc.json
 feedback_system: Standard
 feedback_help_link_type: ''
 ms.author: mas
 author: MarkSimos
-description: Understand common antipatterns in security operations modernization.
-ms.date: 2026-11-04T00:00:00.0000000Z
+ms.date: 2026-11-04T00:00:00Z
 ms.service: security
 ms.subservice: zero-trust
 ms.topic: concept-article
-locale: en-us
 document_id: 5c0f6bac-3bd8-747a-f1e9-fd39e4b22a79
 document_version_independent_id: 5c0f6bac-3bd8-747a-f1e9-fd39e4b22a79
 original_content_git_url: https://github.com/MicrosoftDocs/security-pr/blob/live/security-docs/zero-trust/security-adoption-discipline-security-operations-common-issues.md
 site_name: Docs
 depot_name: MSDN.security-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.security-docs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_url: ''
 asset_id: zero-trust/security-adoption-discipline-security-operations-common-issues
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: security-docs/zero-trust/security-adoption-discipline-security-operations-common-issues.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-platformId: fced1460-1dc6-5b49-c4cf-49d19af63a84
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/security/blob/main/security-docs/zero-trust/security-adoption-discipline-security-operations-common-issues.md
 ---
 
-# Avoid common issues in SecOps modernization | Microsoft Learn
+# Avoid common issues in SecOps modernization
 
 As you develop the [Security Operations (SecOps) discipline](security-adoption-discipline-security-operations) use this article to identify, avoid, and correct common SecOps antipatterns.
 

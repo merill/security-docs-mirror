@@ -1,51 +1,44 @@
 ---
-layout: Conceptual
 title: Solving the TLS 1.0 Problem | Microsoft Learn
+description: This document presents guidance on rapidly identifying and removing Transport Layer Security (TLS) protocol version 1.0 dependencies in software built on top of Microsoft operating systems. It is intended to be used as a starting point for building a migration plan to a TLS 1.2+ network environment.
 canonicalUrl: https://learn.microsoft.com/en-us/security/engineering/solving-tls1-problem
+platformId: bcc26d70-4b8e-0bf0-f6d3-1719aae2a87b
+locale: en-us
 uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 breadcrumb_path: /security/breadcrumb/toc.json
 feedback_system: Standard
 feedback_help_link_type: ''
 ms.author: raynew
 author: rayne-wiselman
-description: This document presents guidance on rapidly identifying and removing Transport Layer Security (TLS) protocol version 1.0 dependencies in software built on top of Microsoft operating systems. It is intended to be used as a starting point for building a migration plan to a TLS 1.2+ network environment.
-ms.date: 2023-11-02T00:00:00.0000000Z
+ms.date: 2023-11-02T00:00:00Z
 ms.service: security
 ms.topic: best-practice
-locale: en-us
 document_id: a0bb7c4f-5e7c-5b52-b7af-0b2b23c1b000
 document_version_independent_id: a0bb7c4f-5e7c-5b52-b7af-0b2b23c1b000
 original_content_git_url: https://github.com/MicrosoftDocs/security-pr/blob/live/security-docs/engineering/Solving-TLS1-Problem.md
 site_name: Docs
 depot_name: MSDN.security-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.security-docs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_url: ''
 asset_id: engineering/solving-tls1-problem
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: security-docs/engineering/Solving-TLS1-Problem.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/7696cda6-0510-47f6-8302-71bb5d2e28cf
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/69c76c32-967e-4c65-b89a-74cc527db725
 2PlusCloud:
 - Azure
 - M365
 - Power
-__autotagging_hash:
-- 797C5ED4E617A7A8E0328097C76FFF7BFF8DC318B93C7055C408FBA1E2F1B16D
-platformId: bcc26d70-4b8e-0bf0-f6d3-1719aae2a87b
+- Azure
+- M365
+- Power
+__autotagging_hash: 797C5ED4E617A7A8E0328097C76FFF7BFF8DC318B93C7055C408FBA1E2F1B16D
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/security/blob/main/security-docs/engineering/Solving-TLS1-Problem.md
 ---
 
-# Solving the TLS 1.0 Problem | Microsoft Learn
+# Solving the TLS 1.0 Problem
 
 This document presents the latest guidance on rapidly identifying and removing Transport Layer Security (TLS) protocol version 1.0 dependencies in software built on top of Microsoft operating systems, following up with details on product changes and new features delivered by Microsoft to protect your own customers and online services. It is intended to be used as a starting point for building a migration plan to a TLS 1.2+ network environment. While the solutions discussed here may carry over and help with removing TLS 1.0 usage in non-Microsoft operating systems or crypto libraries, they are not a focus of this document.
 

@@ -1,46 +1,37 @@
 ---
-layout: Conceptual
 title: Microsoft security adoption workshops | Microsoft Learn
+description: Learn how Microsoft expert-led workshops simplify security modernization with strategic guidance, architecture planning, and technology adoption support.
 canonicalUrl: https://learn.microsoft.com/en-us/security/zero-trust/workshop-business-overview
+platformId: 38218c7c-50c1-6d70-147d-4c68e90a91d0
+locale: en-us
 uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 breadcrumb_path: /security/breadcrumb/toc.json
 feedback_system: Standard
 feedback_help_link_type: ''
 ms.author: raynew
 author: rayne-wiselman
-description: Learn how Microsoft expert-led workshops simplify security modernization with strategic guidance, architecture planning, and technology adoption support.
 ms.service: security
 ms.subservice: zero-trust
 ms.topic: overview
-ms.date: 2026-11-04T00:00:00.0000000Z
-locale: en-us
+ms.date: 2026-11-04T00:00:00Z
 document_id: 09c8fadb-78fb-68b0-aa3f-94d3657b7f9b
 document_version_independent_id: 09c8fadb-78fb-68b0-aa3f-94d3657b7f9b
 original_content_git_url: https://github.com/MicrosoftDocs/security-pr/blob/live/security-docs/zero-trust/workshop-business-overview.md
 site_name: Docs
 depot_name: MSDN.security-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.security-docs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_url: ''
 asset_id: zero-trust/workshop-business-overview
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: security-docs/zero-trust/workshop-business-overview.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/539ea068-ca2a-4180-a7b4-63c6319d3620
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/03568a16-192d-46df-8ce4-4c75767d9e43
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 38218c7c-50c1-6d70-147d-4c68e90a91d0
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/security/blob/main/security-docs/zero-trust/workshop-business-overview.md
 ---
 
-# Microsoft security adoption workshops | Microsoft Learn
+# Microsoft security adoption workshops
 
 This article summarizes our available Security Adoption Framework (SAF) workshops.
 

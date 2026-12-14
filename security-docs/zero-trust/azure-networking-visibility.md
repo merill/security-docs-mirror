@@ -1,15 +1,17 @@
 ---
-layout: Conceptual
 title: Apply Zero Trust principles to gain visibility into network traffic | Microsoft Learn
+description: Learn how to apply Zero Trust principles to gain visibility into network traffic.
 canonicalUrl: https://learn.microsoft.com/en-us/security/zero-trust/azure-networking-visibility
+platformId: 17737f85-64b8-eb0a-437d-2f4114591f7b
+locale: en-us
 uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 breadcrumb_path: /security/breadcrumb/toc.json
 feedback_system: Standard
 feedback_help_link_type: ''
 ms.author: duau
 author: duongau
-description: Learn how to apply Zero Trust principles to gain visibility into network traffic.
-ms.date: 2024-06-12T00:00:00.0000000Z
+ms.date: 2024-06-12T00:00:00Z
 ms.service: security
 ms.subservice: zero-trust
 ms.reviewer: adtork, maroja, maalgeba
@@ -19,34 +21,23 @@ ms.collection:
 - msftsolution-scenario
 - zerotrust-solution
 - zerotrust-azure
-locale: en-us
 document_id: 6336f205-982d-9e73-4063-56e59fa843f0
 document_version_independent_id: 6336f205-982d-9e73-4063-56e59fa843f0
 original_content_git_url: https://github.com/MicrosoftDocs/security-pr/blob/live/security-docs/zero-trust/azure-networking-visibility.md
 site_name: Docs
 depot_name: MSDN.security-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.security-docs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_url: ''
 asset_id: zero-trust/azure-networking-visibility
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: security-docs/zero-trust/azure-networking-visibility.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/85ee13c4-5d0b-41b0-895d-b7e834668123
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1ae5c491-970a-4062-8301-6336e69f9026
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/7e79a0d4-3b49-4899-aac2-fbdd26ca15a8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f2c3e52e-3667-4e8a-bf11-20b9eaccdc8c
-platformId: 17737f85-64b8-eb0a-437d-2f4114591f7b
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/security/blob/main/security-docs/zero-trust/azure-networking-visibility.md
 ---
 
-# Apply Zero Trust principles to gain visibility into network traffic | Microsoft Learn
+# Apply Zero Trust principles to gain visibility into network traffic
 
 This article provides guidance for applying the [principles of Zero Trust](zero-trust-overview) for segmenting networks in Azure environments. Here are the Zero Trust principles.
 

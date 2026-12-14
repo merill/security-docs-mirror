@@ -1,52 +1,43 @@
 ---
-layout: Conceptual
 title: Token theft playbook | Microsoft Learn
+description: Learn to investigate, contain, and remediate token theft attacks in an organization.
 canonicalUrl: https://learn.microsoft.com/en-us/security/zero-trust/security-operations-playbook-token-theft
+platformId: 7aeb6318-0bbf-f0cc-4ed9-7baa7c6c98ee
+locale: en-us
 uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 breadcrumb_path: /security/breadcrumb/toc.json
 feedback_system: Standard
 feedback_help_link_type: ''
 ms.author: mas
 author: MarkSimos
-description: Learn to investigate, contain, and remediate token theft attacks in an organization.
 services: active-directory
 manager: martinco
 ms.service: security
 ms.subservice: zero-trust
 ms.workload: identity
 ms.topic: solution-overview
-ms.date: 2026-11-04T00:00:00.0000000Z
+ms.date: 2026-11-04T00:00:00Z
 ms.reviewer: jricketts
 ms.custom: it-pro
-ms.collection: 
-locale: en-us
+ms.collection: ''
 document_id: 8323493b-71c6-b274-58ab-939aee00c949
 document_version_independent_id: 8323493b-71c6-b274-58ab-939aee00c949
 original_content_git_url: https://github.com/MicrosoftDocs/security-pr/blob/live/security-docs/zero-trust/security-operations-playbook-token-theft.md
 site_name: Docs
 depot_name: MSDN.security-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.security-docs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_url: ''
 asset_id: zero-trust/security-operations-playbook-token-theft
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: security-docs/zero-trust/security-operations-playbook-token-theft.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8a94907f-2511-4271-b5ca-ec7f2e75067c
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1e69816a-aaaa-474e-a36f-3ec7790fadc3
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bffa8e88-f633-409d-a24d-083bdbc68872
-- https://authoring-docs-microsoft.poolparty.biz/devrel/ae012320-d2b3-47d8-abdc-898a64d069a9
-platformId: 7aeb6318-0bbf-f0cc-4ed9-7baa7c6c98ee
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/security/blob/main/security-docs/zero-trust/security-operations-playbook-token-theft.md
 ---
 
-# Token theft playbook | Microsoft Learn
+# Token theft playbook
 
 This article provides the token theft investigation playbook. It is part of the incident response guidance for the Security Operations (SecOps) discipline in the **Microsoft Security Adoption Framework (SAF)**.
 

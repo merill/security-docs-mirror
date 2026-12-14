@@ -1,47 +1,38 @@
 ---
-layout: Conceptual
 title: Secure devices and workstations | Microsoft Learn
+description: Learn how to secure devices and workstations in a privileged access architecture
 canonicalUrl: https://learn.microsoft.com/en-us/security/zero-trust/adopt/implement-privileged-access-devices
+platformId: 0dfdfdb1-9dee-e9ec-85ed-840d9a5bc9c0
+locale: en-us
 uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 breadcrumb_path: /security/breadcrumb/toc.json
 feedback_system: Standard
 feedback_help_link_type: ''
 ms.author: raynew
 author: rayne-wiselman
-description: Learn how to secure devices and workstations in a privileged access architecture
-ms.date: 2025-05-25T00:00:00.0000000Z
+ms.date: 2025-05-25T00:00:00Z
 ms.service: security
 ms.subservice: zero-trust
 ms.topic: concept-article
 ms.custom: sfi-image-nochange
-locale: en-us
 document_id: 2b7b45aa-f494-f573-9987-7405fa6bdd37
 document_version_independent_id: 2b7b45aa-f494-f573-9987-7405fa6bdd37
 original_content_git_url: https://github.com/MicrosoftDocs/security-pr/blob/live/security-docs/zero-trust/adopt/implement-privileged-access-devices.md
 site_name: Docs
 depot_name: MSDN.security-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.security-docs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_url: ''
 asset_id: zero-trust/adopt/implement-privileged-access-devices
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: security-docs/zero-trust/adopt/implement-privileged-access-devices.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/07bb3e10-d135-43ff-bc8b-360497cb39fa
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-- https://authoring-docs-microsoft.poolparty.biz/devrel/12e559b9-eaf6-4aee-9af7-62334e15f863
-platformId: 0dfdfdb1-9dee-e9ec-85ed-840d9a5bc9c0
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/security/blob/main/security-docs/zero-trust/adopt/implement-privileged-access-devices.md
 ---
 
-# Secure devices and workstations | Microsoft Learn
+# Secure devices and workstations
 
 This article is part of the [Implement a privileged access architecture](implement-privileged-access) solution guide.
 

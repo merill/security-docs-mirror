@@ -1,15 +1,17 @@
 ---
-layout: Conceptual
 title: Least privilege for AI agents with Microsoft Entra Agent ID | Microsoft Learn
+description: Learn how to apply least-privilege identity, authorization, tool access, auditing, and revocation controls to AI agents.
 canonicalUrl: https://learn.microsoft.com/en-us/security/zero-trust/sfi/least-privilege-for-ai-agents
+platformId: 0026c1d0-5934-48bc-125f-54165931a02b
+locale: en-us
 uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 breadcrumb_path: /security/breadcrumb/toc.json
 feedback_system: Standard
 feedback_help_link_type: ''
 ms.author: raynew
 author: rayne-wiselman
-description: Learn how to apply least-privilege identity, authorization, tool access, auditing, and revocation controls to AI agents.
-ms.date: 2026-11-04T00:00:00.0000000Z
+ms.date: 2026-11-04T00:00:00Z
 ms.service: security
 ms.subservice: zero-trust
 ms.topic: design-pattern
@@ -17,32 +19,23 @@ ms.collection:
 - highpri
 - zerotrust
 - sfi-zerotrust
-locale: en-us
 document_id: 6b4d1b58-facf-9ac1-98e6-6708562df2ae
 document_version_independent_id: 6b4d1b58-facf-9ac1-98e6-6708562df2ae
 original_content_git_url: https://github.com/MicrosoftDocs/security-pr/blob/live/security-docs/zero-trust/sfi/least-privilege-for-ai-agents.md
 site_name: Docs
 depot_name: MSDN.security-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.security-docs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_url: ''
 asset_id: zero-trust/sfi/least-privilege-for-ai-agents
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: security-docs/zero-trust/sfi/least-privilege-for-ai-agents.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: 0026c1d0-5934-48bc-125f-54165931a02b
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/security/blob/main/security-docs/zero-trust/sfi/least-privilege-for-ai-agents.md
 ---
 
-# Least privilege for AI agents with Microsoft Entra Agent ID | Microsoft Learn
+# Least privilege for AI agents with Microsoft Entra Agent ID
 
 **Pattern:** Least-privilege AI agents
 

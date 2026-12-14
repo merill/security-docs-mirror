@@ -1,45 +1,36 @@
 ---
-layout: Conceptual
 title: Program Requirements - Microsoft Trusted Root Program | Microsoft Learn
+description: This document provides details about the requirements all Certificate Authorities are required to adhere to in order to be compliant with our program.
 canonicalUrl: https://learn.microsoft.com/en-us/security/trusted-root/program-requirements
+platformId: 241e231e-916b-eb7d-f060-55411172ada7
+locale: en-us
 uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 breadcrumb_path: /security/breadcrumb/toc.json
 feedback_system: Standard
 feedback_help_link_type: ''
 ms.author: kasirota
 author: kasirota
-description: This document provides details about the requirements all Certificate Authorities are required to adhere to in order to be compliant with our program.
-ms.date: 2026-04-28T00:00:00.0000000Z
+ms.date: 2026-04-28T00:00:00Z
 ms.service: security
 ms.topic: concept-article
-locale: en-us
 document_id: d1db021c-1d09-d455-f2b7-e417844ccc85
 document_version_independent_id: 9f469880-6a23-71e4-d728-8bf7b05bb8e7
 original_content_git_url: https://github.com/MicrosoftDocs/security-pr/blob/live/security-docs/trusted-root/Program-Requirements.md
 site_name: Docs
 depot_name: MSDN.security-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.security-docs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_url: ''
 asset_id: trusted-root/program-requirements
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: security-docs/trusted-root/Program-Requirements.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c0439c36-80e3-415f-8e4c-6951e3f1b136
-- https://authoring-docs-microsoft.poolparty.biz/devrel/07bb3e10-d135-43ff-bc8b-360497cb39fa
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/2812d699-d85f-4a7f-839d-44e218b35d24
-- https://authoring-docs-microsoft.poolparty.biz/devrel/12e559b9-eaf6-4aee-9af7-62334e15f863
-platformId: 241e231e-916b-eb7d-f060-55411172ada7
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/security/blob/main/security-docs/trusted-root/Program-Requirements.md
 ---
 
-# Program Requirements - Microsoft Trusted Root Program | Microsoft Learn
+# Program Requirements - Microsoft Trusted Root Program
 
 ## 1. Introduction
 

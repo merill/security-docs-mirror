@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: DoD Zero Trust Strategy for the data pillar | Microsoft Learn
+description: Minimize organizational attack surface, reduce risks, enable collaboration, safeguard data, and disrupt adversaries.
 canonicalUrl: https://learn.microsoft.com/en-us/security/zero-trust/dod-zero-trust-strategy-data
+platformId: 87782685-c5a3-df6c-40f4-9d0ae5e5451f
+locale: en-us
 uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 breadcrumb_path: /security/breadcrumb/toc.json
 feedback_system: Standard
 feedback_help_link_type: ''
 ms.author: jricketts
 author: jricketts
-description: Minimize organizational attack surface, reduce risks, enable collaboration, safeguard data, and disrupt adversaries.
 ms.service: security
 ms.topic: best-practice
-ms.date: 2026-11-04T00:00:00.0000000Z
+ms.date: 2026-11-04T00:00:00Z
 ms.subservice: zero-trust
 manager: martinco
 ms.reviewer: andrmass
-locale: en-us
 document_id: a378850b-27e9-8653-1674-f7cbb8c8d245
 document_version_independent_id: a378850b-27e9-8653-1674-f7cbb8c8d245
 original_content_git_url: https://github.com/MicrosoftDocs/security-pr/blob/live/security-docs/zero-trust/dod-zero-trust-strategy-data.md
 site_name: Docs
 depot_name: MSDN.security-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.security-docs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_url: ''
 asset_id: zero-trust/dod-zero-trust-strategy-data
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: security-docs/zero-trust/dod-zero-trust-strategy-data.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/57eae111-0f3b-497e-be07-450fd1409dea
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/07bb3e10-d135-43ff-bc8b-360497cb39fa
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ac8bf8ab-8134-4c9a-9f2e-58b31575b492
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://authoring-docs-microsoft.poolparty.biz/devrel/12e559b9-eaf6-4aee-9af7-62334e15f863
-platformId: 87782685-c5a3-df6c-40f4-9d0ae5e5451f
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/security/blob/main/security-docs/zero-trust/dod-zero-trust-strategy-data.md
 ---
 
-# DoD Zero Trust Strategy for the data pillar | Microsoft Learn
+# DoD Zero Trust Strategy for the data pillar
 
 The [DoD Zero Trust Strategy and Roadmap](https://www.defense.gov/News/Releases/Release/Article/3225919/department-of-defense-releases-zero-trust-strategy-and-roadmap/) outlines a path for Department of Defense components and Defense Industrial Base (DIB) partners to adopt a new cybersecurity framework based on Zero Trust principles. Zero Trust eliminates traditional perimeters and trust assumptions, enabling a more efficient architecture that enhances security, user experiences, and mission performance.
 

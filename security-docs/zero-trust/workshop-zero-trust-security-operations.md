@@ -1,44 +1,37 @@
 ---
-layout: Conceptual
 title: Microsoft Zero Trust Workshop - SecOps | Microsoft Learn
+description: Learn about the SecOps workshop pillar in the Microsoft Zero Trust Workshop
 canonicalUrl: https://learn.microsoft.com/en-us/security/zero-trust/workshop-zero-trust-security-operations
+platformId: b5dce5d5-a85d-739b-4c27-ef7534ed2de3
+locale: en-us
 uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 breadcrumb_path: /security/breadcrumb/toc.json
 feedback_system: Standard
 feedback_help_link_type: ''
 ms.author: mas
 author: MarkSimos
-description: Learn about the SecOps workshop pillar in the Microsoft Zero Trust Workshop
-ms.date: 2026-11-06T00:00:00.0000000Z
+ms.date: 2026-11-06T00:00:00Z
 ms.service: security
 ms.subservice: zero-trust
 ms.topic: concept-article
-locale: en-us
 document_id: 7a26c31d-4519-d9e0-b543-714b6c9b68be
 document_version_independent_id: 7a26c31d-4519-d9e0-b543-714b6c9b68be
 original_content_git_url: https://github.com/MicrosoftDocs/security-pr/blob/live/security-docs/zero-trust/workshop-zero-trust-security-operations.md
 site_name: Docs
 depot_name: MSDN.security-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.security-docs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_url: ''
 asset_id: zero-trust/workshop-zero-trust-security-operations
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: security-docs/zero-trust/workshop-zero-trust-security-operations.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43093068-2dda-408b-b3fe-dfd705c84f78
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://authoring-docs-microsoft.poolparty.biz/devrel/e453d60d-ba7e-43bc-8028-ec38e6b62512
-platformId: b5dce5d5-a85d-739b-4c27-ef7534ed2de3
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/security/blob/main/security-docs/zero-trust/workshop-zero-trust-security-operations.md
 ---
 
-# Microsoft Zero Trust Workshop - SecOps | Microsoft Learn
+# Microsoft Zero Trust Workshop - SecOps
 
 Security operation (SecOps) is foundational to Zero Trust because it ensures that threats are continuously detected, investigated, and responded to. In a Zero Trust model, organizations assume breach, making strong SecOps capabilities essential to contain attacks, reduce impact, and maintain resilience.
 

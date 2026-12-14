@@ -1,45 +1,39 @@
 ---
-layout: Conceptual
 title: Secure applications with Continuous Access Evaluation | Microsoft Learn
+description: Learn how to improve application security with Continuous Access Evaluation and acquire access tokens from Microsoft Entra ID.
 canonicalUrl: https://learn.microsoft.com/en-us/security/zero-trust/develop/secure-with-cae
+platformId: cb083206-638a-bf0a-dca9-0c9874b42c2d
+locale: en-us
 uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 breadcrumb_path: /security/breadcrumb/toc.json
 feedback_system: Standard
 feedback_help_link_type: ''
 ms.author: jricketts
 author: janicericketts
-description: Learn how to improve application security with Continuous Access Evaluation and acquire access tokens from Microsoft Entra ID.
-ms.date: 2025-02-24T00:00:00.0000000Z
+ms.date: 2025-02-24T00:00:00Z
 ms.subservice: zero-trust
 ms.topic: concept-article
 ms.service: security
 ms.custom: template-concept
-ms.collection:
-- zerotrust-dev
-locale: en-us
+ms.collection: zerotrust-dev
 document_id: e01b09bc-4fa7-cea1-f2d1-f93648b754b0
 document_version_independent_id: e01b09bc-4fa7-cea1-f2d1-f93648b754b0
 original_content_git_url: https://github.com/MicrosoftDocs/security-pr/blob/live/security-docs/zero-trust/develop/secure-with-cae.md
 site_name: Docs
 depot_name: MSDN.security-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.security-docs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_url: ''
 asset_id: zero-trust/develop/secure-with-cae
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: security-docs/zero-trust/develop/secure-with-cae.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-platformId: cb083206-638a-bf0a-dca9-0c9874b42c2d
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/security/blob/main/security-docs/zero-trust/develop/secure-with-cae.md
 ---
 
-# Secure applications with Continuous Access Evaluation | Microsoft Learn
+# Secure applications with Continuous Access Evaluation
 
 This article helps you, as a developer, to improve application security with Continuous Access Evaluation. You learn how to [ensure Zero Trust support](overview) in your apps that receive [authorization to access resources](acquire-application-authorization-to-access-resources) when they acquire access tokens from Microsoft Entra ID.
 

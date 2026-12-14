@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: Combat Insider Threats with Microsoft Purview | Microsoft Learn
+description: Learn how Microsoft Purview and identity controls help detect insider risks, protect sensitive data, and support privacy-aware investigations.
 canonicalUrl: https://learn.microsoft.com/en-us/security/zero-trust/sfi/combat-insider-threats
+platformId: 413780e1-e20d-6696-beb2-b29232719f98
+locale: en-us
 uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 breadcrumb_path: /security/breadcrumb/toc.json
 feedback_system: Standard
 feedback_help_link_type: ''
 ms.author: raynew
 author: rayne-wiselman
-description: Learn how Microsoft Purview and identity controls help detect insider risks, protect sensitive data, and support privacy-aware investigations.
 ms.service: security
 ms.subservice: zero-trust
 ms.topic: concept-article
-ms.date: 2026-11-04T00:00:00.0000000Z
+ms.date: 2026-11-04T00:00:00Z
 ms.custom: msecd-doc-authoring-1028
 ai-usage: ai-assisted
-locale: en-us
 document_id: 1c7044bc-08c0-4171-f4b8-907dc57e9515
 document_version_independent_id: 1c7044bc-08c0-4171-f4b8-907dc57e9515
 original_content_git_url: https://github.com/MicrosoftDocs/security-pr/blob/live/security-docs/zero-trust/sfi/combat-insider-threats.md
 site_name: Docs
 depot_name: MSDN.security-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.security-docs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_url: ''
 asset_id: zero-trust/sfi/combat-insider-threats
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: security-docs/zero-trust/sfi/combat-insider-threats.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/07bb3e10-d135-43ff-bc8b-360497cb39fa
-- https://authoring-docs-microsoft.poolparty.biz/devrel/57eae111-0f3b-497e-be07-450fd1409dea
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://authoring-docs-microsoft.poolparty.biz/devrel/12e559b9-eaf6-4aee-9af7-62334e15f863
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ac8bf8ab-8134-4c9a-9f2e-58b31575b492
-platformId: 413780e1-e20d-6696-beb2-b29232719f98
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/security/blob/main/security-docs/zero-trust/sfi/combat-insider-threats.md
 ---
 
-# Combat Insider Threats with Microsoft Purview | Microsoft Learn
+# Combat Insider Threats with Microsoft Purview
 
 **Pillar name: Monitor and detect threats**
 

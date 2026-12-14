@@ -1,48 +1,45 @@
 ---
-layout: Conceptual
 title: Security news and highlights | Microsoft Learn
+description: Security news and highlights from across Microsoft.
 canonicalUrl: https://learn.microsoft.com/en-us/security/engineering/news-and-highlights
+platformId: 15db5cc9-c27f-e7ca-8752-e7cb57799578
+locale: en-us
 uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 breadcrumb_path: /security/breadcrumb/toc.json
 feedback_system: Standard
 feedback_help_link_type: ''
 ms.author: raynew
 author: rayne-wiselman
-description: Security news and highlights from across Microsoft.
-ms.date: 2025-03-12T00:00:00.0000000Z
+ms.date: 2025-03-12T00:00:00Z
 ms.topic: whats-new
 ms.service: security
-ms.subservice: 
-locale: en-us
+ms.subservice: ''
 document_id: bced6d3b-46ff-c5e6-48d9-046f7cd8efb4
 document_version_independent_id: 94e7fc76-d51c-7fe2-64d6-2855764a20cc
 original_content_git_url: https://github.com/MicrosoftDocs/security-pr/blob/live/security-docs/engineering/news-and-highlights.md
 site_name: Docs
 depot_name: MSDN.security-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.security-docs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_url: ''
 asset_id: engineering/news-and-highlights
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: security-docs/engineering/news-and-highlights.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
 2PlusCloud:
 - Azure
 - M365
 - Power
-__autotagging_hash:
-- AB27B3CD36E8E0F6F8D4059BF0FE0AD2CBBC4A043BB27EE2CF3555B045DDDD40
-platformId: 15db5cc9-c27f-e7ca-8752-e7cb57799578
+- Azure
+- M365
+- Power
+__autotagging_hash: AB27B3CD36E8E0F6F8D4059BF0FE0AD2CBBC4A043BB27EE2CF3555B045DDDD40
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/security/blob/main/security-docs/engineering/news-and-highlights.md
 ---
 
-# Security news and highlights | Microsoft Learn
+# Security news and highlights
 
 The security documentation site provides you with current news and highlights from across Microsoft. News and highlights are updated regularly to bring you the most relevant security information.
 

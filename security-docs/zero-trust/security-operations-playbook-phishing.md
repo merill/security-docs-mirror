@@ -1,46 +1,37 @@
 ---
-layout: Conceptual
 title: Phishing investigation playbook | Microsoft Learn
+description: Understand how to use a phishing investigation playbook.
 canonicalUrl: https://learn.microsoft.com/en-us/security/zero-trust/security-operations-playbook-phishing
+platformId: 339ba37c-0523-f7ce-ba6b-d7a80b1a9f22
+locale: en-us
 uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 breadcrumb_path: /security/breadcrumb/toc.json
 feedback_system: Standard
 feedback_help_link_type: ''
 ms.author: mas
 author: MarkSimos
-description: Understand how to use a phishing investigation playbook.
-ms.date: 2026-11-04T00:00:00.0000000Z
+ms.date: 2026-11-04T00:00:00Z
 ms.service: security
 ms.subservice: zero-trust
 ms.topic: concept-article
-locale: en-us
 document_id: 363383a6-852c-5d2d-126b-6e23b8800dbf
 document_version_independent_id: 363383a6-852c-5d2d-126b-6e23b8800dbf
 original_content_git_url: https://github.com/MicrosoftDocs/security-pr/blob/live/security-docs/zero-trust/security-operations-playbook-phishing.md
 site_name: Docs
 depot_name: MSDN.security-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.security-docs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_url: ''
 asset_id: zero-trust/security-operations-playbook-phishing
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: security-docs/zero-trust/security-operations-playbook-phishing.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1dd701e0-441f-4b0a-9806-aa47decc4e35
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/5cf46315-b33f-4e99-8224-a1592697eff9
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0a2fc935-5977-4aa6-9f55-0be03bd2acb8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/715d24c3-3683-4219-82c5-1e3c813fb7fc
-platformId: 339ba37c-0523-f7ce-ba6b-d7a80b1a9f22
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/security/blob/main/security-docs/zero-trust/security-operations-playbook-phishing.md
 ---
 
-# Phishing investigation playbook | Microsoft Learn
+# Phishing investigation playbook
 
 This article demonstrates a phishing investigation playbook. It is part of the incident response guidance for the Security Operations (SecOps) discipline in the **Microsoft Security Adoption Framework (SAF)**.
 

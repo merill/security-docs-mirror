@@ -1,15 +1,17 @@
 ---
-layout: Conceptual
 title: Incident response for AI systems | Microsoft Learn
+description: Learn about incident response readiness for AI systems.
 canonicalUrl: https://learn.microsoft.com/en-us/security/zero-trust/sfi/incident-response-ai-systems
+platformId: a01fb545-f420-f4cc-a3eb-9ca3d3fda40d
+locale: en-us
 uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 breadcrumb_path: /security/breadcrumb/toc.json
 feedback_system: Standard
 feedback_help_link_type: ''
 ms.author: raynew
 author: rayne-wiselman
-description: Learn about incident response readiness for AI systems.
-ms.date: 2026-11-09T00:00:00.0000000Z
+ms.date: 2026-11-09T00:00:00Z
 ms.service: security
 ms.subservice: zero-trust
 ms.topic: design-pattern
@@ -17,34 +19,23 @@ ms.collection:
 - highpri
 - zerotrust
 - sfi-zerotrust
-locale: en-us
 document_id: cac6be29-ec70-4f24-3b6a-ba1a6f54b4f5
 document_version_independent_id: cac6be29-ec70-4f24-3b6a-ba1a6f54b4f5
 original_content_git_url: https://github.com/MicrosoftDocs/security-pr/blob/live/security-docs/zero-trust/sfi/incident-response-ai-systems.md
 site_name: Docs
 depot_name: MSDN.security-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.security-docs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_url: ''
 asset_id: zero-trust/sfi/incident-response-ai-systems
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: security-docs/zero-trust/sfi/incident-response-ai-systems.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/07bb3e10-d135-43ff-bc8b-360497cb39fa
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/37c61750-a5c6-46b8-be1f-24f8a60797db
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/12e559b9-eaf6-4aee-9af7-62334e15f863
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/903ca71b-804f-4489-8ccc-fa0cd0391d12
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: a01fb545-f420-f4cc-a3eb-9ca3d3fda40d
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/security/blob/main/security-docs/zero-trust/sfi/incident-response-ai-systems.md
 ---
 
-# Incident response for AI systems | Microsoft Learn
+# Incident response for AI systems
 
 **Pillar name: Accelerate response and remediation** **Pattern name: Incident response readiness for AI systems**
 

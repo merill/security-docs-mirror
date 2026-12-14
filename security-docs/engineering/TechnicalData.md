@@ -1,41 +1,36 @@
 ---
-layout: Conceptual
 title: Technical Data | Microsoft Learn
+description: This document provides details of the Technical Data offering that provides access to a broad range of confidential technical information, exclusive of source code, which allows government agencies and international organizations to evaluate the trustworthiness of Microsoft products and services.
 canonicalUrl: https://learn.microsoft.com/en-us/security/engineering/technicaldata
+platformId: 0963003e-b125-4ec9-d228-0ec23b433dd4
+locale: en-us
 uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 breadcrumb_path: /security/breadcrumb/toc.json
 feedback_system: Standard
 feedback_help_link_type: ''
 ms.author: laramiller
 author: laramillermsft
-description: This document provides details of the Technical Data offering that provides access to a broad range of confidential technical information, exclusive of source code, which allows government agencies and international organizations to evaluate the trustworthiness of Microsoft products and services.
-ms.date: 2023-11-20T00:00:00.0000000Z
+ms.date: 2023-11-20T00:00:00Z
 ms.service: security
 ms.topic: concept-article
-locale: en-us
 document_id: ba2758fb-759e-d51f-8ef1-7e2b728f8bb6
 document_version_independent_id: ba2758fb-759e-d51f-8ef1-7e2b728f8bb6
 original_content_git_url: https://github.com/MicrosoftDocs/security-pr/blob/live/security-docs/engineering/TechnicalData.md
 site_name: Docs
 depot_name: MSDN.security-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.security-docs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_url: ''
 asset_id: engineering/technicaldata
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: security-docs/engineering/TechnicalData.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 0963003e-b125-4ec9-d228-0ec23b433dd4
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/security/blob/main/security-docs/engineering/TechnicalData.md
 ---
 
-# Technical Data | Microsoft Learn
+# Technical Data
 
 The mission of Microsoft’s Government Security Program (GSP) is to build trust through transparency and provide agencies with the security information to protect their nation and citizens. Since the program’s inception in 2003, Microsoft has provided visibility into our technology and security artifacts which governments and international organizations can use to help protect themselves and their citizens from security threats. The Technical Data offering provides security assurance evidence via access to a broad range of confidential technical information (exclusive of source code), allowing participating agencies to evaluate the trustworthiness and establish a degree of confidence in of Microsoft products and services.
 

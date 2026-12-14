@@ -1,15 +1,17 @@
 ---
-layout: Conceptual
 title: Apply Zero Trust principles to Azure Virtual WAN | Microsoft Learn
+description: Learn how to secure an Azure Virtual WAN deployment with Zero Trust principles.
 canonicalUrl: https://learn.microsoft.com/en-us/security/zero-trust/azure-virtual-wan
+platformId: d4eb0aa1-475c-939e-dea3-f2c8ae80d2f5
+locale: en-us
 uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 breadcrumb_path: /security/breadcrumb/toc.json
 feedback_system: Standard
 feedback_help_link_type: ''
 ms.author: raynew
 author: rayne-wiselman
-description: Learn how to secure an Azure Virtual WAN deployment with Zero Trust principles.
-ms.date: 2026-11-04T00:00:00.0000000Z
+ms.date: 2026-11-04T00:00:00Z
 ms.service: security
 ms.subservice: zero-trust
 ms.topic: how-to
@@ -18,34 +20,23 @@ ms.collection:
 - msftsolution-scenario
 - zerotrust-solution
 - zerotrust-azure
-locale: en-us
 document_id: b467bfec-ed3b-2fdb-dd9c-06dd774d8fad
 document_version_independent_id: b467bfec-ed3b-2fdb-dd9c-06dd774d8fad
 original_content_git_url: https://github.com/MicrosoftDocs/security-pr/blob/live/security-docs/zero-trust/azure-virtual-wan.md
 site_name: Docs
 depot_name: MSDN.security-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.security-docs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_url: ''
 asset_id: zero-trust/azure-virtual-wan
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: security-docs/zero-trust/azure-virtual-wan.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/91e64709-9fd1-4c7d-a70b-b374239c6b05
-- https://authoring-docs-microsoft.poolparty.biz/devrel/85ee13c4-5d0b-41b0-895d-b7e834668123
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1ecab17a-bd02-4d76-ac1a-5018f94a8ab7
-- https://authoring-docs-microsoft.poolparty.biz/devrel/7e79a0d4-3b49-4899-aac2-fbdd26ca15a8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-platformId: d4eb0aa1-475c-939e-dea3-f2c8ae80d2f5
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/security/blob/main/security-docs/zero-trust/azure-virtual-wan.md
 ---
 
-# Apply Zero Trust principles to Azure Virtual WAN | Microsoft Learn
+# Apply Zero Trust principles to Azure Virtual WAN
 
 With the modern cloud, mobile devices, and other endpoints evolution, relying only on corporate firewalls and perimeter networks is no longer sufficient. An end-to-end Zero Trust strategy assumes that security breaches are inevitable. That means you must verify each request as if it originates from an uncontrolled network. Networking still plays an important role in Zero Trust to connect and protect infrastructure, applications, and data. In the Zero Trust model, there are three key objectives to secure your networks:
 

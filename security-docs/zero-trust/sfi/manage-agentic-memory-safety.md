@@ -1,15 +1,17 @@
 ---
-layout: Conceptual
 title: Manage AI memory safety in agentic systems | Microsoft Learn
+description: Learn how to manage AI memory safely in agentic AI systems
 canonicalUrl: https://learn.microsoft.com/en-us/security/zero-trust/sfi/manage-agentic-memory-safety
+platformId: d8f1274f-dc63-b22f-3625-0eaaf27b8111
+locale: en-us
 uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 breadcrumb_path: /security/breadcrumb/toc.json
 feedback_system: Standard
 feedback_help_link_type: ''
 ms.author: raynew
 author: rayne-wiselman
-description: Learn how to manage AI memory safely in agentic AI systems
-ms.date: 2026-11-04T00:00:00.0000000Z
+ms.date: 2026-11-04T00:00:00Z
 ms.service: security
 ms.subservice: zero-trust
 ms.topic: design-pattern
@@ -17,34 +19,23 @@ ms.collection:
 - highpri
 - zerotrust
 - sfi-zerotrust
-locale: en-us
 document_id: 43946bac-ebdb-d2c4-531b-fae431ec73eb
 document_version_independent_id: 43946bac-ebdb-d2c4-531b-fae431ec73eb
 original_content_git_url: https://github.com/MicrosoftDocs/security-pr/blob/live/security-docs/zero-trust/sfi/manage-agentic-memory-safety.md
 site_name: Docs
 depot_name: MSDN.security-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.security-docs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_url: ''
 asset_id: zero-trust/sfi/manage-agentic-memory-safety
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: security-docs/zero-trust/sfi/manage-agentic-memory-safety.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/062d60c9-ee0f-402e-a046-b4e67c3572d6
-- https://authoring-docs-microsoft.poolparty.biz/devrel/07bb3e10-d135-43ff-bc8b-360497cb39fa
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/37c61750-a5c6-46b8-be1f-24f8a60797db
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/17d3b3f6-a66e-4c69-9774-14a73c38e669
-- https://authoring-docs-microsoft.poolparty.biz/devrel/12e559b9-eaf6-4aee-9af7-62334e15f863
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/903ca71b-804f-4489-8ccc-fa0cd0391d12
-platformId: d8f1274f-dc63-b22f-3625-0eaaf27b8111
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/security/blob/main/security-docs/zero-trust/sfi/manage-agentic-memory-safety.md
 ---
 
-# Manage AI memory safety in agentic systems | Microsoft Learn
+# Manage AI memory safety in agentic systems
 
 **Pillar name: Monitor and detect threats** **Pattern name: Secure agentic AI systems**
 

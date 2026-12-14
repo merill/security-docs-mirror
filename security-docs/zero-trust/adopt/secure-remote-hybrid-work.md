@@ -1,49 +1,39 @@
 ---
-layout: Conceptual
 title: Secure remote and hybrid work with Zero Trust | Microsoft Learn
+description: Learn how to secure your remote and hybrid work with Zero Trust.
 canonicalUrl: https://learn.microsoft.com/en-us/security/zero-trust/adopt/secure-remote-hybrid-work
+platformId: e304d929-5aa2-0730-a963-3b7be93c30b2
+locale: en-us
 uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 breadcrumb_path: /security/breadcrumb/toc.json
 feedback_system: Standard
 feedback_help_link_type: ''
 ms.author: raynew
 author: rayne-wiselman
-description: Learn how to secure your remote and hybrid work with Zero Trust.
-ms.date: 2025-05-05T00:00:00.0000000Z
+ms.date: 2025-05-05T00:00:00Z
 ms.service: security
 ms.subservice: zero-trust
 ms.topic: example-scenario
-ms.collection:
-- zerotrust-adopt
+ms.collection: zerotrust-adopt
 ms.custom: sfi-image-nochange
-locale: en-us
 document_id: c2791774-782d-edc3-8b35-b6824f6ee7d0
 document_version_independent_id: c2791774-782d-edc3-8b35-b6824f6ee7d0
 original_content_git_url: https://github.com/MicrosoftDocs/security-pr/blob/live/security-docs/zero-trust/adopt/secure-remote-hybrid-work.md
 site_name: Docs
 depot_name: MSDN.security-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.security-docs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_url: ''
 asset_id: zero-trust/adopt/secure-remote-hybrid-work
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: security-docs/zero-trust/adopt/secure-remote-hybrid-work.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://authoring-docs-microsoft.poolparty.biz/devrel/07bb3e10-d135-43ff-bc8b-360497cb39fa
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://authoring-docs-microsoft.poolparty.biz/devrel/12e559b9-eaf6-4aee-9af7-62334e15f863
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-platformId: e304d929-5aa2-0730-a963-3b7be93c30b2
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/security/blob/main/security-docs/zero-trust/adopt/secure-remote-hybrid-work.md
 ---
 
-# Secure remote and hybrid work with Zero Trust | Microsoft Learn
+# Secure remote and hybrid work with Zero Trust
 
 As part of Zero Trust adoption guidance, this article describes the business scenario of securing remote and hybrid work. Note that securing your business data and infrastructure are the topics of separate business scenarios and are not included in this guidance.
 

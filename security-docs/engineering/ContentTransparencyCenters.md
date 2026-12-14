@@ -1,45 +1,36 @@
 ---
-layout: Conceptual
 title: Transparency Centers | Microsoft Learn
+description: This document provides an overview of the transparency centers throughout the world for the Government Security Program.
 canonicalUrl: https://learn.microsoft.com/en-us/security/engineering/contenttransparencycenters
+platformId: d1e54837-ccdf-ac7d-9dad-fcc142df25f0
+locale: en-us
 uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 breadcrumb_path: /security/breadcrumb/toc.json
 feedback_system: Standard
 feedback_help_link_type: ''
 ms.author: xili13
 author: laramillermsft
-description: This document provides an overview of the transparency centers throughout the world for the Government Security Program.
-ms.date: 2024-10-29T00:00:00.0000000Z
+ms.date: 2024-10-29T00:00:00Z
 ms.service: security
 ms.topic: overview
-locale: en-us
 document_id: c27bddab-b341-0dfa-2ce2-d3bbd36c7e3b
 document_version_independent_id: c27bddab-b341-0dfa-2ce2-d3bbd36c7e3b
 original_content_git_url: https://github.com/MicrosoftDocs/security-pr/blob/live/security-docs/engineering/ContentTransparencyCenters.md
 site_name: Docs
 depot_name: MSDN.security-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.security-docs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_url: ''
 asset_id: engineering/contenttransparencycenters
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: security-docs/engineering/ContentTransparencyCenters.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0b654e73-5728-4af3-8c2e-17bfbf4c9f23
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-- https://authoring-docs-microsoft.poolparty.biz/devrel/11529658-843a-40bd-b2f8-5eed118be619
-platformId: d1e54837-ccdf-ac7d-9dad-fcc142df25f0
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/security/blob/main/security-docs/engineering/ContentTransparencyCenters.md
 ---
 
-# Transparency Centers | Microsoft Learn
+# Transparency Centers
 
 Microsoft is committed to providing an unprecedented level of transparency through the Government Security Program (GSP), aimed at helping customers gain confidence in the integrity and assurance of the products and services on which they rely. Transparency Centers (TCs) are an excellent showcase to demonstrate Microsoft's commitment to security and transparency.
 

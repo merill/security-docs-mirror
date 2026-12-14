@@ -1,49 +1,39 @@
 ---
-layout: Conceptual
 title: Plan a privileged access architecture | Microsoft Learn
+description: Learn how to plan a privileged access architecture
 canonicalUrl: https://learn.microsoft.com/en-us/security/zero-trust/adopt/implement-privileged-access-plan
+platformId: 8ad37fb4-5559-4114-1341-9588b2abb83a
+locale: en-us
 uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 breadcrumb_path: /security/breadcrumb/toc.json
 feedback_system: Standard
 feedback_help_link_type: ''
 ms.author: raynew
 author: rayne-wiselman
-description: Learn how to plan a privileged access architecture
-ms.date: 2026-05-24T00:00:00.0000000Z
+ms.date: 2026-05-24T00:00:00Z
 ms.service: security
 ms.subservice: zero-trust
 ms.topic: concept-article
-ms.collection:
-- zerotrust-adopt
+ms.collection: zerotrust-adopt
 ms.custom: sfi-image-nochange
-locale: en-us
 document_id: 62c240a7-7d54-01d8-a65d-49565aabaaf9
 document_version_independent_id: 62c240a7-7d54-01d8-a65d-49565aabaaf9
 original_content_git_url: https://github.com/MicrosoftDocs/security-pr/blob/live/security-docs/zero-trust/adopt/implement-privileged-access-plan.md
 site_name: Docs
 depot_name: MSDN.security-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.security-docs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_url: ''
 asset_id: zero-trust/adopt/implement-privileged-access-plan
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: security-docs/zero-trust/adopt/implement-privileged-access-plan.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/07bb3e10-d135-43ff-bc8b-360497cb39fa
-- https://authoring-docs-microsoft.poolparty.biz/devrel/a3955c7b-f5ee-420d-aff5-d7119738f38b
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/062d60c9-ee0f-402e-a046-b4e67c3572d6
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/12e559b9-eaf6-4aee-9af7-62334e15f863
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b31948f4-2f38-404b-ac93-c3c8c5b3ae33
-- https://authoring-docs-microsoft.poolparty.biz/devrel/17d3b3f6-a66e-4c69-9774-14a73c38e669
-platformId: 8ad37fb4-5559-4114-1341-9588b2abb83a
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/security/blob/main/security-docs/zero-trust/adopt/implement-privileged-access-plan.md
 ---
 
-# Plan a privileged access architecture | Microsoft Learn
+# Plan a privileged access architecture
 
 This article is part of the [Implement a privileged access architecture](implement-privileged-access) solution guide.
 

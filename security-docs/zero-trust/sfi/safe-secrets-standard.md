@@ -1,52 +1,43 @@
 ---
-layout: Conceptual
 title: Safe Secrets Standard with Microsoft Entra ID and Azure Key Vault | Microsoft Learn
+description: Eliminate credential-based risk by removing all unmanaged service-to-service secrets and replacing them with identity-based authentication.
 canonicalUrl: https://learn.microsoft.com/en-us/security/zero-trust/sfi/safe-secrets-standard
+platformId: 57e4e275-6792-5938-bb64-3caa5fadf3f1
+locale: en-us
 uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 breadcrumb_path: /security/breadcrumb/toc.json
 feedback_system: Standard
 feedback_help_link_type: ''
 ms.author: v-cjwoodling
 author: cjwoodling6
-description: Eliminate credential-based risk by removing all unmanaged service-to-service secrets and replacing them with identity-based authentication.
 ms.service: security
 ms.subservice: zero-trust
 ms.topic: concept-article
-ms.date: 2026-11-09T00:00:00.0000000Z
+ms.date: 2026-11-09T00:00:00Z
 ms.custom: msecd-doc-authoring-1028
 ms.collection:
 - highpri
 - zerotrust
 - sfi-zerotrust
 ai-usage: ai-generated
-locale: en-us
 document_id: 48671606-6c85-78f3-e8e7-e78f0fae65bc
 document_version_independent_id: 48671606-6c85-78f3-e8e7-e78f0fae65bc
 original_content_git_url: https://github.com/MicrosoftDocs/security-pr/blob/live/security-docs/zero-trust/sfi/safe-secrets-standard.md
 site_name: Docs
 depot_name: MSDN.security-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.security-docs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_url: ''
 asset_id: zero-trust/sfi/safe-secrets-standard
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: security-docs/zero-trust/sfi/safe-secrets-standard.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f488294d-f483-456e-94e3-755f933b811b
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/02662057-0b9b-40f4-a3c7-537125b6d283
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-platformId: 57e4e275-6792-5938-bb64-3caa5fadf3f1
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/security/blob/main/security-docs/zero-trust/sfi/safe-secrets-standard.md
 ---
 
-# Safe Secrets Standard with Microsoft Entra ID and Azure Key Vault | Microsoft Learn
+# Safe Secrets Standard with Microsoft Entra ID and Azure Key Vault
 
 **Pillar name: Protect identities and secrets** **Practice name: Eliminate unmanaged service-to-service secrets**
 

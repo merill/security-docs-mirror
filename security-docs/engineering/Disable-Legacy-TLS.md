@@ -1,50 +1,45 @@
 ---
-layout: Conceptual
 title: TLS version enforcement capabilities now available per certificate binding on Windows Server 2019 | Microsoft Learn
+description: Learn how Windows Server 2019 now allows you to block weak TLS versions from being used with individual certificates you designate.
 canonicalUrl: https://learn.microsoft.com/en-us/security/engineering/disable-legacy-tls
+platformId: 159e475e-79bb-b49c-21cf-62d0f9b74fcf
+locale: en-us
 uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 breadcrumb_path: /security/breadcrumb/toc.json
 feedback_system: Standard
 feedback_help_link_type: ''
 ms.author: raynew
 author: rayne-wiselman
-description: Learn how Windows Server 2019 now allows you to block weak TLS versions from being used with individual certificates you designate.
-ms.date: 2025-03-12T00:00:00.0000000Z
+ms.date: 2025-03-12T00:00:00Z
 ms.topic: feature-guide
 ms.service: azure-information-protection
 ms.custom: sfi-image-nochange
-locale: en-us
 document_id: f8a4effc-feaf-96fd-9d78-191bc90b592f
 document_version_independent_id: f8a4effc-feaf-96fd-9d78-191bc90b592f
 original_content_git_url: https://github.com/MicrosoftDocs/security-pr/blob/live/security-docs/engineering/Disable-Legacy-TLS.md
 site_name: Docs
 depot_name: MSDN.security-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.security-docs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_url: ''
 asset_id: engineering/disable-legacy-tls
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: security-docs/engineering/Disable-Legacy-TLS.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/fc3f72c2-fb6f-4cea-95ee-b444e52254ee
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/5cf46315-b33f-4e99-8224-a1592697eff9
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f12cf087-582d-48ac-a085-0c19adf1e391
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/715d24c3-3683-4219-82c5-1e3c813fb7fc
 2PlusCloud:
 - Azure
 - M365
 - Power
-__autotagging_hash:
-- ACFAD3D71AD3C1B3AC71264CE4E9FEE276234C11530C0D4F70C91057FA3C673D
-platformId: 159e475e-79bb-b49c-21cf-62d0f9b74fcf
+- Azure
+- M365
+- Power
+__autotagging_hash: ACFAD3D71AD3C1B3AC71264CE4E9FEE276234C11530C0D4F70C91057FA3C673D
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/security/blob/main/security-docs/engineering/Disable-Legacy-TLS.md
 ---
 
-# TLS version enforcement capabilities now available per certificate binding on Windows Server 2019 | Microsoft Learn
+# TLS version enforcement capabilities now available per certificate binding on Windows Server 2019
 
 This post is authored by
 

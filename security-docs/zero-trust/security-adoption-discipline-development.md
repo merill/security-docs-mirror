@@ -1,42 +1,37 @@
 ---
-layout: Conceptual
 title: Establish a Development Security discipline | Microsoft Learn
+description: Establish a Development Security discipline that reduces software risk while enabling rapid, reliable delivery.
 canonicalUrl: https://learn.microsoft.com/en-us/security/zero-trust/security-adoption-discipline-development
+platformId: f9615260-cb26-532d-5e10-a7715bc70eca
+locale: en-us
 uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 breadcrumb_path: /security/breadcrumb/toc.json
 feedback_system: Standard
 feedback_help_link_type: ''
 ms.author: raynew
 author: rayne-wiselman
-description: Establish a Development Security discipline that reduces software risk while enabling rapid, reliable delivery.
-ms.date: 2026-11-09T00:00:00.0000000Z
+ms.date: 2026-11-09T00:00:00Z
 ms.service: security
 ms.subservice: zero-trust
 ms.topic: concept-article
-locale: en-us
 document_id: 23acb7da-0b1a-239f-20d5-68494ef33c0b
 document_version_independent_id: 23acb7da-0b1a-239f-20d5-68494ef33c0b
 original_content_git_url: https://github.com/MicrosoftDocs/security-pr/blob/live/security-docs/zero-trust/security-adoption-discipline-development.md
 site_name: Docs
 depot_name: MSDN.security-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.security-docs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_url: ''
 asset_id: zero-trust/security-adoption-discipline-development
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: security-docs/zero-trust/security-adoption-discipline-development.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: f9615260-cb26-532d-5e10-a7715bc70eca
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/security/blob/main/security-docs/zero-trust/security-adoption-discipline-development.md
 ---
 
-# Establish a Development Security discipline | Microsoft Learn
+# Establish a Development Security discipline
 
 This article helps security and technology teams establish or modernize a Development Security discipline. The discipline helps organizations design, build, integrate, deploy, and operate software securely while maintaining delivery speed and reliability.
 

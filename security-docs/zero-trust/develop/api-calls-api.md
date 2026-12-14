@@ -1,49 +1,41 @@
 ---
-layout: Conceptual
 title: Call an API from another API | Microsoft Learn
+description: Ensure Zero Trust when you have one API that needs to call another API and securely develop your application when it's working on behalf of a user.
 canonicalUrl: https://learn.microsoft.com/en-us/security/zero-trust/develop/api-calls-api
+platformId: d59ae56f-ee71-6ab6-1324-5ea809f0a4d9
+locale: en-us
 uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 breadcrumb_path: /security/breadcrumb/toc.json
 feedback_system: Standard
 feedback_help_link_type: ''
 ms.author: jricketts
 author: janicericketts
-description: Ensure Zero Trust when you have one API that needs to call another API and securely develop your application when it's working on behalf of a user.
 ms.subservice: zero-trust
 ms.topic: concept-article
 ms.service: security
-ms.date: 2025-04-18T00:00:00.0000000Z
-ms.collection:
-- zerotrust-dev
+ms.date: 2025-04-18T00:00:00Z
+ms.collection: zerotrust-dev
 ms.custom:
 - template-concept
 - sfi-image-nochange
-locale: en-us
 document_id: 8f7a9ae1-adea-19d4-bdf3-2177f9d581c4
 document_version_independent_id: 8f7a9ae1-adea-19d4-bdf3-2177f9d581c4
 original_content_git_url: https://github.com/MicrosoftDocs/security-pr/blob/live/security-docs/zero-trust/develop/api-calls-api.md
 site_name: Docs
 depot_name: MSDN.security-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.security-docs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_url: ''
 asset_id: zero-trust/develop/api-calls-api
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: security-docs/zero-trust/develop/api-calls-api.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1ae5c491-970a-4062-8301-6336e69f9026
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f2c3e52e-3667-4e8a-bf11-20b9eaccdc8c
-platformId: d59ae56f-ee71-6ab6-1324-5ea809f0a4d9
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/security/blob/main/security-docs/zero-trust/develop/api-calls-api.md
 ---
 
-# Call an API from another API | Microsoft Learn
+# Call an API from another API
 
 How do you, as a developer, [ensure Zero Trust](overview) when you have one API that needs to call another API? In this article, you learn how to securely develop your application when it's working on behalf of a user.
 

@@ -1,45 +1,40 @@
 ---
-layout: Conceptual
 title: Review Zero Trust Assessment Results | Microsoft Learn
+description: Review Zero Trust Assessment reports, investigate skipped checks and errors, and import mapped findings into Zero Trust Workshop task notes.
 canonicalUrl: https://learn.microsoft.com/en-us/security/zero-trust/assessment/review-results
+platformId: 7f866dea-1524-202d-edfd-6ab82336220d
+locale: en-us
 uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 breadcrumb_path: /security/breadcrumb/toc.json
 feedback_system: Standard
 feedback_help_link_type: ''
 ms.author: anstayk
 author: astaykov
-description: Review Zero Trust Assessment reports, investigate skipped checks and errors, and import mapped findings into Zero Trust Workshop task notes.
 ms.reviewer: joflore
 ms.service: security
 ms.subservice: zero-trust
 ms.topic: how-to
-ms.date: 2026-11-11T00:00:00.0000000Z
+ms.date: 2026-11-11T00:00:00Z
 ms.custom: msecd-doc-authoring-1032
 ai-usage: ai-generated
-locale: en-us
 document_id: c5c0b897-5c07-5079-c16c-f0f79e315169
 document_version_independent_id: c5c0b897-5c07-5079-c16c-f0f79e315169
 original_content_git_url: https://github.com/MicrosoftDocs/security-pr/blob/live/security-docs/zero-trust/assessment/review-results.md
 site_name: Docs
 depot_name: MSDN.security-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.security-docs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_url: ''
 asset_id: zero-trust/assessment/review-results
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: security-docs/zero-trust/assessment/review-results.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-platformId: 7f866dea-1524-202d-edfd-6ab82336220d
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/security/blob/main/security-docs/zero-trust/assessment/review-results.md
 ---
 
-# Review Zero Trust Assessment Results | Microsoft Learn
+# Review Zero Trust Assessment Results
 
 Use Zero Trust Assessment reports to review findings across seven pillars, investigate incomplete coverage, and plan security improvements. You can also import mapped findings into Zero Trust Workshop task notes.
 

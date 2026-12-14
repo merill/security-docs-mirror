@@ -1,8 +1,11 @@
 ---
-layout: Conceptual
 title: What's new in Microsoft AI security? | Microsoft Learn
+description: What are new Microsoft AI security capabilities and blog articles?
 canonicalUrl: https://learn.microsoft.com/en-us/security/security-for-ai/whats-new
+platformId: 1db09380-82cc-7bb7-3717-c88fddb0218f
+locale: en-us
 uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 breadcrumb_path: /security/breadcrumb/toc.json
 feedback_system: Standard
 feedback_help_link_type: ''
@@ -11,8 +14,7 @@ author: guywi-ms
 manager: orspodek
 ms.service: security
 ms.subservice: ''
-description: What are new Microsoft AI security capabilities and blog articles?
-ms.date: 2026-04-28T00:00:00.0000000Z
+ms.date: 2026-04-28T00:00:00Z
 ms.update-cycle: 180-days
 ms.topic: concept-article
 ms.collection:
@@ -20,34 +22,23 @@ ms.collection:
 - msftsolution-scenario
 - zerotrust-solution
 - msec-ai-copilot
-locale: en-us
 document_id: d24ba350-7415-c94b-4bff-c64c8770cf62
 document_version_independent_id: d24ba350-7415-c94b-4bff-c64c8770cf62
 original_content_git_url: https://github.com/MicrosoftDocs/security-pr/blob/live/security-docs/security-for-ai/whats-new.md
 site_name: Docs
 depot_name: MSDN.security-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.security-docs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_url: ''
 asset_id: security-for-ai/whats-new
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: security-docs/security-for-ai/whats-new.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/46e3c7c4-fe77-4a6e-b40a-44c569819fa5
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/57eae111-0f3b-497e-be07-450fd1409dea
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/d0c6fab8-2d7d-4bb0-bf40-589e08d7c132
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ac8bf8ab-8134-4c9a-9f2e-58b31575b492
-platformId: 1db09380-82cc-7bb7-3717-c88fddb0218f
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/security/blob/main/security-docs/security-for-ai/whats-new.md
 ---
 
-# What's new in Microsoft AI security? | Microsoft Learn
+# What's new in Microsoft AI security?
 
 This article lists new capabilities and resources (blogs and videos) related to Microsoft AI security.
 

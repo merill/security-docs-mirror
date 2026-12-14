@@ -1,46 +1,37 @@
 ---
-layout: Conceptual
 title: Establish an Infrastructure and Networking discipline | Microsoft Learn
+description: Use the Microsoft security adoption model to secure cloud infrastructure, including networks, based on Zero Trust principles.
 canonicalUrl: https://learn.microsoft.com/en-us/security/zero-trust/security-adoption-discipline-infrastructure
+platformId: f8bea2ab-a1d5-79f0-5d75-7225a59bd326
+locale: en-us
 uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 breadcrumb_path: /security/breadcrumb/toc.json
 feedback_system: Standard
 feedback_help_link_type: ''
 ms.author: mas
 author: MarkSimos
-description: Use the Microsoft security adoption model to secure cloud infrastructure, including networks, based on Zero Trust principles.
-ms.date: 2026-11-05T00:00:00.0000000Z
+ms.date: 2026-11-05T00:00:00Z
 ms.service: security
 ms.subservice: zero-trust
 ms.topic: concept-article
-locale: en-us
 document_id: dfe14e3f-f132-1c31-1726-d21ffbbb1214
 document_version_independent_id: dfe14e3f-f132-1c31-1726-d21ffbbb1214
 original_content_git_url: https://github.com/MicrosoftDocs/security-pr/blob/live/security-docs/zero-trust/security-adoption-discipline-infrastructure.md
 site_name: Docs
 depot_name: MSDN.security-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.security-docs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_url: ''
 asset_id: zero-trust/security-adoption-discipline-infrastructure
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: security-docs/zero-trust/security-adoption-discipline-infrastructure.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/07bb3e10-d135-43ff-bc8b-360497cb39fa
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43093068-2dda-408b-b3fe-dfd705c84f78
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://authoring-docs-microsoft.poolparty.biz/devrel/12e559b9-eaf6-4aee-9af7-62334e15f863
-- https://authoring-docs-microsoft.poolparty.biz/devrel/e453d60d-ba7e-43bc-8028-ec38e6b62512
-platformId: f8bea2ab-a1d5-79f0-5d75-7225a59bd326
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/security/blob/main/security-docs/zero-trust/security-adoption-discipline-infrastructure.md
 ---
 
-# Establish an Infrastructure and Networking discipline | Microsoft Learn
+# Establish an Infrastructure and Networking discipline
 
 This article helps security and technology teams establish and modernize an Infrastructure Security discipline. This discipline focuses on protecting the foundational systems and platforms that underpin the security of systems and data across the organization, including the systems used to define, create, change, and govern it.
 

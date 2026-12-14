@@ -1,42 +1,37 @@
 ---
-layout: Conceptual
 title: Zero Trust partner kit | Microsoft Learn
+description: Download customizable resources for architecting and deploying Zero Trust security recommendations.
 canonicalUrl: https://learn.microsoft.com/en-us/security/zero-trust/zero-trust-partner-kit
+platformId: 8b075dae-3a5f-f05c-c72a-da4587683df7
+locale: en-us
 uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 breadcrumb_path: /security/breadcrumb/toc.json
 feedback_system: Standard
 feedback_help_link_type: ''
 ms.author: raynew
 author: rayne-wiselman
-description: Download customizable resources for architecting and deploying Zero Trust security recommendations.
-ms.date: 2025-03-25T00:00:00.0000000Z
+ms.date: 2025-03-25T00:00:00Z
 ms.service: security
 ms.subservice: zero-trust
 ms.topic: article
-locale: en-us
 document_id: 845865f0-688e-b546-eb0a-78c9f20e8dd7
 document_version_independent_id: 845865f0-688e-b546-eb0a-78c9f20e8dd7
 original_content_git_url: https://github.com/MicrosoftDocs/security-pr/blob/live/security-docs/zero-trust/zero-trust-partner-kit.md
 site_name: Docs
 depot_name: MSDN.security-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.security-docs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_url: ''
 asset_id: zero-trust/zero-trust-partner-kit
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: security-docs/zero-trust/zero-trust-partner-kit.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/905aec6a-1788-4124-b9e7-6ba301fe12b8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9f8c47e1-09b5-4135-9988-4b3776e19124
-platformId: 8b075dae-3a5f-f05c-c72a-da4587683df7
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/security/blob/main/security-docs/zero-trust/zero-trust-partner-kit.md
 ---
 
-# Zero Trust partner kit | Microsoft Learn
+# Zero Trust partner kit
 
 This article summarizes partner resources to help you design, architect, and deploy Zero Trust security solutions. These top-requested resources are available for you to use with your own organization and customers. They're ready for you to add your own branding.
 

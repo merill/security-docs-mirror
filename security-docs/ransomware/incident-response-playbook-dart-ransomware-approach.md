@@ -1,8 +1,11 @@
 ---
-layout: Conceptual
 title: Microsoft Incident Response ransomware approach and best practices | Microsoft Learn
+description: Understand how Microsoft Incident Response responds to ransomware attacks and their recommendations for containment and post-incident activities.
 canonicalUrl: https://learn.microsoft.com/en-us/security/ransomware/incident-response-playbook-dart-ransomware-approach
+platformId: b1c593bf-bd8b-1a4d-2912-67ff1ee383bc
+locale: en-us
 uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 breadcrumb_path: /security/breadcrumb/toc.json
 feedback_system: Standard
 feedback_help_link_type: ''
@@ -11,44 +14,31 @@ author: poliveria
 manager: orspodek
 ms.service: security
 ms.subservice: ''
-description: Understand how Microsoft Incident Response responds to ransomware attacks and their recommendations for containment and post-incident activities.
 keywords: investigation, attack, microsoft threat protection, microsoft 365, search, query, telemetry, security events, antivirus, incident, response, incident response, playbook, guidance, Microsoft Defender XDR
 ms.mktglfcycl: deploy
 ms.sitesec: library
 ms.pagetype: security
-ms.collection:
-- msftsolution-ransomware
+ms.collection: msftsolution-ransomware
 ms.topic: best-practice
 ms.custom: cx-rw
-ms.date: 2024-10-16T00:00:00.0000000Z
-locale: en-us
+ms.date: 2024-10-16T00:00:00Z
 document_id: e87e9136-4c7f-6290-e8e6-3243c1863a25
 document_version_independent_id: e87e9136-4c7f-6290-e8e6-3243c1863a25
 original_content_git_url: https://github.com/MicrosoftDocs/security-pr/blob/live/security-docs/ransomware/incident-response-playbook-dart-ransomware-approach.md
 site_name: Docs
 depot_name: MSDN.security-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.security-docs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_url: ''
 asset_id: ransomware/incident-response-playbook-dart-ransomware-approach
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: security-docs/ransomware/incident-response-playbook-dart-ransomware-approach.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/aebdc4a3-c54b-4eea-94e3-663d5e166f57
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://authoring-docs-microsoft.poolparty.biz/devrel/07bb3e10-d135-43ff-bc8b-360497cb39fa
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1baec8e6-ab38-4b56-bb59-f6282d94f311
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://authoring-docs-microsoft.poolparty.biz/devrel/12e559b9-eaf6-4aee-9af7-62334e15f863
-platformId: b1c593bf-bd8b-1a4d-2912-67ff1ee383bc
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/security/blob/main/security-docs/ransomware/incident-response-playbook-dart-ransomware-approach.md
 ---
 
-# Microsoft Incident Response ransomware approach and best practices | Microsoft Learn
+# Microsoft Incident Response ransomware approach and best practices
 
 [Human-operated ransomware](/en-us/security/ransomware/human-operated-ransomware) isn't a malicious software problem - it's a human criminal problem. The solutions used to address commodity problems aren't enough to prevent a threat that more closely resembles a nation-state threat actor who:
 

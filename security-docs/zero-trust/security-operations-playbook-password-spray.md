@@ -1,14 +1,16 @@
 ---
-layout: Conceptual
 title: Password spray investigation | Microsoft Learn
+description: Learn how to identify and investigate password spray attacks, protect data, and minimize further risks.
 canonicalUrl: https://learn.microsoft.com/en-us/security/zero-trust/security-operations-playbook-password-spray
+platformId: c3f8547d-c1d6-7d35-147c-5522eda82d9f
+locale: en-us
 uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 breadcrumb_path: /security/breadcrumb/toc.json
 feedback_system: Standard
 feedback_help_link_type: ''
 ms.author: mas
 author: MarkSimos
-description: Learn how to identify and investigate password spray attacks, protect data, and minimize further risks.
 keywords: password spray, password, investigation, attack, email, microsoft threat protection, microsoft 365, search, security, query, telemetry, security events, antivirus, firewall, Microsoft Defender XDR
 search.product: DART
 ms.service: security
@@ -16,43 +18,31 @@ ms.subservice: zero-trust
 ms.mktglfcycl: deploy
 ms.sitesec: library
 ms.pagetype: security
-ms.collection:
-- msftsolution-secops
+ms.collection: msftsolution-secops
 ms.topic: how-to
-ms.date: 2026-11-04T00:00:00.0000000Z
+ms.date: 2026-11-04T00:00:00Z
 ms.custom:
 - cxdef-zt-ransomware
 - has-azure-ad-ps-ref
 - azure-ad-ref-level-one-done
 - sfi-image-nochange
-locale: en-us
 document_id: 0a946ffa-0b18-cefb-401a-cf73ade02419
 document_version_independent_id: 0a946ffa-0b18-cefb-401a-cf73ade02419
 original_content_git_url: https://github.com/MicrosoftDocs/security-pr/blob/live/security-docs/zero-trust/security-operations-playbook-password-spray.md
 site_name: Docs
 depot_name: MSDN.security-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.security-docs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_url: ''
 asset_id: zero-trust/security-operations-playbook-password-spray
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: security-docs/zero-trust/security-operations-playbook-password-spray.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8e3fdb08-a059-4277-98f6-c0e21e940707
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/88291526-9c74-4f87-878c-de0a82134421
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270
-platformId: c3f8547d-c1d6-7d35-147c-5522eda82d9f
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/security/blob/main/security-docs/zero-trust/security-operations-playbook-password-spray.md
 ---
 
-# Password spray investigation | Microsoft Learn
+# Password spray investigation
 
 This article provides guidance on identifying and investigating password spray attacks within your organization and taking the required remediation actions to protect information and minimize further risks.
 

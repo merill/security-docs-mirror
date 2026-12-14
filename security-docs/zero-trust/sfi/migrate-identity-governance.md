@@ -1,46 +1,39 @@
 ---
-layout: Conceptual
 title: Modernize Identity Governance with Microsoft Entra ID Governance | Microsoft Learn
+description: Learn how Microsoft Entra ID Governance supports migration from legacy systems to cloud-native access packages, lifecycle controls, and access reviews.
 canonicalUrl: https://learn.microsoft.com/en-us/security/zero-trust/sfi/migrate-identity-governance
+platformId: 386ac409-f350-267b-01e9-35862bacb3e7
+locale: en-us
 uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 breadcrumb_path: /security/breadcrumb/toc.json
 feedback_system: Standard
 feedback_help_link_type: ''
 ms.author: raynew
 author: rayne-wiselman
-description: Learn how Microsoft Entra ID Governance supports migration from legacy systems to cloud-native access packages, lifecycle controls, and access reviews.
 ms.service: security
 ms.subservice: zero-trust
 ms.topic: concept-article
-ms.date: 2026-11-04T00:00:00.0000000Z
+ms.date: 2026-11-04T00:00:00Z
 ms.custom: msecd-doc-authoring-1028
 ai-usage: ai-assisted
-locale: en-us
 document_id: ed7e98b8-548d-4c0d-0f6d-3c58ade82bd7
 document_version_independent_id: ed7e98b8-548d-4c0d-0f6d-3c58ade82bd7
 original_content_git_url: https://github.com/MicrosoftDocs/security-pr/blob/live/security-docs/zero-trust/sfi/migrate-identity-governance.md
 site_name: Docs
 depot_name: MSDN.security-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.security-docs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_url: ''
 asset_id: zero-trust/sfi/migrate-identity-governance
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: security-docs/zero-trust/sfi/migrate-identity-governance.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ac4b7417-d4c2-43d4-94bf-f22fa1416b34
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68876bab-7da4-4e70-b295-395b3a255a1f
-platformId: 386ac409-f350-267b-01e9-35862bacb3e7
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/security/blob/main/security-docs/zero-trust/sfi/migrate-identity-governance.md
 ---
 
-# Modernize Identity Governance with Microsoft Entra ID Governance | Microsoft Learn
+# Modernize Identity Governance with Microsoft Entra ID Governance
 
 **Pillar name: Protect identities and secrets**
 

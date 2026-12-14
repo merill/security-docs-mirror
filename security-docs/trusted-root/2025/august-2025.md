@@ -1,45 +1,36 @@
 ---
-layout: Conceptual
 title: August 2025 Deployment Notice - Microsoft Trusted Root Program | Microsoft Learn
+description: This document provides details about the changes made in August 2025 to the root store.
 canonicalUrl: https://learn.microsoft.com/en-us/security/trusted-root/2025/august-2025
+platformId: 912b348a-db11-1049-189e-2fc3ea72675f
+locale: en-us
 uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 breadcrumb_path: /security/breadcrumb/toc.json
 feedback_system: Standard
 feedback_help_link_type: ''
 ms.author: tahminaahmad
 author: tahmad2
-description: This document provides details about the changes made in August 2025 to the root store.
-ms.date: 2025-08-24T00:00:00.0000000Z
+ms.date: 2025-08-24T00:00:00Z
 ms.service: security
 ms.topic: concept-article
-locale: en-us
 document_id: ce537975-e943-e62b-1886-89e9abea5734
 document_version_independent_id: ce537975-e943-e62b-1886-89e9abea5734
 original_content_git_url: https://github.com/MicrosoftDocs/security-pr/blob/live/security-docs/trusted-root/2025/august-2025.md
 site_name: Docs
 depot_name: MSDN.security-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.security-docs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_url: ''
 asset_id: trusted-root/2025/august-2025
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: security-docs/trusted-root/2025/august-2025.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/32a16317-1f6b-490b-86ee-a2f31dda9381
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/817763f1-a87f-4500-8c55-f33726ccb985
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/04d891c0-5bfa-4605-a844-964f64f59c36
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/96abba6e-173c-4fc4-bcc8-79d583b4fe9f
-platformId: 912b348a-db11-1049-189e-2fc3ea72675f
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/security/blob/main/security-docs/trusted-root/2025/august-2025.md
 ---
 
-# August 2025 Deployment Notice - Microsoft Trusted Root Program | Microsoft Learn
+# August 2025 Deployment Notice - Microsoft Trusted Root Program
 
 On Thursday, August 27, 2025, Microsoft released an update to the Microsoft Trusted Root Certificate Program. The NotBefore date is set to September 15, 2025. This means only certificates issued after this date will be distrusted.
 

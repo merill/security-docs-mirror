@@ -1,15 +1,17 @@
 ---
-layout: Conceptual
 title: Observability for Generative AI and agentic AI systems | Microsoft Learn
+description: Learn how to evolve observability for AI systems such as Generative AI and agentic AI for better monitoring, understanding, and security.
 canonicalUrl: https://learn.microsoft.com/en-us/security/zero-trust/sfi/observability-ai-systems
+platformId: 2479c1ea-e2ac-6418-5bd9-2ceab5866969
+locale: en-us
 uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 breadcrumb_path: /security/breadcrumb/toc.json
 feedback_system: Standard
 feedback_help_link_type: ''
 ms.author: raynew
 author: rayne-wiselman
-description: Learn how to evolve observability for AI systems such as Generative AI and agentic AI for better monitoring, understanding, and security.
-ms.date: 2026-11-04T00:00:00.0000000Z
+ms.date: 2026-11-04T00:00:00Z
 ms.service: security
 ms.subservice: zero-trust
 ms.topic: design-pattern
@@ -17,32 +19,23 @@ ms.collection:
 - highpri
 - zerotrust
 - sfi-zerotrust
-locale: en-us
 document_id: 607642dd-cfac-5fe0-bd9e-7642c5cbc4af
 document_version_independent_id: 607642dd-cfac-5fe0-bd9e-7642c5cbc4af
 original_content_git_url: https://github.com/MicrosoftDocs/security-pr/blob/live/security-docs/zero-trust/sfi/observability-ai-systems.md
 site_name: Docs
 depot_name: MSDN.security-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.security-docs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_url: ''
 asset_id: zero-trust/sfi/observability-ai-systems
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: security-docs/zero-trust/sfi/observability-ai-systems.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/07bb3e10-d135-43ff-bc8b-360497cb39fa
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/302444b9-4a43-4841-8014-3d9e4251ff15
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/12e559b9-eaf6-4aee-9af7-62334e15f863
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/bebd8809-dac1-4c22-83e2-66d98af8a94d
-platformId: 2479c1ea-e2ac-6418-5bd9-2ceab5866969
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/security/blob/main/security-docs/zero-trust/sfi/observability-ai-systems.md
 ---
 
-# Observability for Generative AI and agentic AI systems | Microsoft Learn
+# Observability for Generative AI and agentic AI systems
 
 **Pillar name: Monitor and detect threats** **Pattern name: Observability for Generative AI and agentic AI systems, including platforms, applications and models**
 

@@ -1,49 +1,44 @@
 ---
-layout: Conceptual
 title: AI/ML Pivots to the Security Development Lifecycle Bug Bar | Microsoft Learn
+description: Machine Learning Bug Triage Guidance
 canonicalUrl: https://learn.microsoft.com/en-us/security/engineering/bug-bar-aiml
+platformId: e47e2bf5-49f4-dfd2-52de-d456cc43c92d
+locale: en-us
 uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 breadcrumb_path: /security/breadcrumb/toc.json
 feedback_system: Standard
 feedback_help_link_type: ''
 ms.author: raynew
 author: rayne-wiselman
-description: Machine Learning Bug Triage Guidance
-ms.date: 2024-09-25T00:00:00.0000000Z
+ms.date: 2024-09-25T00:00:00Z
 ms.topic: best-practice
 ms.service: security
-locale: en-us
 document_id: 7679c932-33a9-af81-9140-4ddf60adc218
 document_version_independent_id: 7679c932-33a9-af81-9140-4ddf60adc218
 original_content_git_url: https://github.com/MicrosoftDocs/security-pr/blob/live/security-docs/engineering/Bug-Bar-aiml.md
 site_name: Docs
 depot_name: MSDN.security-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.security-docs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_url: ''
 asset_id: engineering/bug-bar-aiml
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: security-docs/engineering/Bug-Bar-aiml.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d6f38669-3d05-40f2-afd8-e49f7dd20884
-- https://authoring-docs-microsoft.poolparty.biz/devrel/540ac133-a371-4dbb-8f94-28d6cc77a70b
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/55265cca-de9b-48dc-a77a-9047cc39a575
-- https://authoring-docs-microsoft.poolparty.biz/devrel/60bfc045-f127-4841-9d00-ea35495a5800
 2PlusCloud:
 - Power
 - Azure
 - M365
-__autotagging_hash:
-- F20922A5A0F3C65B3592F13C44D2AC6ED421B960A4B0A9E25EC2A0CAA8CC5125
-platformId: e47e2bf5-49f4-dfd2-52de-d456cc43c92d
+- Power
+- Azure
+- M365
+__autotagging_hash: F20922A5A0F3C65B3592F13C44D2AC6ED421B960A4B0A9E25EC2A0CAA8CC5125
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/security/blob/main/security-docs/engineering/Bug-Bar-aiml.md
 ---
 
-# AI/ML Pivots to the Security Development Lifecycle Bug Bar | Microsoft Learn
+# AI/ML Pivots to the Security Development Lifecycle Bug Bar
 
 By Andrew Marshall, Jugal Parikh, Emre Kiciman, and Ram Shankar Siva Kumar
 

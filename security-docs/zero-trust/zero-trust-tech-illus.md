@@ -1,48 +1,38 @@
 ---
-layout: Conceptual
 title: Zero Trust illustrations for IT architects and implementers | Microsoft Learn
+description: Print or customize technical illustrations in the Zero Trust library for your deployment.
 canonicalUrl: https://learn.microsoft.com/en-us/security/zero-trust/zero-trust-tech-illus
+platformId: 2500acd3-cf87-e4c2-e349-0a4ca580f800
+locale: en-us
 uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 breadcrumb_path: /security/breadcrumb/toc.json
 feedback_system: Standard
 feedback_help_link_type: ''
 ms.author: raynew
 author: rayne-wiselman
-description: Print or customize technical illustrations in the Zero Trust library for your deployment.
-ms.date: 2025-01-23T00:00:00.0000000Z
+ms.date: 2025-01-23T00:00:00Z
 ms.service: security
 ms.subservice: zero-trust
 ms.topic: concept-article
-ms.collection:
-- zerotrust-illustrations
-locale: en-us
+ms.collection: zerotrust-illustrations
 document_id: 492452d0-5c00-6d2e-e1f2-d2bf3faaca26
 document_version_independent_id: 492452d0-5c00-6d2e-e1f2-d2bf3faaca26
 original_content_git_url: https://github.com/MicrosoftDocs/security-pr/blob/live/security-docs/zero-trust/zero-trust-tech-illus.md
 site_name: Docs
 depot_name: MSDN.security-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.security-docs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_url: ''
 asset_id: zero-trust/zero-trust-tech-illus
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: security-docs/zero-trust/zero-trust-tech-illus.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1dd701e0-441f-4b0a-9806-aa47decc4e35
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/46e3c7c4-fe77-4a6e-b40a-44c569819fa5
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0a2fc935-5977-4aa6-9f55-0be03bd2acb8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/d0c6fab8-2d7d-4bb0-bf40-589e08d7c132
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-platformId: 2500acd3-cf87-e4c2-e349-0a4ca580f800
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/security/blob/main/security-docs/zero-trust/zero-trust-tech-illus.md
 ---
 
-# Zero Trust illustrations for IT architects and implementers | Microsoft Learn
+# Zero Trust illustrations for IT architects and implementers
 
 This article summarizes Zero Trust illustrations available for IT architects and implementers
 

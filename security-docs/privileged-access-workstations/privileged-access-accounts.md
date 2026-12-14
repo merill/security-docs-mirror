@@ -1,47 +1,38 @@
 ---
-layout: Conceptual
 title: Securing privileged access accounts - Privileged access | Microsoft Learn
+description: Securing accounts is only one part of the privileged access story
 canonicalUrl: https://learn.microsoft.com/en-us/security/privileged-access-workstations/privileged-access-accounts
+platformId: b2479275-634e-c14a-9d9e-c693f5c6112d
+locale: en-us
 uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 breadcrumb_path: /security/breadcrumb/toc.json
 feedback_system: None
 feedback_help_link_type: ''
 ms.author: raynew
 author: rayne-wiselman
-description: Securing accounts is only one part of the privileged access story
 ms.service: security
 ms.subservice: privileged-access
 ms.topic: best-practice
-ms.date: 2021-01-20T00:00:00.0000000Z
+ms.date: 2021-01-20T00:00:00Z
 ms.reviewer: mas
-locale: en-us
 document_id: c6700160-def6-9773-4183-38e13e6c0a5e
 document_version_independent_id: c6700160-def6-9773-4183-38e13e6c0a5e
 original_content_git_url: https://github.com/MicrosoftDocs/security-pr/blob/live/security-docs/privileged-access-workstations/privileged-access-accounts.md
 site_name: Docs
 depot_name: MSDN.security-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.security-docs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_url: ''
 asset_id: privileged-access-workstations/privileged-access-accounts
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: security-docs/privileged-access-workstations/privileged-access-accounts.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/07bb3e10-d135-43ff-bc8b-360497cb39fa
-- https://authoring-docs-microsoft.poolparty.biz/devrel/97159432-14a9-4307-a469-d2f2c75f0e33
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/079cf7bf-da09-4bd3-ab74-bd5a5da031d1
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/12e559b9-eaf6-4aee-9af7-62334e15f863
-- https://authoring-docs-microsoft.poolparty.biz/devrel/50565c62-5f6b-4687-be38-323113c72c2e
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/b606cead-f1a2-4925-9a71-5fbd7a0d9b81
-platformId: b2479275-634e-c14a-9d9e-c693f5c6112d
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/security/blob/main/security-docs/privileged-access-workstations/privileged-access-accounts.md
 ---
 
-# Securing privileged access accounts - Privileged access | Microsoft Learn
+# Securing privileged access accounts - Privileged access
 
 Account security is a critical component of [securing privileged access](overview). Zero Trust end-to-end security for sessions requires strongly establishing that the account being used in the session is actually under the control of the human owner and not an attacker impersonating them.
 

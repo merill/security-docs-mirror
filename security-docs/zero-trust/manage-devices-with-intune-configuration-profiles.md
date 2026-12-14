@@ -1,16 +1,18 @@
 ---
-layout: Conceptual
 title: Step 5. Deploy device profiles in Microsoft Intune | Microsoft Learn
+description: Get started with configuration profiles to enforce secure settings on devices using Intune to transition these security controls to the cloud.
 canonicalUrl: https://learn.microsoft.com/en-us/security/zero-trust/manage-devices-with-intune-configuration-profiles
+platformId: 7e38ce5e-4133-e877-45b0-459713415b30
+locale: en-us
 uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 breadcrumb_path: /security/breadcrumb/toc.json
 feedback_system: Standard
 feedback_help_link_type: ''
 ms.author: raynew
 author: rayne-wiselman
 ms.subservice: zero-trust
-ms.date: 2025-03-14T00:00:00.0000000Z
-description: Get started with configuration profiles to enforce secure settings on devices using Intune to transition these security controls to the cloud.
+ms.date: 2025-03-14T00:00:00Z
 ms.topic: how-to
 ms.service: security
 ms.localizationpriority: high
@@ -20,36 +22,25 @@ ms.collection:
 - m365solution-managedevices
 - m365solution-scenario
 - zerotrust-solution
-ms.custom: 
-keywords: 
-locale: en-us
+ms.custom: ''
+keywords: ''
 document_id: 5e9fe8d6-cde6-cf90-ce25-280f100d6dee
 document_version_independent_id: 5e9fe8d6-cde6-cf90-ce25-280f100d6dee
 original_content_git_url: https://github.com/MicrosoftDocs/security-pr/blob/live/security-docs/zero-trust/manage-devices-with-intune-configuration-profiles.md
 site_name: Docs
 depot_name: MSDN.security-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.security-docs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_url: ''
 asset_id: zero-trust/manage-devices-with-intune-configuration-profiles
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: security-docs/zero-trust/manage-devices-with-intune-configuration-profiles.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/691e3042-55ad-4ce1-b5e9-649b1cc47b5c
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/b7d11190-096c-4ddb-87db-63764f603aac
-platformId: 7e38ce5e-4133-e877-45b0-459713415b30
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/security/blob/main/security-docs/zero-trust/manage-devices-with-intune-configuration-profiles.md
 ---
 
-# Step 5. Deploy device profiles in Microsoft Intune | Microsoft Learn
+# Step 5. Deploy device profiles in Microsoft Intune
 
 Microsoft Intune includes settings and features you can enable or disable on different devices within your organization. These settings and features are added to "configuration profiles." You can create profiles for different devices and platforms, including iOS/iPadOS, Android device administrator, Android Enterprise, and Windows. Then, use Intune to apply or "assign" the profile to the devices.
 

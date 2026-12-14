@@ -1,49 +1,41 @@
 ---
-layout: Conceptual
 title: Prepare for incident response | Microsoft Learn
+description: Use this readiness checklist to prepare your Security Operations Center (SOC) for incident response.
 canonicalUrl: https://learn.microsoft.com/en-us/security/zero-trust/security-operations-incident-response-readiness
+platformId: 46e6ae16-e0f2-4c1e-6051-9d79a1982d2c
+locale: en-us
 uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 breadcrumb_path: /security/breadcrumb/toc.json
 feedback_system: Standard
 feedback_help_link_type: ''
 ms.author: mas
 author: MarkSimos
-description: Use this readiness checklist to prepare your Security Operations Center (SOC) for incident response.
 keywords: incidents, alerts, investigate, analyze, response, correlation, attack, incident response, cyber-attack, respond, plan, incident response plan, IRP, IR plan
 ms.topic: checklist
-ms.collection:
-- msftsolution-secops
+ms.collection: msftsolution-secops
 ms.service: security
 ms.subservice: zero-trust
 ms.custom: cxdef-zt-ransomware
 ms.localizationpriority: medium
-ms.date: 2026-11-04T00:00:00.0000000Z
-locale: en-us
+ms.date: 2026-11-04T00:00:00Z
 document_id: c535c98c-17a4-fa64-3d25-b5e9348340ba
 document_version_independent_id: c535c98c-17a4-fa64-3d25-b5e9348340ba
 original_content_git_url: https://github.com/MicrosoftDocs/security-pr/blob/live/security-docs/zero-trust/security-operations-incident-response-readiness.md
 site_name: Docs
 depot_name: MSDN.security-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.security-docs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_url: ''
 asset_id: zero-trust/security-operations-incident-response-readiness
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: security-docs/zero-trust/security-operations-incident-response-readiness.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://authoring-docs-microsoft.poolparty.biz/devrel/aebdc4a3-c54b-4eea-94e3-663d5e166f57
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1baec8e6-ab38-4b56-bb59-f6282d94f311
-platformId: 46e6ae16-e0f2-4c1e-6051-9d79a1982d2c
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/security/blob/main/security-docs/zero-trust/security-operations-incident-response-readiness.md
 ---
 
-# Prepare for incident response | Microsoft Learn
+# Prepare for incident response
 
 This article is part of the Security Operations (SecOps) discipline in the **Microsoft Security Adoption Framework (SAF)**. Use this table as a readiness checklist to prepare your Security Operations Center (SOC) to respond to cybersecurity incidents.
 

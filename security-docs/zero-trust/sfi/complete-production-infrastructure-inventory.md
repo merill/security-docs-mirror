@@ -1,15 +1,17 @@
 ---
-layout: Conceptual
 title: Complete production infrastructure inventory – Zero Trust | Microsoft Learn
+description: Complete production infrastructure inventory is part of the monitor and detect threats pillar of the Secure Future Initiative (SFI), focusing on maintaining a complete, accurate, and close to real-time inventory of all production assets.
 canonicalUrl: https://learn.microsoft.com/en-us/security/zero-trust/sfi/complete-production-infrastructure-inventory
+platformId: c9e7f9cc-d96c-dfa2-8753-a5bb0c4e8b65
+locale: en-us
 uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 breadcrumb_path: /security/breadcrumb/toc.json
 feedback_system: Standard
 feedback_help_link_type: ''
 ms.author: raynew
 author: rayne-wiselman
-description: Complete production infrastructure inventory is part of the monitor and detect threats pillar of the Secure Future Initiative (SFI), focusing on maintaining a complete, accurate, and close to real-time inventory of all production assets.
-ms.date: 2026-11-09T00:00:00.0000000Z
+ms.date: 2026-11-09T00:00:00Z
 ms.service: security
 ms.subservice: zero-trust
 ms.topic: design-pattern
@@ -17,32 +19,23 @@ ms.collection:
 - highpri
 - zerotrust
 - sfi-zerotrust
-locale: en-us
 document_id: 08dcfe0e-2cdd-c42f-ca5f-28e4450938da
 document_version_independent_id: 08dcfe0e-2cdd-c42f-ca5f-28e4450938da
 original_content_git_url: https://github.com/MicrosoftDocs/security-pr/blob/live/security-docs/zero-trust/sfi/complete-production-infrastructure-inventory.md
 site_name: Docs
 depot_name: MSDN.security-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.security-docs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_url: ''
 asset_id: zero-trust/sfi/complete-production-infrastructure-inventory
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: security-docs/zero-trust/sfi/complete-production-infrastructure-inventory.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/07bb3e10-d135-43ff-bc8b-360497cb39fa
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/062d60c9-ee0f-402e-a046-b4e67c3572d6
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/12e559b9-eaf6-4aee-9af7-62334e15f863
-- https://authoring-docs-microsoft.poolparty.biz/devrel/17d3b3f6-a66e-4c69-9774-14a73c38e669
-platformId: c9e7f9cc-d96c-dfa2-8753-a5bb0c4e8b65
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/security/blob/main/security-docs/zero-trust/sfi/complete-production-infrastructure-inventory.md
 ---
 
-# Complete production infrastructure inventory – Zero Trust | Microsoft Learn
+# Complete production infrastructure inventory – Zero Trust
 
 **Pillar name: Monitor and detect threats** **Pattern name: Complete production infrastructure inventory**
 

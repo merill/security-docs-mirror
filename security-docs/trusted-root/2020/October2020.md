@@ -1,41 +1,36 @@
 ---
-layout: Conceptual
 title: October 2020 Deployment Notice - Microsoft Trusted Root Program | Microsoft Learn
+description: This document provides details about the changes made in october 2020 to the root store.
 canonicalUrl: https://learn.microsoft.com/en-us/security/trusted-root/2020/october2020
+platformId: c61c8ef1-6698-6fcd-af1f-f5617e1c3926
+locale: en-us
 uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 breadcrumb_path: /security/breadcrumb/toc.json
 feedback_system: Standard
 feedback_help_link_type: ''
 ms.author: kasirota
 author: kasirota
-description: This document provides details about the changes made in october 2020 to the root store.
-ms.date: 2020-10-27T00:00:00.0000000Z
+ms.date: 2020-10-27T00:00:00Z
 ms.service: security
 ms.topic: release-notes
-locale: en-us
 document_id: e958e8ab-e4ce-6202-1b80-58bdda339ce0
 document_version_independent_id: bb2ede7c-c939-afbe-f7be-c08bd0fa6ff5
 original_content_git_url: https://github.com/MicrosoftDocs/security-pr/blob/live/security-docs/trusted-root/2020/October2020.md
 site_name: Docs
 depot_name: MSDN.security-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.security-docs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_url: ''
 asset_id: trusted-root/2020/october2020
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: security-docs/trusted-root/2020/October2020.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/65ca8d99-bbc4-4d52-a348-666fc2eb372e
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/46e3e84d-7df1-440c-800c-0ff8f1f8f41c
-platformId: c61c8ef1-6698-6fcd-af1f-f5617e1c3926
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/security/blob/main/security-docs/trusted-root/2020/October2020.md
 ---
 
-# October 2020 Deployment Notice - Microsoft Trusted Root Program | Microsoft Learn
+# October 2020 Deployment Notice - Microsoft Trusted Root Program
 
 On Thursday, October 27, 2020, Microsoft will release an update to the Microsoft Trusted Root Certificate Program.
 

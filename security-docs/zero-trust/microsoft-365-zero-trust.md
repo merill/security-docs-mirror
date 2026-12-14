@@ -1,15 +1,17 @@
 ---
-layout: Conceptual
 title: Zero Trust deployment plan with Microsoft 365 | Microsoft Learn
+description: Learn how to apply Zero Trust security principles with Microsoft 365 to defend against threats and protect sensitive data.
 canonicalUrl: https://learn.microsoft.com/en-us/security/zero-trust/microsoft-365-zero-trust
+platformId: 45a52720-99d1-621f-92a5-0c020cbb2767
+locale: en-us
 uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 breadcrumb_path: /security/breadcrumb/toc.json
 feedback_system: Standard
 feedback_help_link_type: ''
 ms.author: raynew
 author: rayne-wiselman
 ms.subservice: zero-trust
-description: Learn how to apply Zero Trust security principles with Microsoft 365 to defend against threats and protect sensitive data.
 ms.topic: solution-overview
 ms.service: security
 ms.localizationpriority: medium
@@ -20,33 +22,24 @@ ms.collection:
 - zerotrust-solution
 - highpri
 - tier1
-ms.date: 2026-11-04T00:00:00.0000000Z
-locale: en-us
+ms.date: 2026-11-04T00:00:00Z
 document_id: b5008a63-8821-c0b2-0a7d-627e8b5fc6f2
 document_version_independent_id: b5008a63-8821-c0b2-0a7d-627e8b5fc6f2
 original_content_git_url: https://github.com/MicrosoftDocs/security-pr/blob/live/security-docs/zero-trust/microsoft-365-zero-trust.md
 site_name: Docs
 depot_name: MSDN.security-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.security-docs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_url: ''
 asset_id: zero-trust/microsoft-365-zero-trust
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: security-docs/zero-trust/microsoft-365-zero-trust.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1dd701e0-441f-4b0a-9806-aa47decc4e35
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0a2fc935-5977-4aa6-9f55-0be03bd2acb8
-platformId: 45a52720-99d1-621f-92a5-0c020cbb2767
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/security/blob/main/security-docs/zero-trust/microsoft-365-zero-trust.md
 ---
 
-# Zero Trust deployment plan with Microsoft 365 | Microsoft Learn
+# Zero Trust deployment plan with Microsoft 365
 
 This article provides a deployment plan for building **Zero Trust** security with Microsoft 365. Zero Trust is a security model that assumes breach and verifies each request as though it originated from an uncontrolled network. Regardless of where the request originates or what resource it accesses, the Zero Trust model teaches us to "never trust, always verify."
 

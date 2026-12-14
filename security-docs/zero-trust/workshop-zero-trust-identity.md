@@ -1,42 +1,37 @@
 ---
-layout: Conceptual
 title: Microsoft Zero Trust Workshop - Identity | Microsoft Learn
+description: Learn about the Identity pillar in the Microsoft Zero Trust Workshop
 canonicalUrl: https://learn.microsoft.com/en-us/security/zero-trust/workshop-zero-trust-identity
+platformId: 5f4962e3-773d-360d-c225-2091a5e12744
+locale: en-us
 uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 breadcrumb_path: /security/breadcrumb/toc.json
 feedback_system: Standard
 feedback_help_link_type: ''
 ms.author: mas
 author: MarkSimos
-description: Learn about the Identity pillar in the Microsoft Zero Trust Workshop
-ms.date: 2026-11-12T00:00:00.0000000Z
+ms.date: 2026-11-12T00:00:00Z
 ms.service: security
 ms.subservice: zero-trust
 ms.topic: concept-article
-locale: en-us
 document_id: 2360449d-545d-2f82-adb2-b356b9d75452
 document_version_independent_id: 2360449d-545d-2f82-adb2-b356b9d75452
 original_content_git_url: https://github.com/MicrosoftDocs/security-pr/blob/live/security-docs/zero-trust/workshop-zero-trust-identity.md
 site_name: Docs
 depot_name: MSDN.security-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.security-docs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_url: ''
 asset_id: zero-trust/workshop-zero-trust-identity
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: security-docs/zero-trust/workshop-zero-trust-identity.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-platformId: 5f4962e3-773d-360d-c225-2091a5e12744
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/security/blob/main/security-docs/zero-trust/workshop-zero-trust-identity.md
 ---
 
-# Microsoft Zero Trust Workshop - Identity | Microsoft Learn
+# Microsoft Zero Trust Workshop - Identity
 
 Identity is the foundational control plane for Zero Trust. Every access decision begins by verifying the identity, evaluating the request context, and enforcing the least privilege required to access an application, device, workload, or data resource.
 

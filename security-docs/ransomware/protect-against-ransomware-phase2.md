@@ -1,8 +1,11 @@
 ---
-layout: Conceptual
 title: Limit the impact that ransomware attacks can have | Microsoft Learn
+description: How to prevent ransomware attacks by protecting privileged roles in your organization and limiting the scope of damage a cybercriminal attacker can do.
 canonicalUrl: https://learn.microsoft.com/en-us/security/ransomware/protect-against-ransomware-phase2
+platformId: 00dceb55-fbbd-c3b2-a1c6-3fe59feab8f7
+locale: en-us
 uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 breadcrumb_path: /security/breadcrumb/toc.json
 feedback_system: Standard
 feedback_help_link_type: ''
@@ -11,40 +14,27 @@ author: poliveria
 manager: orspodek
 ms.service: security
 ms.subservice: ''
-ms.date: 2024-10-16T00:00:00.0000000Z
+ms.date: 2024-10-16T00:00:00Z
 ms.topic: best-practice
-ms.collection:
-- msftsolution-ransomware
+ms.collection: msftsolution-ransomware
 ms.custom: cx-rw
-description: How to prevent ransomware attacks by protecting privileged roles in your organization and limiting the scope of damage a cybercriminal attacker can do.
-locale: en-us
 document_id: 155db32e-33d8-299e-a081-0ae7e190ed5d
 document_version_independent_id: 155db32e-33d8-299e-a081-0ae7e190ed5d
 original_content_git_url: https://github.com/MicrosoftDocs/security-pr/blob/live/security-docs/ransomware/protect-against-ransomware-phase2.md
 site_name: Docs
 depot_name: MSDN.security-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.security-docs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_url: ''
 asset_id: ransomware/protect-against-ransomware-phase2
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: security-docs/ransomware/protect-against-ransomware-phase2.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://authoring-docs-microsoft.poolparty.biz/devrel/07bb3e10-d135-43ff-bc8b-360497cb39fa
-- https://authoring-docs-microsoft.poolparty.biz/devrel/6ab06385-661e-4214-8870-bbe4071c960d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://authoring-docs-microsoft.poolparty.biz/devrel/12e559b9-eaf6-4aee-9af7-62334e15f863
-- https://authoring-docs-microsoft.poolparty.biz/devrel/131ba09e-4280-4ae7-8622-1f9f1c0daad1
-platformId: 00dceb55-fbbd-c3b2-a1c6-3fe59feab8f7
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/security/blob/main/security-docs/ransomware/protect-against-ransomware-phase2.md
 ---
 
-# Limit the impact that ransomware attacks can have | Microsoft Learn
+# Limit the impact that ransomware attacks can have
 
 The next step to limit the impact of ransomware attacks is to *protect privileged roles* -- the kind of jobs where people handle a lot of privileged information in an organization.
 

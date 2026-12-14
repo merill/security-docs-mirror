@@ -1,45 +1,38 @@
 ---
-layout: Conceptual
 title: Security standards and frameworks | Microsoft Learn
+description: Learn how to use the Microsoft Security Adoption Framework (SAF) to align security work with security standards and frameworks and connect it to practical security guidance and technology implementation.
 canonicalUrl: https://learn.microsoft.com/en-us/security/zero-trust/security-standards-and-frameworks
+platformId: d11afc9b-2e3f-b03f-815a-8e5a2af64e65
+locale: en-us
 uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 breadcrumb_path: /security/breadcrumb/toc.json
 feedback_system: Standard
 feedback_help_link_type: ''
 ms.author: mas
 author: MarkSimos
-description: Learn how to use the Microsoft Security Adoption Framework (SAF) to align security work with security standards and frameworks and connect it to practical security guidance and technology implementation.
-ms.date: 2026-11-10T00:00:00.0000000Z
+ms.date: 2026-11-10T00:00:00Z
 ai-usage: ai-assisted
 ms.service: security
 ms.subservice: zero-trust
 ms.topic: concept-article
-locale: en-us
 document_id: 6e354630-7374-0fb4-27ca-81358a98fff9
 document_version_independent_id: 6e354630-7374-0fb4-27ca-81358a98fff9
 original_content_git_url: https://github.com/MicrosoftDocs/security-pr/blob/live/security-docs/zero-trust/security-standards-and-frameworks.md
 site_name: Docs
 depot_name: MSDN.security-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.security-docs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_url: ''
 asset_id: zero-trust/security-standards-and-frameworks
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: security-docs/zero-trust/security-standards-and-frameworks.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0661002d-4d3e-4257-b5a8-1276befa15d4
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://authoring-docs-microsoft.poolparty.biz/devrel/05df39fb-4203-4146-99d8-5ff1e833520c
-platformId: d11afc9b-2e3f-b03f-815a-8e5a2af64e65
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/security/blob/main/security-docs/zero-trust/security-standards-and-frameworks.md
 ---
 
-# Security standards and frameworks | Microsoft Learn
+# Security standards and frameworks
 
 Security standards and frameworks help organizations define security objectives, practices, and requirements. The Microsoft Security Adoption Framework (SAF) helps translate these standards and frameworks into coordinated security work across business, technology, and security roles and connects that work to technology implementation. You don't need to adopt SAF instead of an existing standard or framework. SAF can help translate the objectives and requirements you already use into coordinated security work and technology implementation.
 

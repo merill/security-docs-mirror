@@ -1,45 +1,39 @@
 ---
-layout: Conceptual
 title: Microsoft identity consent framework API protection example | Microsoft Learn
+description: Design a permissions and consent strategy that provides the best user experience when you implement least privilege.
 canonicalUrl: https://learn.microsoft.com/en-us/security/zero-trust/develop/protected-api-example
+platformId: 077c5913-1dd8-2585-1d33-b69ae680fc54
+locale: en-us
 uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 breadcrumb_path: /security/breadcrumb/toc.json
 feedback_system: Standard
 feedback_help_link_type: ''
 ms.author: jricketts
 author: janicericketts
-description: Design a permissions and consent strategy that provides the best user experience when you implement least privilege.
 ms.subservice: zero-trust
 ms.topic: concept-article
-ms.date: 2025-02-24T00:00:00.0000000Z
+ms.date: 2025-02-24T00:00:00Z
 ms.custom: template-concept
 ms.service: security
-ms.collection:
-- zerotrust-dev
-locale: en-us
+ms.collection: zerotrust-dev
 document_id: 8543ebf5-6afd-ba15-9259-c94f06b8971c
 document_version_independent_id: 8543ebf5-6afd-ba15-9259-c94f06b8971c
 original_content_git_url: https://github.com/MicrosoftDocs/security-pr/blob/live/security-docs/zero-trust/develop/protected-api-example.md
 site_name: Docs
 depot_name: MSDN.security-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.security-docs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_url: ''
 asset_id: zero-trust/develop/protected-api-example
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: security-docs/zero-trust/develop/protected-api-example.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5fc61396-d075-4560-aece-fdbda73d243f
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/ad9437c1-8cda-4537-ad69-b4b263652e13
-platformId: 077c5913-1dd8-2585-1d33-b69ae680fc54
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/security/blob/main/security-docs/zero-trust/develop/protected-api-example.md
 ---
 
-# Microsoft identity consent framework API protection example | Microsoft Learn
+# Microsoft identity consent framework API protection example
 
 This article can help you, as a developer, to design your [application permissions strategy](developer-strategy-application-permissions) to provide [least privilege](overview). Before proceeding, see the [API protection](protect-api) article to learn best practices for registration, permissions, and access.
 

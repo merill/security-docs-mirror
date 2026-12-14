@@ -1,16 +1,18 @@
 ---
-layout: Conceptual
 title: Step 7. Implement data loss prevention (DLP) with information protection capabilities | Microsoft Learn
+description: Implement Endpoint DLP by working with your data security and privacy team to create DLP policies for your organization.
 canonicalUrl: https://learn.microsoft.com/en-us/security/zero-trust/manage-devices-with-intune-dlp-mip
+platformId: b87d8048-f5e7-8153-6904-624c5ca9e399
+locale: en-us
 uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 breadcrumb_path: /security/breadcrumb/toc.json
 feedback_system: Standard
 feedback_help_link_type: ''
 ms.author: raynew
 author: rayne-wiselman
-description: Implement Endpoint DLP by working with your data security and privacy team to create DLP policies for your organization.
 ms.subservice: zero-trust
-ms.date: 2025-02-28T00:00:00.0000000Z
+ms.date: 2025-02-28T00:00:00Z
 ms.topic: how-to
 ms.service: security
 ms.localizationpriority: high
@@ -23,36 +25,25 @@ ms.collection:
 - m365solution-managedevices
 - m365solution-scenario
 - zerotrust-solution
-ms.custom: 
-keywords: 
-locale: en-us
+ms.custom: ''
+keywords: ''
 document_id: 9f1bc20d-bb9a-ecec-048f-e8b640cfd7b5
 document_version_independent_id: 9f1bc20d-bb9a-ecec-048f-e8b640cfd7b5
 original_content_git_url: https://github.com/MicrosoftDocs/security-pr/blob/live/security-docs/zero-trust/manage-devices-with-intune-dlp-mip.md
 site_name: Docs
 depot_name: MSDN.security-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.security-docs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_url: ''
 asset_id: zero-trust/manage-devices-with-intune-dlp-mip
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: security-docs/zero-trust/manage-devices-with-intune-dlp-mip.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://authoring-docs-microsoft.poolparty.biz/devrel/57eae111-0f3b-497e-be07-450fd1409dea
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/19ec6774-09b8-473e-a17e-b17b518bbad7
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ac8bf8ab-8134-4c9a-9f2e-58b31575b492
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ade36b61-c646-4bd8-87ee-f3a843461962
-platformId: b87d8048-f5e7-8153-6904-624c5ca9e399
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/security/blob/main/security-docs/zero-trust/manage-devices-with-intune-dlp-mip.md
 ---
 
-# Step 7. Implement data loss prevention (DLP) with information protection capabilities | Microsoft Learn
+# Step 7. Implement data loss prevention (DLP) with information protection capabilities
 
 If your organization has already put the time into understanding your data, developing a data sensitivity schema, and applying the schema, you might be ready to extend elements of this schema to endpoints by using Microsoft Purview Data Loss Prevention (DLP) policies.
 

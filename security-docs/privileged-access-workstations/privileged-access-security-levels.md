@@ -1,47 +1,38 @@
 ---
-layout: Conceptual
 title: Securing privileged access security levels - Privileged access | Microsoft Learn
+description: Defining the security levels of a privileged access strategy
 canonicalUrl: https://learn.microsoft.com/en-us/security/privileged-access-workstations/privileged-access-security-levels
+platformId: 993fe9f4-df51-d3bb-1bfb-eb124a3c7827
+locale: en-us
 uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 breadcrumb_path: /security/breadcrumb/toc.json
 feedback_system: None
 feedback_help_link_type: ''
 ms.author: raynew
 author: rayne-wiselman
-description: Defining the security levels of a privileged access strategy
 ms.service: security
 ms.subservice: privileged-access
 ms.topic: concept-article
-ms.date: 2020-12-15T00:00:00.0000000Z
+ms.date: 2020-12-15T00:00:00Z
 ms.reviewer: mas
-locale: en-us
 document_id: a6136b95-b4df-a1c2-c1d5-b1fac3fcb5df
 document_version_independent_id: a6136b95-b4df-a1c2-c1d5-b1fac3fcb5df
 original_content_git_url: https://github.com/MicrosoftDocs/security-pr/blob/live/security-docs/privileged-access-workstations/privileged-access-security-levels.md
 site_name: Docs
 depot_name: MSDN.security-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.security-docs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_url: ''
 asset_id: privileged-access-workstations/privileged-access-security-levels
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: security-docs/privileged-access-workstations/privileged-access-security-levels.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43093068-2dda-408b-b3fe-dfd705c84f78
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8e3fdb08-a059-4277-98f6-c0e21e940707
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c0439c36-80e3-415f-8e4c-6951e3f1b136
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/e453d60d-ba7e-43bc-8028-ec38e6b62512
-- https://authoring-docs-microsoft.poolparty.biz/devrel/88291526-9c74-4f87-878c-de0a82134421
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/2812d699-d85f-4a7f-839d-44e218b35d24
-platformId: 993fe9f4-df51-d3bb-1bfb-eb124a3c7827
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/security/blob/main/security-docs/privileged-access-workstations/privileged-access-security-levels.md
 ---
 
-# Securing privileged access security levels - Privileged access | Microsoft Learn
+# Securing privileged access security levels - Privileged access
 
 This document describes the security levels of a [privileged access strategy](privileged-access-strategy) For a roadmap on how to adopt this strategy, see the [rapid modernization plan (RaMP)](security-rapid-modernization-plan). For implementation guidance, see [privileged access deployment](privileged-access-deployment)
 

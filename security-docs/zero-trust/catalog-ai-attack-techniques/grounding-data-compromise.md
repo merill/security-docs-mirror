@@ -1,47 +1,38 @@
 ---
-layout: Conceptual
 title: 14. Grounding Data Compromise (Retrieval Layer) | Microsoft Learn
+description: Explains how attackers can tamper with retrieval sources, embeddings, or indexes to poison AI grounding data, and the controls needed to protect the retrieval layer.
 canonicalUrl: https://learn.microsoft.com/en-us/security/zero-trust/catalog-ai-attack-techniques/grounding-data-compromise
+platformId: d8e904bd-8f9f-3463-63b9-51d0d0927204
+locale: en-us
 uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 breadcrumb_path: /security/breadcrumb/toc.json
 feedback_system: Standard
 feedback_help_link_type: ''
 ms.author: ridive
 author: richarddiver-ms
-description: Explains how attackers can tamper with retrieval sources, embeddings, or indexes to poison AI grounding data, and the controls needed to protect the retrieval layer.
-ms.date: 2026-07-28T00:00:00.0000000Z
+ms.date: 2026-07-28T00:00:00Z
 ms.custom: msecd-doc-authoring-1012
 ms.topic: concept-article
 ms.service: security
 ms.subservice: zero-trust
-locale: en-us
 document_id: 5163a268-7a5f-88db-36ab-46da0354a321
 document_version_independent_id: 5163a268-7a5f-88db-36ab-46da0354a321
 original_content_git_url: https://github.com/MicrosoftDocs/security-pr/blob/live/security-docs/zero-trust/catalog-ai-attack-techniques/grounding-data-compromise.md
 site_name: Docs
 depot_name: MSDN.security-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.security-docs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_url: ''
 asset_id: zero-trust/catalog-ai-attack-techniques/grounding-data-compromise
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: security-docs/zero-trust/catalog-ai-attack-techniques/grounding-data-compromise.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/07bb3e10-d135-43ff-bc8b-360497cb39fa
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/062d60c9-ee0f-402e-a046-b4e67c3572d6
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9d7be3ef-f27c-4c7f-9eba-67c3cd429995
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/12e559b9-eaf6-4aee-9af7-62334e15f863
-- https://authoring-docs-microsoft.poolparty.biz/devrel/17d3b3f6-a66e-4c69-9774-14a73c38e669
-- https://authoring-docs-microsoft.poolparty.biz/devrel/feeb50f3-b677-44f9-b3a6-5f2f58182b0d
-platformId: d8e904bd-8f9f-3463-63b9-51d0d0927204
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/security/blob/main/security-docs/zero-trust/catalog-ai-attack-techniques/grounding-data-compromise.md
 ---
 
-# 14. Grounding Data Compromise (Retrieval Layer) | Microsoft Learn
+# 14. Grounding Data Compromise (Retrieval Layer)
 
 LLM‑powered systems increasingly rely on *grounding data –* retrieved documents, embeddings, public knowledge sources, internal wikis, and vector databases – to enhance accuracy, reduce hallucinations, and support agentic reasoning. However, this retrieval pipeline introduces a critical attack surface: if an attacker can tamper with any component of the grounding layer, the AI will confidently produce poisoned or misleading responses.
 

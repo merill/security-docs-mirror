@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: Improve posture to get ready for AI | Microsoft Learn
+description: Improve AI readiness by managing devices, reducing reachable exposure, securing software, and connecting prioritized implementation work to SAF.
 canonicalUrl: https://learn.microsoft.com/en-us/security/zero-trust/prioritizing-defense/improve-posture-to-get-ready-for-ai
+platformId: 9468f777-9d7a-e6c6-ecd3-0912a652c45d
+locale: en-us
 uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 breadcrumb_path: /security/breadcrumb/toc.json
 feedback_system: Standard
 feedback_help_link_type: ''
 ms.author: raynew
 author: rayne-wiselman
-description: Improve AI readiness by managing devices, reducing reachable exposure, securing software, and connecting prioritized implementation work to SAF.
-ms.date: 2026-11-06T00:00:00.0000000Z
+ms.date: 2026-11-06T00:00:00Z
 ms.service: security
 ms.subservice: zero-trust
 ms.topic: concept-article
 ms.custom: msecd-doc-authoring-1028
 ai-usage: ai-assisted
-locale: en-us
 document_id: 996e97b9-a8b4-cbeb-2a53-9e5b0764dcc6
 document_version_independent_id: 996e97b9-a8b4-cbeb-2a53-9e5b0764dcc6
 original_content_git_url: https://github.com/MicrosoftDocs/security-pr/blob/live/security-docs/zero-trust/prioritizing-defense/improve-posture-to-get-ready-for-ai.md
 site_name: Docs
 depot_name: MSDN.security-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.security-docs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_url: ''
 asset_id: zero-trust/prioritizing-defense/improve-posture-to-get-ready-for-ai
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: security-docs/zero-trust/prioritizing-defense/improve-posture-to-get-ready-for-ai.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/e9e4163d-5abc-4b31-8602-bd8826f5d740
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/062d60c9-ee0f-402e-a046-b4e67c3572d6
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://authoring-docs-microsoft.poolparty.biz/devrel/a225912b-c498-48b4-a85f-d3e64981cbdc
-- https://authoring-docs-microsoft.poolparty.biz/devrel/17d3b3f6-a66e-4c69-9774-14a73c38e669
-platformId: 9468f777-9d7a-e6c6-ecd3-0912a652c45d
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/security/blob/main/security-docs/zero-trust/prioritizing-defense/improve-posture-to-get-ready-for-ai.md
 ---
 
-# Improve posture to get ready for AI | Microsoft Learn
+# Improve posture to get ready for AI
 
 Improving posture to get ready for AI means establishing a defensible device, application, data, software, and infrastructure baseline before AI systems and agents inherit the environment. The work reduces reachable attack surface, closes common control gaps, and prioritizes remediation where it reduces the most business risk.
 

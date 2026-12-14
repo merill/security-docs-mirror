@@ -1,15 +1,17 @@
 ---
-layout: Conceptual
 title: Apply Zero Trust principles to Azure Virtual Desktop | Microsoft Learn
+description: Learn how to secure an Azure Virtual Desktop deployment with Zero Trust principles.
 canonicalUrl: https://learn.microsoft.com/en-us/security/zero-trust/azure-infrastructure-avd
+platformId: 73ce0c8e-c2ec-efa3-7337-279247f8a483
+locale: en-us
 uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 breadcrumb_path: /security/breadcrumb/toc.json
 feedback_system: Standard
 feedback_help_link_type: ''
 ms.author: raynew
 author: rayne-wiselman
-description: Learn how to secure an Azure Virtual Desktop deployment with Zero Trust principles.
-ms.date: 2025-05-06T00:00:00.0000000Z
+ms.date: 2025-05-06T00:00:00Z
 ms.service: security
 ms.subservice: zero-trust
 ms.topic: how-to
@@ -18,34 +20,23 @@ ms.collection:
 - msftsolution-scenario
 - zerotrust-solution
 - zerotrust-azure
-locale: en-us
 document_id: 18791b4c-ec32-3c53-6ed9-21dd2aff67ff
 document_version_independent_id: 18791b4c-ec32-3c53-6ed9-21dd2aff67ff
 original_content_git_url: https://github.com/MicrosoftDocs/security-pr/blob/live/security-docs/zero-trust/azure-infrastructure-avd.md
 site_name: Docs
 depot_name: MSDN.security-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.security-docs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_url: ''
 asset_id: zero-trust/azure-infrastructure-avd
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: security-docs/zero-trust/azure-infrastructure-avd.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/7814ca69-56be-4667-8a46-86327796c328
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f15dfcd0-2664-48ba-bb88-f1f86eadbfd1
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-platformId: 73ce0c8e-c2ec-efa3-7337-279247f8a483
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/security/blob/main/security-docs/zero-trust/azure-infrastructure-avd.md
 ---
 
-# Apply Zero Trust principles to Azure Virtual Desktop | Microsoft Learn
+# Apply Zero Trust principles to Azure Virtual Desktop
 
 This article provides steps to apply the [principles of Zero Trust](zero-trust-overview) to an Azure Virtual Desktop deployment in the following ways:
 

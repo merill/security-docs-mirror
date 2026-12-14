@@ -1,43 +1,36 @@
 ---
-layout: Conceptual
 title: April 2021 Deployment Notice - Microsoft Trusted Root Program | Microsoft Learn
+description: This document provides details about the changes made in April 2021 to the root store.
 canonicalUrl: https://learn.microsoft.com/en-us/security/trusted-root/2021/april2021
+platformId: 26e275cf-f0cc-cfdd-1b31-8c5d81bdaeda
+locale: en-us
 uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 breadcrumb_path: /security/breadcrumb/toc.json
 feedback_system: Standard
 feedback_help_link_type: ''
 ms.author: hasokol
 author: hasokol-ms
-description: This document provides details about the changes made in April 2021 to the root store.
-ms.date: 2022-06-03T00:00:00.0000000Z
+ms.date: 2022-06-03T00:00:00Z
 ms.service: azure-information-protection
 ms.topic: release-notes
-locale: en-us
 document_id: 4e6023ef-d343-2a61-5053-8f911f81984f
 document_version_independent_id: 4e6023ef-d343-2a61-5053-8f911f81984f
 original_content_git_url: https://github.com/MicrosoftDocs/security-pr/blob/live/security-docs/trusted-root/2021/April2021.md
 site_name: Docs
 depot_name: MSDN.security-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.security-docs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_url: ''
 asset_id: trusted-root/2021/april2021
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: security-docs/trusted-root/2021/April2021.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/65ca8d99-bbc4-4d52-a348-666fc2eb372e
-- https://authoring-docs-microsoft.poolparty.biz/devrel/000aaee4-f890-4b0a-bd33-24fb2aefa882
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/46e3e84d-7df1-440c-800c-0ff8f1f8f41c
-- https://authoring-docs-microsoft.poolparty.biz/devrel/57828563-e363-48c1-ac42-c4d23fb7ba52
-platformId: 26e275cf-f0cc-cfdd-1b31-8c5d81bdaeda
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/security/blob/main/security-docs/trusted-root/2021/April2021.md
 ---
 
-# April 2021 Deployment Notice - Microsoft Trusted Root Program | Microsoft Learn
+# April 2021 Deployment Notice - Microsoft Trusted Root Program
 
 On Thursday, April 29, 2021, Microsoft released an update to the Microsoft Trusted Root Certificate Program.
 

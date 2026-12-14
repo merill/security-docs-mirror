@@ -1,42 +1,37 @@
 ---
-layout: Conceptual
 title: Microsoft Security Adoption Framework (SAF) | Microsoft Learn
+description: Learn how the Microsoft Security Adoption Framework (SAF) connects business priorities, risk, Zero Trust principles, security disciplines, technologies, and implementation guidance.
 canonicalUrl: https://learn.microsoft.com/en-us/security/zero-trust/security-adoption-model
+platformId: 6696170c-5817-ab69-cc8d-a91ceaec420b
+locale: en-us
 uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 breadcrumb_path: /security/breadcrumb/toc.json
 feedback_system: Standard
 feedback_help_link_type: ''
 ms.author: mas
 author: MarkSimos
-description: Learn how the Microsoft Security Adoption Framework (SAF) connects business priorities, risk, Zero Trust principles, security disciplines, technologies, and implementation guidance.
-ms.date: 2026-11-06T00:00:00.0000000Z
+ms.date: 2026-11-06T00:00:00Z
 ms.service: security
 ms.subservice: zero-trust
 ms.topic: concept-article
-locale: en-us
 document_id: 75fc3d02-2483-9165-b604-90e1e61a3769
 document_version_independent_id: 75fc3d02-2483-9165-b604-90e1e61a3769
 original_content_git_url: https://github.com/MicrosoftDocs/security-pr/blob/live/security-docs/zero-trust/security-adoption-model.md
 site_name: Docs
 depot_name: MSDN.security-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.security-docs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_url: ''
 asset_id: zero-trust/security-adoption-model
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: security-docs/zero-trust/security-adoption-model.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 6696170c-5817-ab69-cc8d-a91ceaec420b
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/security/blob/main/security-docs/zero-trust/security-adoption-model.md
 ---
 
-# Microsoft Security Adoption Framework (SAF) | Microsoft Learn
+# Microsoft Security Adoption Framework (SAF)
 
 The Microsoft Security Adoption Framework (SAF) is a practical operating model for turning business priorities, risk, and Zero Trust principles into coordinated action. It connects business, technology, and security roles across strategy, architecture, implementation, and operations.
 

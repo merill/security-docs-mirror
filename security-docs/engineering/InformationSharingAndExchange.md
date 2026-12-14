@@ -1,45 +1,36 @@
 ---
-layout: Conceptual
 title: Information Sharing and Exchange | Microsoft Learn
+description: This document provides details of the Information Sharing and Exchange (ISE) offering that enables Microsoft to share and exchange materials related to Microsoft products and services.
 canonicalUrl: https://learn.microsoft.com/en-us/security/engineering/informationsharingandexchange
+platformId: 1fb0ecc8-f7fc-3ed8-23a5-b75b284c1af0
+locale: en-us
 uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 breadcrumb_path: /security/breadcrumb/toc.json
 feedback_system: Standard
 feedback_help_link_type: ''
 ms.author: laramiller
 author: laramillermsft
-description: This document provides details of the Information Sharing and Exchange (ISE) offering that enables Microsoft to share and exchange materials related to Microsoft products and services.
-ms.date: 2023-11-20T00:00:00.0000000Z
+ms.date: 2023-11-20T00:00:00Z
 ms.service: security
 ms.topic: feature-guide
-locale: en-us
 document_id: b744576b-955b-fa11-0096-cf9accb285ac
 document_version_independent_id: b744576b-955b-fa11-0096-cf9accb285ac
 original_content_git_url: https://github.com/MicrosoftDocs/security-pr/blob/live/security-docs/engineering/InformationSharingAndExchange.md
 site_name: Docs
 depot_name: MSDN.security-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.security-docs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_url: ''
 asset_id: engineering/informationsharingandexchange
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: security-docs/engineering/InformationSharingAndExchange.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2624a017-7337-44fa-9494-a407bb0e59fa
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://authoring-docs-microsoft.poolparty.biz/devrel/7cf8f81d-2989-4e5d-aa91-5191d10a3323
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/a438284e-c3c3-4c36-ab0b-aa7c244b912c
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1cb9c90f-9a3f-4389-8367-0a20c542621f
-platformId: 1fb0ecc8-f7fc-3ed8-23a5-b75b284c1af0
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/security/blob/main/security-docs/engineering/InformationSharingAndExchange.md
 ---
 
-# Information Sharing and Exchange | Microsoft Learn
+# Information Sharing and Exchange
 
 The mission of Microsoft’s Government Security Program (GSP) is to build trust through transparency. Since the program’s inception in 2003, Microsoft has provided visibility into our technology and security artifacts, which governments and international organizations can use to help protect themselves and their citizens. The Information Sharing and Exchange offering enables Microsoft to share and exchange materials about security threats, vulnerabilities, anomalous behavior, malware information, and security issues against or related to Microsoft products and services.
 

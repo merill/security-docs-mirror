@@ -1,41 +1,36 @@
 ---
-layout: Conceptual
 title: Threat Modeling AI/ML Systems and Dependencies | Microsoft Learn
+description: Threat Mitigation/Security Feature Technical Guidance
 canonicalUrl: https://learn.microsoft.com/en-us/security/engineering/threat-modeling-aiml
+platformId: e61bbb92-4217-b49b-6931-c3acb83d02f7
+locale: en-us
 uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 breadcrumb_path: /security/breadcrumb/toc.json
 feedback_system: Standard
 feedback_help_link_type: ''
 ms.author: raynew
 author: rayne-wiselman
-description: Threat Mitigation/Security Feature Technical Guidance
-ms.date: 2025-03-12T00:00:00.0000000Z
+ms.date: 2025-03-12T00:00:00Z
 ms.topic: best-practice
 ms.service: security
-locale: en-us
 document_id: 3cd75a80-886d-1a04-a961-4494e74d696c
 document_version_independent_id: 3cd75a80-886d-1a04-a961-4494e74d696c
 original_content_git_url: https://github.com/MicrosoftDocs/security-pr/blob/live/security-docs/engineering/Threat-modeling-aiml.md
 site_name: Docs
 depot_name: MSDN.security-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.security-docs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_url: ''
 asset_id: engineering/threat-modeling-aiml
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: security-docs/engineering/Threat-modeling-aiml.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d6f38669-3d05-40f2-afd8-e49f7dd20884
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/55265cca-de9b-48dc-a77a-9047cc39a575
-platformId: e61bbb92-4217-b49b-6931-c3acb83d02f7
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/security/blob/main/security-docs/engineering/Threat-modeling-aiml.md
 ---
 
-# Threat Modeling AI/ML Systems and Dependencies | Microsoft Learn
+# Threat Modeling AI/ML Systems and Dependencies
 
 By Andrew Marshall, Jugal Parikh, Emre Kiciman and Ram Shankar Siva Kumar
 

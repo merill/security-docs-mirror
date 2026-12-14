@@ -1,45 +1,39 @@
 ---
-layout: Conceptual
 title: Developer and administrator responsibilities | Microsoft Learn
+description: Learn what IT Pros need from developers and what developers need from them to streamline Zero Trust development workflows.
 canonicalUrl: https://learn.microsoft.com/en-us/security/zero-trust/develop/identity-developer-administrator-responsibilities
+platformId: f673f852-b650-bda1-9ce8-462f4445ada3
+locale: en-us
 uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 breadcrumb_path: /security/breadcrumb/toc.json
 feedback_system: Standard
 feedback_help_link_type: ''
 ms.author: jricketts
 author: janicericketts
-description: Learn what IT Pros need from developers and what developers need from them to streamline Zero Trust development workflows.
 ms.subservice: zero-trust
 ms.topic: best-practice
 ms.service: security
-ms.date: 2025-02-24T00:00:00.0000000Z
+ms.date: 2025-02-24T00:00:00Z
 ms.custom: template-concept
-ms.collection:
-- zerotrust-dev
-locale: en-us
+ms.collection: zerotrust-dev
 document_id: 9e88ab37-6ef7-0176-384a-e431e1a9b8fe
 document_version_independent_id: 9e88ab37-6ef7-0176-384a-e431e1a9b8fe
 original_content_git_url: https://github.com/MicrosoftDocs/security-pr/blob/live/security-docs/zero-trust/develop/identity-developer-administrator-responsibilities.md
 site_name: Docs
 depot_name: MSDN.security-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.security-docs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_url: ''
 asset_id: zero-trust/develop/identity-developer-administrator-responsibilities
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: security-docs/zero-trust/develop/identity-developer-administrator-responsibilities.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-platformId: f673f852-b650-bda1-9ce8-462f4445ada3
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/security/blob/main/security-docs/zero-trust/develop/identity-developer-administrator-responsibilities.md
 ---
 
-# Developer and administrator responsibilities | Microsoft Learn
+# Developer and administrator responsibilities
 
 When you create applications in the Microsoft identity platform, work with IT Professionals who have administrator privileges in Microsoft Entra ID to enable your applications to take full advantage of the Microsoft identity platform. Know what your IT Pros need from you and what you need from them to streamline your Zero Trust development workflow.
 

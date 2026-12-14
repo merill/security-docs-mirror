@@ -1,45 +1,38 @@
 ---
-layout: Conceptual
 title: Enhanced Security Admin Environment (ESAE) architecture mainstream retirement - Privileged access | Microsoft Learn
+description: Retiring the red forest as a legacy security mechanism
 canonicalUrl: https://learn.microsoft.com/en-us/security/privileged-access-workstations/esae-retirement
+platformId: 9a296adb-f3c8-c286-248e-15d495301da7
+locale: en-us
 uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 breadcrumb_path: /security/breadcrumb/toc.json
 feedback_system: None
 feedback_help_link_type: ''
 ms.author: raynew
 author: rayne-wiselman
-description: Retiring the red forest as a legacy security mechanism
 ms.service: security
 ms.subservice: privileged-access
 ms.topic: reference
-ms.date: 2023-02-14T00:00:00.0000000Z
+ms.date: 2023-02-14T00:00:00Z
 ms.reviewer: mas, caseykahsen
-locale: en-us
 document_id: 81b5917d-eee4-0ac6-2d5e-75dc354c7c5d
 document_version_independent_id: 81b5917d-eee4-0ac6-2d5e-75dc354c7c5d
 original_content_git_url: https://github.com/MicrosoftDocs/security-pr/blob/live/security-docs/privileged-access-workstations/esae-retirement.md
 site_name: Docs
 depot_name: MSDN.security-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.security-docs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_url: ''
 asset_id: privileged-access-workstations/esae-retirement
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: security-docs/privileged-access-workstations/esae-retirement.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/37da4cc9-0cfc-42a9-ba5e-805706b01ef8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3661fb96-d414-4a4e-b7ad-9370637790dd
-platformId: 9a296adb-f3c8-c286-248e-15d495301da7
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/security/blob/main/security-docs/privileged-access-workstations/esae-retirement.md
 ---
 
-# Enhanced Security Admin Environment (ESAE) architecture mainstream retirement - Privileged access | Microsoft Learn
+# Enhanced Security Admin Environment (ESAE) architecture mainstream retirement - Privileged access
 
 The Enhanced Security Admin Environment (ESAE) architecture (often referred to as red forest, admin forest, or hardened forest) is a legacy approach to provide a secure environment for Windows Server Active Directory (AD) administrator identities.
 

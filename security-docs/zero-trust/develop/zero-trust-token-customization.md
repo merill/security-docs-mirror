@@ -1,49 +1,39 @@
 ---
-layout: Conceptual
 title: Customize Microsoft Entra tokens | Microsoft Learn
+description: Learn about information in Microsoft Entra tokens and how to customize tokens to improve flexibility and control.
 canonicalUrl: https://learn.microsoft.com/en-us/security/zero-trust/develop/zero-trust-token-customization
+platformId: fda8acfa-ed2b-d9a4-3710-aa56f9759280
+locale: en-us
 uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 breadcrumb_path: /security/breadcrumb/toc.json
 feedback_system: Standard
 feedback_help_link_type: ''
 ms.author: jricketts
 author: janicericketts
-description: Learn about information in Microsoft Entra tokens and how to customize tokens to improve flexibility and control.
 ms.subservice: zero-trust
 ms.topic: concept-article
-ms.date: 2025-02-24T00:00:00.0000000Z
+ms.date: 2025-02-24T00:00:00Z
 ms.custom: template-concept
 ms.service: security
-ms.collection:
-- zerotrust-dev
-locale: en-us
+ms.collection: zerotrust-dev
 document_id: 27ab8b6a-356e-a206-9497-dae9db2e8b10
 document_version_independent_id: 27ab8b6a-356e-a206-9497-dae9db2e8b10
 original_content_git_url: https://github.com/MicrosoftDocs/security-pr/blob/live/security-docs/zero-trust/develop/zero-trust-token-customization.md
 site_name: Docs
 depot_name: MSDN.security-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.security-docs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_url: ''
 asset_id: zero-trust/develop/zero-trust-token-customization
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: security-docs/zero-trust/develop/zero-trust-token-customization.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5fc61396-d075-4560-aece-fdbda73d243f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://authoring-docs-microsoft.poolparty.biz/devrel/ad9437c1-8cda-4537-ad69-b4b263652e13
-platformId: fda8acfa-ed2b-d9a4-3710-aa56f9759280
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/security/blob/main/security-docs/zero-trust/develop/zero-trust-token-customization.md
 ---
 
-# Customize Microsoft Entra tokens | Microsoft Learn
+# Customize Microsoft Entra tokens
 
 As a developer, your primary interaction with Microsoft Entra ID is in requesting a token to identify the user. You also request a token to get authorization to call a web API. The web API token determines what that API can do when it services a particular request. In this article, you learn about the information that you can receive in tokens and how you can customize tokens. These [Zero Trust](overview) developer best practices improve flexibility and control while [increasing application security with least privilege](/en-us/entra/identity-platform/secure-least-privileged-access).
 

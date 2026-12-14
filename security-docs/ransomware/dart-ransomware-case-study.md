@@ -1,8 +1,11 @@
 ---
-layout: Conceptual
 title: Microsoft Incident Response ransomware case study | Microsoft Learn
+description: Understand how the Microsoft Incident Response team detected and responded to a ransomware attack.
 canonicalUrl: https://learn.microsoft.com/en-us/security/ransomware/dart-ransomware-case-study
+platformId: f86cdeb3-c16e-94c7-14af-e8a18df69f09
+locale: en-us
 uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 breadcrumb_path: /security/breadcrumb/toc.json
 feedback_system: Standard
 feedback_help_link_type: ''
@@ -11,44 +14,31 @@ author: poliveria
 manager: orspodek
 ms.service: security
 ms.subservice: ''
-description: Understand how the Microsoft Incident Response team detected and responded to a ransomware attack.
 keywords: investigation, attack, microsoft threat protection, microsoft 365, search, query, telemetry, security events, antivirus, incident, response, incident response, playbook, guidance, Microsoft Defender XDR
 ms.mktglfcycl: deploy
 ms.sitesec: library
 ms.pagetype: security
-ms.collection:
-- msftsolution-ransomware
+ms.collection: msftsolution-ransomware
 ms.topic: example-scenario
-ms.date: 2024-05-24T00:00:00.0000000Z
+ms.date: 2024-05-24T00:00:00Z
 ms.custom: cx-rw
-locale: en-us
 document_id: cdddaf62-a1e4-e45d-673c-e6a3ee6bc004
 document_version_independent_id: cdddaf62-a1e4-e45d-673c-e6a3ee6bc004
 original_content_git_url: https://github.com/MicrosoftDocs/security-pr/blob/live/security-docs/ransomware/dart-ransomware-case-study.md
 site_name: Docs
 depot_name: MSDN.security-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.security-docs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_url: ''
 asset_id: ransomware/dart-ransomware-case-study
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: security-docs/ransomware/dart-ransomware-case-study.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ddab3cd8-636f-4a91-896e-1c23f399a6bd
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f409bb5d-e203-40c5-9d95-0ee717231beb
-platformId: f86cdeb3-c16e-94c7-14af-e8a18df69f09
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/security/blob/main/security-docs/ransomware/dart-ransomware-case-study.md
 ---
 
-# Microsoft Incident Response ransomware case study | Microsoft Learn
+# Microsoft Incident Response ransomware case study
 
 Human-operated ransomware continues to maintain its position as one of the most impactful cyberattack trends world-wide and is a significant threat that many organizations have faced in recent years. These attacks take advantage of network misconfigurations and thrive on an organization's weak interior security. Although these attacks pose a clear and present danger to organizations and their IT infrastructure and data, they are a [preventable disaster](https://www.microsoft.com/security/blog/2020/03/05/human-operated-ransomware-attacks-a-preventable-disaster/).
 

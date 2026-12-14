@@ -1,8 +1,11 @@
 ---
-layout: Conceptual
 title: How do I discover AI apps and the sensitive data these use in my organization? | Microsoft Learn
+description: How to use Microsoft capabilities to discover AI apps and data use in your environment.
 canonicalUrl: https://learn.microsoft.com/en-us/security/security-for-ai/discover
+platformId: 110a36b8-c496-9de2-b136-7f9e8004aecd
+locale: en-us
 uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 breadcrumb_path: /security/breadcrumb/toc.json
 feedback_system: Standard
 feedback_help_link_type: ''
@@ -11,8 +14,7 @@ author: guywi-ms
 manager: orspodek
 ms.service: security
 ms.subservice: ''
-description: How to use Microsoft capabilities to discover AI apps and data use in your environment.
-ms.date: 2025-04-01T00:00:00.0000000Z
+ms.date: 2025-04-01T00:00:00Z
 ms.update-cycle: 180-days
 ms.topic: concept-article
 ms.collection:
@@ -20,34 +22,23 @@ ms.collection:
 - msftsolution-scenario
 - zerotrust-solution
 - msec-ai-copilot
-locale: en-us
 document_id: a1b270bf-b96d-a5db-d8c7-b8a4f35467c5
 document_version_independent_id: a1b270bf-b96d-a5db-d8c7-b8a4f35467c5
 original_content_git_url: https://github.com/MicrosoftDocs/security-pr/blob/live/security-docs/security-for-ai/discover.md
 site_name: Docs
 depot_name: MSDN.security-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.security-docs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_url: ''
 asset_id: security-for-ai/discover
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: security-docs/security-for-ai/discover.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/46e3c7c4-fe77-4a6e-b40a-44c569819fa5
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/57eae111-0f3b-497e-be07-450fd1409dea
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/d0c6fab8-2d7d-4bb0-bf40-589e08d7c132
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ac8bf8ab-8134-4c9a-9f2e-58b31575b492
-platformId: 110a36b8-c496-9de2-b136-7f9e8004aecd
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/security/blob/main/security-docs/security-for-ai/discover.md
 ---
 
-# How do I discover AI apps and the sensitive data these use in my organization? | Microsoft Learn
+# How do I discover AI apps and the sensitive data these use in my organization?
 
 Generative AI (GenAI) is being adopted at an unprecedented rate as organizations actively engage with or experiment with GenAI in various capacities. Security teams can mitigate and manage risks more effectively by proactively gaining visibility into AI usage within the organization and implementing corresponding controls. This article describes how to discover AI app use within your organization, including assessing the risk to your sensitive data.
 

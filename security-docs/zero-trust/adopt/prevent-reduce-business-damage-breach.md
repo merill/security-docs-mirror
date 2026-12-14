@@ -1,48 +1,38 @@
 ---
-layout: Conceptual
 title: Prevent or reduce business damage from a breach with Zero Trust | Microsoft Learn
+description: Prevent or reduce business damage from a breach with Zero Trust.
 canonicalUrl: https://learn.microsoft.com/en-us/security/zero-trust/adopt/prevent-reduce-business-damage-breach
+platformId: 2087ed1a-bf9e-596b-1fab-b5888140ea8c
+locale: en-us
 uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 breadcrumb_path: /security/breadcrumb/toc.json
 feedback_system: Standard
 feedback_help_link_type: ''
 ms.author: raynew
 author: rayne-wiselman
-description: Prevent or reduce business damage from a breach with Zero Trust.
-ms.date: 2025-05-05T00:00:00.0000000Z
+ms.date: 2025-05-05T00:00:00Z
 ms.service: security
 ms.subservice: zero-trust
 ms.topic: example-scenario
-ms.collection:
-- zerotrust-adopt
-locale: en-us
+ms.collection: zerotrust-adopt
 document_id: 1e475cfc-b27c-1f96-7db0-004babb8c9fa
 document_version_independent_id: 1e475cfc-b27c-1f96-7db0-004babb8c9fa
 original_content_git_url: https://github.com/MicrosoftDocs/security-pr/blob/live/security-docs/zero-trust/adopt/prevent-reduce-business-damage-breach.md
 site_name: Docs
 depot_name: MSDN.security-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.security-docs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_url: ''
 asset_id: zero-trust/adopt/prevent-reduce-business-damage-breach
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: security-docs/zero-trust/adopt/prevent-reduce-business-damage-breach.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c0439c36-80e3-415f-8e4c-6951e3f1b136
-- https://authoring-docs-microsoft.poolparty.biz/devrel/97159432-14a9-4307-a469-d2f2c75f0e33
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/2812d699-d85f-4a7f-839d-44e218b35d24
-- https://authoring-docs-microsoft.poolparty.biz/devrel/50565c62-5f6b-4687-be38-323113c72c2e
-platformId: 2087ed1a-bf9e-596b-1fab-b5888140ea8c
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/security/blob/main/security-docs/zero-trust/adopt/prevent-reduce-business-damage-breach.md
 ---
 
-# Prevent or reduce business damage from a breach with Zero Trust | Microsoft Learn
+# Prevent or reduce business damage from a breach with Zero Trust
 
 As part of Zero Trust adoption guidance, this article describes the business scenario of preventing or reducing business damage from a cybersecurity breach. This scenario addresses the **Assume breach** Zero Trust guiding principle, which includes:
 

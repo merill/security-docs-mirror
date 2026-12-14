@@ -1,49 +1,39 @@
 ---
-layout: Conceptual
 title: What do we mean by Zero Trust compliance? | Microsoft Learn
+description: Get an overview of application security from a developer's perspective to address the guiding principles of Zero Trust.
 canonicalUrl: https://learn.microsoft.com/en-us/security/zero-trust/develop/identity-zero-trust-compliance
+platformId: bb18dbab-d55e-cc3e-5514-fcb6970261e0
+locale: en-us
 uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 breadcrumb_path: /security/breadcrumb/toc.json
 feedback_system: Standard
 feedback_help_link_type: ''
 ms.author: jricketts
 author: janicericketts
-description: Get an overview of application security from a developer's perspective to address the guiding principles of Zero Trust.
 ms.subservice: zero-trust
 ms.topic: concept-article
 ms.service: security
-ms.date: 2025-02-24T00:00:00.0000000Z
+ms.date: 2025-02-24T00:00:00Z
 ms.custom: template-concept
-ms.collection:
-- zerotrust-dev
-locale: en-us
+ms.collection: zerotrust-dev
 document_id: dc1bc1e4-8915-8f98-6d16-4c8b91c5336b
 document_version_independent_id: dc1bc1e4-8915-8f98-6d16-4c8b91c5336b
 original_content_git_url: https://github.com/MicrosoftDocs/security-pr/blob/live/security-docs/zero-trust/develop/identity-zero-trust-compliance.md
 site_name: Docs
 depot_name: MSDN.security-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.security-docs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_url: ''
 asset_id: zero-trust/develop/identity-zero-trust-compliance
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: security-docs/zero-trust/develop/identity-zero-trust-compliance.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/a3955c7b-f5ee-420d-aff5-d7119738f38b
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b31948f4-2f38-404b-ac93-c3c8c5b3ae33
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-platformId: bb18dbab-d55e-cc3e-5514-fcb6970261e0
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/security/blob/main/security-docs/zero-trust/develop/identity-zero-trust-compliance.md
 ---
 
-# What do we mean by Zero Trust compliance? | Microsoft Learn
+# What do we mean by Zero Trust compliance?
 
 This article provides overview of application security from a developer's perspective to address the guiding principles of [Zero Trust](overview). In the past, code security was all about your own app: if you got it wrong, your own app was at risk. Today, cybersecurity is a high priority for customers and governments worldwide.
 

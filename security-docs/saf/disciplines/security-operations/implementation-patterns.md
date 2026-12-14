@@ -1,46 +1,37 @@
 ---
-layout: Conceptual
 title: SecOps implementation patterns | Microsoft Learn
+description: Use implementation patterns to operationalize the SecOps discipline in the Microsoft Security Adoption Framework (SAF).
 canonicalUrl: https://learn.microsoft.com/en-us/security/saf/disciplines/security-operations/implementation-patterns
+platformId: 24b2dc3d-58ec-b68d-f109-30ace171475a
+locale: en-us
 uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 breadcrumb_path: /security/breadcrumb/toc.json
 feedback_system: Standard
 feedback_help_link_type: ''
 ms.author: mas
 author: MarkSimos
-description: Use implementation patterns to operationalize the SecOps discipline in the Microsoft Security Adoption Framework (SAF).
-ms.date: 2026-11-04T00:00:00.0000000Z
+ms.date: 2026-11-04T00:00:00Z
 ms.service: security
 ms.subservice: zero-trust
 ms.topic: concept-article
-locale: en-us
 document_id: 737b11c1-e2c6-681a-d63d-ada24c4680f0
 document_version_independent_id: 737b11c1-e2c6-681a-d63d-ada24c4680f0
 original_content_git_url: https://github.com/MicrosoftDocs/security-pr/blob/live/security-docs/saf/disciplines/security-operations/implementation-patterns.md
 site_name: Docs
 depot_name: MSDN.security-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../../../zero-trust/toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.security-docs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_url: ''
 asset_id: saf/disciplines/security-operations/implementation-patterns
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: security-docs/saf/disciplines/security-operations/implementation-patterns.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43093068-2dda-408b-b3fe-dfd705c84f78
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1577a46d-8446-40bd-bfae-0578362f4d94
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8a94907f-2511-4271-b5ca-ec7f2e75067c
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/e453d60d-ba7e-43bc-8028-ec38e6b62512
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/cdf3f22d-5420-4d59-a2bf-66d6b3d9c828
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bffa8e88-f633-409d-a24d-083bdbc68872
-platformId: 24b2dc3d-58ec-b68d-f109-30ace171475a
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/security/blob/main/security-docs/saf/disciplines/security-operations/implementation-patterns.md
 ---
 
-# SecOps implementation patterns | Microsoft Learn
+# SecOps implementation patterns
 
 This article is part of the **Microsoft Security Adoption Framework (SAF)**. It captures practical implementation patterns for the [SecOps discipline](/en-us/security/zero-trust/security-adoption-discipline-security-operations).
 

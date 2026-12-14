@@ -1,8 +1,11 @@
 ---
-layout: Conceptual
 title: Get started quickly configuring ransomware prevention so you can stop ransomware cybercriminals from targeting your organization. | Microsoft Learn
+description: Learn how to protect against ransomware cybercriminals by quickly configuring ransomware prevention for your organization. Get started today!
 canonicalUrl: https://learn.microsoft.com/en-us/security/ransomware/protect-against-ransomware
+platformId: ee88b5c5-665c-97f6-2761-708dd742f99d
+locale: en-us
 uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 breadcrumb_path: /security/breadcrumb/toc.json
 feedback_system: Standard
 feedback_help_link_type: ''
@@ -11,41 +14,28 @@ author: poliveria
 manager: orspodek
 ms.service: security
 ms.subservice: ''
-ms.date: 2024-10-13T00:00:00.0000000Z
+ms.date: 2024-10-13T00:00:00Z
 ms.topic: best-practice
-ms.collection:
-- msftsolution-ransomware
+ms.collection: msftsolution-ransomware
 ms.custom: cx-rw
 ms.localizationpriority: medium
-description: Learn how to protect against ransomware cybercriminals by quickly configuring ransomware prevention for your organization. Get started today!
-locale: en-us
 document_id: f35fa6ab-c338-8707-bfb9-21e9ac99b44b
 document_version_independent_id: f35fa6ab-c338-8707-bfb9-21e9ac99b44b
 original_content_git_url: https://github.com/MicrosoftDocs/security-pr/blob/live/security-docs/ransomware/protect-against-ransomware.md
 site_name: Docs
 depot_name: MSDN.security-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.security-docs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_url: ''
 asset_id: ransomware/protect-against-ransomware
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: security-docs/ransomware/protect-against-ransomware.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://authoring-docs-microsoft.poolparty.biz/devrel/aebdc4a3-c54b-4eea-94e3-663d5e166f57
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1baec8e6-ab38-4b56-bb59-f6282d94f311
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-platformId: ee88b5c5-665c-97f6-2761-708dd742f99d
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/security/blob/main/security-docs/ransomware/protect-against-ransomware.md
 ---
 
-# Get started quickly configuring ransomware prevention so you can stop ransomware cybercriminals from targeting your organization. | Microsoft Learn
+# Get started quickly configuring ransomware prevention so you can stop ransomware cybercriminals from targeting your organization.
 
 Ransomware is a cyber attack type that cybercriminals use to extort organizations large and small.
 

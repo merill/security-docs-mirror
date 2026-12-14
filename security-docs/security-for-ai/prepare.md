@@ -1,8 +1,11 @@
 ---
-layout: Conceptual
 title: How do I prepare my environment for AI security? | Microsoft Learn
+description: How to prepare your environment for AI security with identity and device protection, data protection, and threat protection.
 canonicalUrl: https://learn.microsoft.com/en-us/security/security-for-ai/prepare
+platformId: 4d48434b-371b-caca-9eb5-7433450f4a07
+locale: en-us
 uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 breadcrumb_path: /security/breadcrumb/toc.json
 feedback_system: Standard
 feedback_help_link_type: ''
@@ -11,8 +14,7 @@ author: guywi-ms
 manager: orspodek
 ms.service: security
 ms.subservice: ''
-description: How to prepare your environment for AI security with identity and device protection, data protection, and threat protection.
-ms.date: 2025-04-01T00:00:00.0000000Z
+ms.date: 2025-04-01T00:00:00Z
 ms.update-cycle: 180-days
 ms.topic: concept-article
 ms.collection:
@@ -20,34 +22,23 @@ ms.collection:
 - msftsolution-scenario
 - zerotrust-solution
 - msec-ai-copilot
-locale: en-us
 document_id: 17a0e83a-9f89-3c7d-fa31-d8b9c0a4d8da
 document_version_independent_id: 17a0e83a-9f89-3c7d-fa31-d8b9c0a4d8da
 original_content_git_url: https://github.com/MicrosoftDocs/security-pr/blob/live/security-docs/security-for-ai/prepare.md
 site_name: Docs
 depot_name: MSDN.security-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.security-docs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_url: ''
 asset_id: security-for-ai/prepare
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: security-docs/security-for-ai/prepare.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-platformId: 4d48434b-371b-caca-9eb5-7433450f4a07
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/security/blob/main/security-docs/security-for-ai/prepare.md
 ---
 
-# How do I prepare my environment for AI security? | Microsoft Learn
+# How do I prepare my environment for AI security?
 
 This article describes the basic security measures you should implement for preparing your environment for AI, including the enablement of security tools used for discovering, protecting, and governing AI. This article is the first one in a series.
 

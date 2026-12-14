@@ -1,49 +1,39 @@
 ---
-layout: Conceptual
 title: Standards-based development methodologies | Microsoft Learn
+description: Learn about the benefits of using supported standards in the Microsoft identity platform for Zero Trust development.
 canonicalUrl: https://learn.microsoft.com/en-us/security/zero-trust/develop/identity-standards-based-development-methodologies
+platformId: cf6e618d-3a97-4f79-affa-6d355e0d54fb
+locale: en-us
 uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 breadcrumb_path: /security/breadcrumb/toc.json
 feedback_system: Standard
 feedback_help_link_type: ''
 ms.author: jricketts
 author: janicericketts
-description: Learn about the benefits of using supported standards in the Microsoft identity platform for Zero Trust development.
 ms.subservice: zero-trust
 ms.topic: concept-article
 ms.service: security
-ms.date: 2025-02-24T00:00:00.0000000Z
+ms.date: 2025-02-24T00:00:00Z
 ms.custom: template-concept
-ms.collection:
-- zerotrust-dev
-locale: en-us
+ms.collection: zerotrust-dev
 document_id: 853395ac-947e-e94a-28c5-0449e3e942b6
 document_version_independent_id: 853395ac-947e-e94a-28c5-0449e3e942b6
 original_content_git_url: https://github.com/MicrosoftDocs/security-pr/blob/live/security-docs/zero-trust/develop/identity-standards-based-development-methodologies.md
 site_name: Docs
 depot_name: MSDN.security-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.security-docs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_url: ''
 asset_id: zero-trust/develop/identity-standards-based-development-methodologies
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: security-docs/zero-trust/develop/identity-standards-based-development-methodologies.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5f286262-a4cb-47f4-92d3-dc24f172492b
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1e31b9be-b6e9-4221-a20b-d1460dbd5dfa
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90571f66-8410-4272-8117-79ce87fc2dcc
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8d63a4c4-4889-43b4-a98e-8e50dbfdb083
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-platformId: cf6e618d-3a97-4f79-affa-6d355e0d54fb
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/security/blob/main/security-docs/zero-trust/develop/identity-standards-based-development-methodologies.md
 ---
 
-# Standards-based development methodologies | Microsoft Learn
+# Standards-based development methodologies
 
 As a developer, you can make good use of industry standards for software development augmented by the [Microsoft Authentication Library](/en-us/entra/identity-platform/msal-overview) (MSAL). In this article, we provide an overview of supported standards and their benefits in the [Microsoft identity platform](/en-us/entra/identity-platform/v2-overview). Ensure that your cloud applications meet Zero Trust requirements for optimal security.
 

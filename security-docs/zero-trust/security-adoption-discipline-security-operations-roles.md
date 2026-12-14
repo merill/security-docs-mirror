@@ -1,44 +1,37 @@
 ---
-layout: Conceptual
 title: Understand SecOps roles and operating models | Microsoft Learn
+description: Understand the durable job functions, execution models, and partner relationships required for effective Security Operations.
 canonicalUrl: https://learn.microsoft.com/en-us/security/zero-trust/security-adoption-discipline-security-operations-roles
+platformId: 9395fca3-f61c-5184-babe-b5bf647774a7
+locale: en-us
 uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 breadcrumb_path: /security/breadcrumb/toc.json
 feedback_system: Standard
 feedback_help_link_type: ''
 ms.author: mas
 author: MarkSimos
-description: Understand the durable job functions, execution models, and partner relationships required for effective Security Operations.
-ms.date: 2026-11-09T00:00:00.0000000Z
+ms.date: 2026-11-09T00:00:00Z
 ms.service: security
 ms.subservice: zero-trust
 ms.topic: concept-article
-locale: en-us
 document_id: b535e209-402c-9a3d-e857-5404c540ecd8
 document_version_independent_id: b535e209-402c-9a3d-e857-5404c540ecd8
 original_content_git_url: https://github.com/MicrosoftDocs/security-pr/blob/live/security-docs/zero-trust/security-adoption-discipline-security-operations-roles.md
 site_name: Docs
 depot_name: MSDN.security-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.security-docs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_url: ''
 asset_id: zero-trust/security-adoption-discipline-security-operations-roles
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: security-docs/zero-trust/security-adoption-discipline-security-operations-roles.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/540ac133-a371-4dbb-8f94-28d6cc77a70b
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/60bfc045-f127-4841-9d00-ea35495a5800
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 9395fca3-f61c-5184-babe-b5bf647774a7
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/security/blob/main/security-docs/zero-trust/security-adoption-discipline-security-operations-roles.md
 ---
 
-# Understand SecOps roles and operating models | Microsoft Learn
+# Understand SecOps roles and operating models
 
 As you develop a [Security Operations (SecOps) discipline](security-adoption-discipline-security-operations), use this article to define the job functions, execution model, and internal partnerships required for effective SecOps.
 

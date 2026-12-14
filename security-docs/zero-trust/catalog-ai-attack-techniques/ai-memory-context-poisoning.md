@@ -1,47 +1,38 @@
 ---
-layout: Conceptual
 title: 4. AI Memory / Context Poisoning (Corruption) | Microsoft Learn
+description: Explains how attackers inject malicious content into persistent AI memory and retrieval stores, causing corruption that persists across sessions.
 canonicalUrl: https://learn.microsoft.com/en-us/security/zero-trust/catalog-ai-attack-techniques/ai-memory-context-poisoning
+platformId: 714f696e-44c9-b0e7-c3b9-481763098ef9
+locale: en-us
 uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 breadcrumb_path: /security/breadcrumb/toc.json
 feedback_system: Standard
 feedback_help_link_type: ''
 ms.author: ridive
 author: richarddiver-ms
-description: Explains how attackers inject malicious content into persistent AI memory and retrieval stores, causing corruption that persists across sessions.
-ms.date: 2026-07-28T00:00:00.0000000Z
+ms.date: 2026-07-28T00:00:00Z
 ms.custom: msecd-doc-authoring-1012
 ms.topic: concept-article
 ms.service: security
 ms.subservice: zero-trust
-locale: en-us
 document_id: 0947c052-6db2-1992-b29d-5d579ccd994f
 document_version_independent_id: 0947c052-6db2-1992-b29d-5d579ccd994f
 original_content_git_url: https://github.com/MicrosoftDocs/security-pr/blob/live/security-docs/zero-trust/catalog-ai-attack-techniques/ai-memory-context-poisoning.md
 site_name: Docs
 depot_name: MSDN.security-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.security-docs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_url: ''
 asset_id: zero-trust/catalog-ai-attack-techniques/ai-memory-context-poisoning
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: security-docs/zero-trust/catalog-ai-attack-techniques/ai-memory-context-poisoning.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/07bb3e10-d135-43ff-bc8b-360497cb39fa
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/062d60c9-ee0f-402e-a046-b4e67c3572d6
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/0850fefd-e402-4507-ae98-46cfdfc2e16c
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/12e559b9-eaf6-4aee-9af7-62334e15f863
-- https://authoring-docs-microsoft.poolparty.biz/devrel/17d3b3f6-a66e-4c69-9774-14a73c38e669
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6ecf98a5-97c7-4249-b209-a9d9e42633a0
-platformId: 714f696e-44c9-b0e7-c3b9-481763098ef9
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/security/blob/main/security-docs/zero-trust/catalog-ai-attack-techniques/ai-memory-context-poisoning.md
 ---
 
-# 4. AI Memory / Context Poisoning (Corruption) | Microsoft Learn
+# 4. AI Memory / Context Poisoning (Corruption)
 
 Modern AI systems increasingly use *persistent memory* – long‑term context stores, grounding caches, user preference memories, vector databases, and conversation histories – to deliver more personalized, efficient, and agentic experiences. However, as soon as memory becomes part of the system’s decision‑making loop, it becomes a **new, durable attack surface**.
 

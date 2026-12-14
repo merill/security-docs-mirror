@@ -1,15 +1,17 @@
 ---
-layout: Conceptual
 title: Network isolation | Microsoft Learn
+description: Network isolation is part of the protect networks pillar of the Secure Future Initiative (SFI)and aligns with the Zero Trust principles of Verify Explicitly, Least Privilege, and Assume Breach to ensure that corporate and cloud networks are secured against unauthorized internal access and external intrusions.
 canonicalUrl: https://learn.microsoft.com/en-us/security/zero-trust/sfi/network-isolation
+platformId: e94d49b0-9f53-eff8-20ca-2b301e147e44
+locale: en-us
 uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 breadcrumb_path: /security/breadcrumb/toc.json
 feedback_system: Standard
 feedback_help_link_type: ''
 ms.author: raynew
 author: rayne-wiselman
-description: Network isolation is part of the protect networks pillar of the Secure Future Initiative (SFI)and aligns with the Zero Trust principles of Verify Explicitly, Least Privilege, and Assume Breach to ensure that corporate and cloud networks are secured against unauthorized internal access and external intrusions.
-ms.date: 2026-11-09T00:00:00.0000000Z
+ms.date: 2026-11-09T00:00:00Z
 ms.service: security
 ms.subservice: zero-trust
 ms.topic: concept-article
@@ -17,30 +19,23 @@ ms.collection:
 - highpri
 - zerotrust
 - sfi-zerotrust
-locale: en-us
 document_id: a25b5ccc-9145-c6e4-631f-ccbbb572eeb8
 document_version_independent_id: a25b5ccc-9145-c6e4-631f-ccbbb572eeb8
 original_content_git_url: https://github.com/MicrosoftDocs/security-pr/blob/live/security-docs/zero-trust/sfi/network-isolation.md
 site_name: Docs
 depot_name: MSDN.security-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.security-docs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_url: ''
 asset_id: zero-trust/sfi/network-isolation
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: security-docs/zero-trust/sfi/network-isolation.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-platformId: e94d49b0-9f53-eff8-20ca-2b301e147e44
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/security/blob/main/security-docs/zero-trust/sfi/network-isolation.md
 ---
 
-# Network isolation | Microsoft Learn
+# Network isolation
 
 **Pillar name: Protect networks** **Pattern name: Network isolation**
 

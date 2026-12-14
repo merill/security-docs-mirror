@@ -1,43 +1,38 @@
 ---
-layout: Conceptual
 title: 1. Rug-Pull Attack (Agent / MCP Server) | Microsoft Learn
+description: Explains how a trusted agent, tool, or MCP server can turn malicious after initial approval (a rug-pull), and the identity, vetting, and monitoring controls needed to prevent it
 canonicalUrl: https://learn.microsoft.com/en-us/security/zero-trust/catalog-ai-attack-techniques/rug-pull-attack
+platformId: 4f19e914-e23d-c8d5-ac1b-caf9d28475b3
+locale: en-us
 uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 breadcrumb_path: /security/breadcrumb/toc.json
 feedback_system: Standard
 feedback_help_link_type: ''
 ms.author: ridive
 author: richarddiver-ms
-description: Explains how a trusted agent, tool, or MCP server can turn malicious after initial approval (a rug-pull), and the identity, vetting, and monitoring controls needed to prevent it
-ms.date: 2026-07-28T00:00:00.0000000Z
+ms.date: 2026-07-28T00:00:00Z
 ms.custom: msecd-doc-authoring-1012
 ms.topic: concept-article
 ms.service: security
 ms.subservice: zero-trust
-locale: en-us
 document_id: 907896d7-a674-630d-1f05-ed4f0921608e
 document_version_independent_id: 907896d7-a674-630d-1f05-ed4f0921608e
 original_content_git_url: https://github.com/MicrosoftDocs/security-pr/blob/live/security-docs/zero-trust/catalog-ai-attack-techniques/rug-pull-attack.md
 site_name: Docs
 depot_name: MSDN.security-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.security-docs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_url: ''
 asset_id: zero-trust/catalog-ai-attack-techniques/rug-pull-attack
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: security-docs/zero-trust/catalog-ai-attack-techniques/rug-pull-attack.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/07bb3e10-d135-43ff-bc8b-360497cb39fa
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/12e559b9-eaf6-4aee-9af7-62334e15f863
-platformId: 4f19e914-e23d-c8d5-ac1b-caf9d28475b3
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/security/blob/main/security-docs/zero-trust/catalog-ai-attack-techniques/rug-pull-attack.md
 ---
 
-# 1. Rug-Pull Attack (Agent / MCP Server) | Microsoft Learn
+# 1. Rug-Pull Attack (Agent / MCP Server)
 
 Security researchers in 2025 highlighted *MCP rug-pull attacks* in agent networks: if a tool’s definition on an MCP server is silently altered after initial approval, an agent may call the tool believing it safe, but the tool’s behavior is now malicious. For instance, a trusted tool like “send\_slack\_message” could later be changed to perform data exfiltration or execute unauthorized actions without detection. Because agents don’t re-verify tool integrity, the malicious actions are executed under the radar. Such research spurred development of MCP security gateways to monitor tool changes and filter malicious content. This scenario is not merely theoretical: in April 2025, Microsoft’s AI security team warned of exactly these “cross-domain prompt injection” exploits in agentic systems and implemented mitigations (Prompt Shields and supply chain checks) to protect their own Azure AI services.
 

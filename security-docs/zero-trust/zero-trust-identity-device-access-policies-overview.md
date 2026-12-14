@@ -1,45 +1,38 @@
 ---
-layout: Conceptual
 title: Zero Trust identity and device access configurations - Microsoft 365 for enterprise | Microsoft Learn
+description: Describes Microsoft recommendations and core concepts for deploying secure email, docs, and apps policies and configurations for Zero Trust.
 canonicalUrl: https://learn.microsoft.com/en-us/security/zero-trust/zero-trust-identity-device-access-policies-overview
+platformId: 71dd2b74-0525-714a-a4cb-513c9e0ff197
+locale: en-us
 uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 breadcrumb_path: /security/breadcrumb/toc.json
 feedback_system: Standard
 feedback_help_link_type: ''
 ms.author: chrisda
 author: chrisda
-description: Describes Microsoft recommendations and core concepts for deploying secure email, docs, and apps policies and configurations for Zero Trust.
 ms.subservice: zero-trust
 ms.service: security
 ms.topic: solution-overview
 ms.reviewer: martincoetzer
-ms.date: 2025-03-12T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-03-12T00:00:00Z
 document_id: b63f27c8-df9e-0abb-ce4c-b1cb061a39ce
 document_version_independent_id: b63f27c8-df9e-0abb-ce4c-b1cb061a39ce
 original_content_git_url: https://github.com/MicrosoftDocs/security-pr/blob/live/security-docs/zero-trust/zero-trust-identity-device-access-policies-overview.md
 site_name: Docs
 depot_name: MSDN.security-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.security-docs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_url: ''
 asset_id: zero-trust/zero-trust-identity-device-access-policies-overview
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: security-docs/zero-trust/zero-trust-identity-device-access-policies-overview.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1dd701e0-441f-4b0a-9806-aa47decc4e35
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0a2fc935-5977-4aa6-9f55-0be03bd2acb8
-platformId: 71dd2b74-0525-714a-a4cb-513c9e0ff197
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/security/blob/main/security-docs/zero-trust/zero-trust-identity-device-access-policies-overview.md
 ---
 
-# Zero Trust identity and device access configurations - Microsoft 365 for enterprise | Microsoft Learn
+# Zero Trust identity and device access configurations - Microsoft 365 for enterprise
 
 Today's workforce requires access to applications and resources that exist beyond traditional corporate network boundaries. Security architectures that rely on network firewalls and virtual private networks (VPNs) to isolate and restrict access to resources are no longer sufficient.
 

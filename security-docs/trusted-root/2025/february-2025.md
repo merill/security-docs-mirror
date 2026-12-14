@@ -1,43 +1,36 @@
 ---
-layout: Conceptual
 title: February 2025 Deployment Notice - Microsoft Trusted Root Program | Microsoft Learn
+description: This document provides details about the changes made in February 2025 to the root store.
 canonicalUrl: https://learn.microsoft.com/en-us/security/trusted-root/2025/february-2025
+platformId: 1d49dbb1-87db-7faa-1b88-0844078cb6ea
+locale: en-us
 uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 breadcrumb_path: /security/breadcrumb/toc.json
 feedback_system: Standard
 feedback_help_link_type: ''
 ms.author: tahminaahmad
 author: tahmad2
-description: This document provides details about the changes made in February 2025 to the root store.
-ms.date: 2025-02-24T00:00:00.0000000Z
+ms.date: 2025-02-24T00:00:00Z
 ms.service: security
 ms.topic: release-notes
-locale: en-us
 document_id: 14497215-6d25-583f-1d05-7fe655750373
 document_version_independent_id: 14497215-6d25-583f-1d05-7fe655750373
 original_content_git_url: https://github.com/MicrosoftDocs/security-pr/blob/live/security-docs/trusted-root/2025/february-2025.md
 site_name: Docs
 depot_name: MSDN.security-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.security-docs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_url: ''
 asset_id: trusted-root/2025/february-2025
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: security-docs/trusted-root/2025/february-2025.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/07bb3e10-d135-43ff-bc8b-360497cb39fa
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/12e559b9-eaf6-4aee-9af7-62334e15f863
-platformId: 1d49dbb1-87db-7faa-1b88-0844078cb6ea
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/security/blob/main/security-docs/trusted-root/2025/february-2025.md
 ---
 
-# February 2025 Deployment Notice - Microsoft Trusted Root Program | Microsoft Learn
+# February 2025 Deployment Notice - Microsoft Trusted Root Program
 
 On Tuesday, February 25, 2025, Microsoft released an update to the Microsoft Trusted Root Certificate Program. Please note that the NotBefore date is set to April 16, 2025. This means only certificates issued after this date will be distrusted.
 

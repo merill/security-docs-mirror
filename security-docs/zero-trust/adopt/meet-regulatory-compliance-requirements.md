@@ -1,48 +1,38 @@
 ---
-layout: Conceptual
 title: Meet regulatory and compliance requirements with Zero Trust | Microsoft Learn
+description: Learn how to Meet regulatory and compliance requirements with Zero Trust.
 canonicalUrl: https://learn.microsoft.com/en-us/security/zero-trust/adopt/meet-regulatory-compliance-requirements
+platformId: e30b7830-b008-7db7-947c-ac2fc5937bcd
+locale: en-us
 uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 breadcrumb_path: /security/breadcrumb/toc.json
 feedback_system: Standard
 feedback_help_link_type: ''
 ms.author: raynew
 author: rayne-wiselman
-description: Learn how to Meet regulatory and compliance requirements with Zero Trust.
-ms.date: 2025-05-05T00:00:00.0000000Z
+ms.date: 2025-05-05T00:00:00Z
 ms.service: security
 ms.subservice: zero-trust
 ms.topic: how-to
-ms.collection:
-- zerotrust-adopt
-locale: en-us
+ms.collection: zerotrust-adopt
 document_id: 1196c09d-9836-9536-0379-0e582d88f35d
 document_version_independent_id: 1196c09d-9836-9536-0379-0e582d88f35d
 original_content_git_url: https://github.com/MicrosoftDocs/security-pr/blob/live/security-docs/zero-trust/adopt/meet-regulatory-compliance-requirements.md
 site_name: Docs
 depot_name: MSDN.security-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.security-docs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_url: ''
 asset_id: zero-trust/adopt/meet-regulatory-compliance-requirements
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: security-docs/zero-trust/adopt/meet-regulatory-compliance-requirements.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/eab1aabc-e18c-405b-ac29-e35eb0b15e3b
-- https://authoring-docs-microsoft.poolparty.biz/devrel/57eae111-0f3b-497e-be07-450fd1409dea
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/574d2eb1-e22a-49c0-b4eb-64e86dbeee6b
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ac8bf8ab-8134-4c9a-9f2e-58b31575b492
-platformId: e30b7830-b008-7db7-947c-ac2fc5937bcd
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/security/blob/main/security-docs/zero-trust/adopt/meet-regulatory-compliance-requirements.md
 ---
 
-# Meet regulatory and compliance requirements with Zero Trust | Microsoft Learn
+# Meet regulatory and compliance requirements with Zero Trust
 
 As part of [Zero Trust](zero-trust-adoption-overview) adoption guidance, this article describes the business scenario of meeting regulatory and compliance requirements that might be applicable to your organization.
 

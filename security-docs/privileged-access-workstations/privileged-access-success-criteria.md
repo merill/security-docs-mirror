@@ -1,47 +1,38 @@
 ---
-layout: Conceptual
 title: Success criteria for privileged access strategy - Privileged access | Microsoft Learn
+description: How can organizations measure success in their privileged access strategy?
 canonicalUrl: https://learn.microsoft.com/en-us/security/privileged-access-workstations/privileged-access-success-criteria
+platformId: b31bd5a4-00ce-a30a-61f7-eacbcb636674
+locale: en-us
 uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 breadcrumb_path: /security/breadcrumb/toc.json
 feedback_system: None
 feedback_help_link_type: ''
 ms.author: raynew
 author: rayne-wiselman
-description: How can organizations measure success in their privileged access strategy?
 ms.service: security
 ms.subservice: privileged-access
 ms.topic: concept-article
-ms.date: 2020-12-15T00:00:00.0000000Z
+ms.date: 2020-12-15T00:00:00Z
 ms.reviewer: mas
-locale: en-us
 document_id: 92b6481e-219e-e692-95c2-4f471fa0e4d7
 document_version_independent_id: 92b6481e-219e-e692-95c2-4f471fa0e4d7
 original_content_git_url: https://github.com/MicrosoftDocs/security-pr/blob/live/security-docs/privileged-access-workstations/privileged-access-success-criteria.md
 site_name: Docs
 depot_name: MSDN.security-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.security-docs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_url: ''
 asset_id: privileged-access-workstations/privileged-access-success-criteria
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: security-docs/privileged-access-workstations/privileged-access-success-criteria.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/07bb3e10-d135-43ff-bc8b-360497cb39fa
-- https://authoring-docs-microsoft.poolparty.biz/devrel/540ac133-a371-4dbb-8f94-28d6cc77a70b
-- https://authoring-docs-microsoft.poolparty.biz/devrel/aebdc4a3-c54b-4eea-94e3-663d5e166f57
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/12e559b9-eaf6-4aee-9af7-62334e15f863
-- https://authoring-docs-microsoft.poolparty.biz/devrel/60bfc045-f127-4841-9d00-ea35495a5800
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1baec8e6-ab38-4b56-bb59-f6282d94f311
-platformId: b31bd5a4-00ce-a30a-61f7-eacbcb636674
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/security/blob/main/security-docs/privileged-access-workstations/privileged-access-success-criteria.md
 ---
 
-# Success criteria for privileged access strategy - Privileged access | Microsoft Learn
+# Success criteria for privileged access strategy - Privileged access
 
 This document describes the success criteria for a [privileged access strategy](privileged-access-strategy). This section describes strategic perspectives of success for a privileged access strategy. For a roadmap on how to adopt this strategy, see the [rapid modernization plan (RaMP)](security-rapid-modernization-plan). For implementation guidance, see [privileged access deployment](privileged-access-deployment)
 

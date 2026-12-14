@@ -1,44 +1,41 @@
 ---
-layout: Landing
 title: Microsoft security engineering documentation | Microsoft Learn
+description: Find security related documentation and information from across Microsoft.
 canonicalUrl: https://learn.microsoft.com/en-us/security/engineering/
-summary: This collection of resources is designed to help you find security related documentation and information from across Microsoft.
+platformId: fdbf86e4-3067-5bc9-098d-31502244d92a
+locale: en-us
 uhfHeaderId: MSDocsHeader-Security
+page_type: landing
+summary: This collection of resources is designed to help you find security related documentation and information from across Microsoft.
+schema: Landing
 breadcrumb_path: /security/breadcrumb/toc.json
 feedback_system: Standard
 feedback_help_link_type: ''
 ms.author: raynew
 author: rayne-wiselman
-description: Find security related documentation and information from across Microsoft.
 ms.service: security
 ms.topic: landing-page
-ms.date: 2025-03-12T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-03-12T00:00:00Z
 document_id: 8d117246-3998-f9a9-54e1-84da3ffd267e
 document_version_independent_id: c04cc442-54ca-12b5-9920-f7e6673b0a5e
 original_content_git_url: https://github.com/MicrosoftDocs/security-pr/blob/live/security-docs/engineering/index.yml
 site_name: Docs
 depot_name: MSDN.security-docs
-page_type: landing
 toc_rel: toc.json
 feedback_product_url: ''
 feedback_help_link_url: ''
 asset_id: engineering/index
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: security-docs/engineering/index.yml
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d6f38669-3d05-40f2-afd8-e49f7dd20884
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/55265cca-de9b-48dc-a77a-9047cc39a575
 2PlusCloud:
 - Azure
 - M365
 - Power
-__autotagging_hash:
-- 785268EC5E23DD9AEDB7EEE1B01C00F46A7774F9CD6C2C5625FE822125DE4C85
-platformId: fdbf86e4-3067-5bc9-098d-31502244d92a
+- Azure
+- M365
+- Power
+__autotagging_hash: 785268EC5E23DD9AEDB7EEE1B01C00F46A7774F9CD6C2C5625FE822125DE4C85
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/security/blob/main/security-docs/engineering/index.yml
 ---
 
 # Microsoft security engineering documentation

@@ -1,15 +1,17 @@
 ---
-layout: Conceptual
 title: Eliminate identity lateral movement – Zero Trust | Microsoft Learn
+description: Eliminate identity lateral movement is part of the protect tenants and isolate production systems pillar of the Secure Future Initiative (SFI), focusing on minimizing the potential impact of security incidents through strong tenant isolation, segmentation, and attack surface reduction.
 canonicalUrl: https://learn.microsoft.com/en-us/security/zero-trust/sfi/eliminate-identity-lateral-movement
+platformId: a8bfd619-cf1b-1d8b-758d-7390e3b281ad
+locale: en-us
 uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 breadcrumb_path: /security/breadcrumb/toc.json
 feedback_system: Standard
 feedback_help_link_type: ''
 ms.author: raynew
 author: rayne-wiselman
-description: Eliminate identity lateral movement is part of the protect tenants and isolate production systems pillar of the Secure Future Initiative (SFI), focusing on minimizing the potential impact of security incidents through strong tenant isolation, segmentation, and attack surface reduction.
-ms.date: 2026-11-09T00:00:00.0000000Z
+ms.date: 2026-11-09T00:00:00Z
 ms.service: security
 ms.subservice: zero-trust
 ms.topic: best-practice
@@ -17,32 +19,23 @@ ms.collection:
 - highpri
 - zerotrust
 - sfi-zerotrust
-locale: en-us
 document_id: 2ca0efa5-d40e-a5ac-5135-2b7900fd7d02
 document_version_independent_id: 2ca0efa5-d40e-a5ac-5135-2b7900fd7d02
 original_content_git_url: https://github.com/MicrosoftDocs/security-pr/blob/live/security-docs/zero-trust/sfi/eliminate-identity-lateral-movement.md
 site_name: Docs
 depot_name: MSDN.security-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.security-docs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_url: ''
 asset_id: zero-trust/sfi/eliminate-identity-lateral-movement
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: security-docs/zero-trust/sfi/eliminate-identity-lateral-movement.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: a8bfd619-cf1b-1d8b-758d-7390e3b281ad
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/security/blob/main/security-docs/zero-trust/sfi/eliminate-identity-lateral-movement.md
 ---
 
-# Eliminate identity lateral movement – Zero Trust | Microsoft Learn
+# Eliminate identity lateral movement – Zero Trust
 
 **Pillar name: Protect tenants and isolate production systems** **Pattern name: Eliminate identity lateral movement**
 

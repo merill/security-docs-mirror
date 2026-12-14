@@ -1,15 +1,17 @@
 ---
-layout: Conceptual
 title: Zero Trust adoption framework overview | Microsoft Learn
+description: This article gives an overview of the Zero Trust adoption framework.
 canonicalUrl: https://learn.microsoft.com/en-us/security/zero-trust/adopt/zero-trust-adoption-overview
+platformId: 3e9471d7-96de-b001-488e-9eddcf5ad37e
+locale: en-us
 uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 breadcrumb_path: /security/breadcrumb/toc.json
 feedback_system: Standard
 feedback_help_link_type: ''
 ms.author: raynew
 author: rayne-wiselman
-description: This article gives an overview of the Zero Trust adoption framework.
-ms.date: 2025-05-05T00:00:00.0000000Z
+ms.date: 2025-05-05T00:00:00Z
 ms.service: security
 ms.subservice: zero-trust
 ms.topic: overview
@@ -17,34 +19,23 @@ ms.collection:
 - msftsolution-overview
 - zerotrust-adopt
 ms.localizationpriority: medium
-locale: en-us
 document_id: cbe4fec1-fd24-53fa-3226-f2d8e5676102
 document_version_independent_id: cbe4fec1-fd24-53fa-3226-f2d8e5676102
 original_content_git_url: https://github.com/MicrosoftDocs/security-pr/blob/live/security-docs/zero-trust/adopt/zero-trust-adoption-overview.md
 site_name: Docs
 depot_name: MSDN.security-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.security-docs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_url: ''
 asset_id: zero-trust/adopt/zero-trust-adoption-overview
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: security-docs/zero-trust/adopt/zero-trust-adoption-overview.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://authoring-docs-microsoft.poolparty.biz/devrel/540ac133-a371-4dbb-8f94-28d6cc77a70b
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/d7f8710e-fbb0-4d09-b930-11c1b544a877
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://authoring-docs-microsoft.poolparty.biz/devrel/60bfc045-f127-4841-9d00-ea35495a5800
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/deb137bf-5bfd-48db-9740-aeec6d9667dd
-platformId: 3e9471d7-96de-b001-488e-9eddcf5ad37e
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/security/blob/main/security-docs/zero-trust/adopt/zero-trust-adoption-overview.md
 ---
 
-# Zero Trust adoption framework overview | Microsoft Learn
+# Zero Trust adoption framework overview
 
 [![Picture of members of the Zero Trust working group.](../media/adoption-guide/zero-trust-working-group.jpg)](../media/adoption-guide/zero-trust-working-group.jpg#lightbox)
 

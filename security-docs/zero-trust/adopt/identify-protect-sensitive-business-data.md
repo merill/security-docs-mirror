@@ -1,46 +1,37 @@
 ---
-layout: Conceptual
 title: Identify and protect sensitive business data with Zero Trust | Microsoft Learn
+description: Learn how to identify and protect sensitive business data with Zero Trust.
 canonicalUrl: https://learn.microsoft.com/en-us/security/zero-trust/adopt/identify-protect-sensitive-business-data
+platformId: 06fadc67-8ceb-d303-2586-16530abeda83
+locale: en-us
 uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 breadcrumb_path: /security/breadcrumb/toc.json
 feedback_system: Standard
 feedback_help_link_type: ''
 ms.author: raynew
 author: rayne-wiselman
-description: Learn how to identify and protect sensitive business data with Zero Trust.
-ms.date: 2025-05-24T00:00:00.0000000Z
+ms.date: 2025-05-24T00:00:00Z
 ms.service: security
 ms.subservice: zero-trust
 ms.topic: how-to
-locale: en-us
 document_id: 57088bff-c17b-e61d-3abd-8c686f56fe1f
 document_version_independent_id: 57088bff-c17b-e61d-3abd-8c686f56fe1f
 original_content_git_url: https://github.com/MicrosoftDocs/security-pr/blob/live/security-docs/zero-trust/adopt/identify-protect-sensitive-business-data.md
 site_name: Docs
 depot_name: MSDN.security-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.security-docs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_url: ''
 asset_id: zero-trust/adopt/identify-protect-sensitive-business-data
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: security-docs/zero-trust/adopt/identify-protect-sensitive-business-data.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1dd701e0-441f-4b0a-9806-aa47decc4e35
-- https://authoring-docs-microsoft.poolparty.biz/devrel/57eae111-0f3b-497e-be07-450fd1409dea
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0a2fc935-5977-4aa6-9f55-0be03bd2acb8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ac8bf8ab-8134-4c9a-9f2e-58b31575b492
-platformId: 06fadc67-8ceb-d303-2586-16530abeda83
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/security/blob/main/security-docs/zero-trust/adopt/identify-protect-sensitive-business-data.md
 ---
 
-# Identify and protect sensitive business data with Zero Trust | Microsoft Learn
+# Identify and protect sensitive business data with Zero Trust
 
 As part of Zero Trust adoption guidance, this article describes the business scenario of safeguarding your most critical data assets. This scenario focuses on how to identify and protect sensitive business data.
 

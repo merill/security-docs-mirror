@@ -1,47 +1,38 @@
 ---
-layout: Conceptual
 title: Microsoft SDL cryptographic recommendations | Microsoft Learn
+description: Best practices and guidance for using encryption on Microsoft platforms as part of the security development lifecycle.
 canonicalUrl: https://learn.microsoft.com/en-us/security/engineering/cryptographic-recommendations
+platformId: e72576f2-e384-563f-e273-0f41039c50f5
+locale: en-us
 uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 breadcrumb_path: /security/breadcrumb/toc.json
 feedback_system: Standard
 feedback_help_link_type: ''
 ms.author: laramiller
 author: laramillermsft
-description: Best practices and guidance for using encryption on Microsoft platforms as part of the security development lifecycle.
 ms.service: security
-ms.subservice: 
+ms.subservice: ''
 ms.topic: best-practice
-ms.date: 2024-05-19T00:00:00.0000000Z
+ms.date: 2024-05-19T00:00:00Z
 ms.reviewer: laramiller, raulga
-locale: en-us
 document_id: 28f2f509-0ecb-18b0-31b8-a13b06463f26
 document_version_independent_id: 28f2f509-0ecb-18b0-31b8-a13b06463f26
 original_content_git_url: https://github.com/MicrosoftDocs/security-pr/blob/live/security-docs/engineering/Cryptographic-Recommendations.md
 site_name: Docs
 depot_name: MSDN.security-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.security-docs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_url: ''
 asset_id: engineering/cryptographic-recommendations
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: security-docs/engineering/Cryptographic-Recommendations.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68e4b2d8-b70c-4019-b49a-d1f8881e2aea
-- https://authoring-docs-microsoft.poolparty.biz/devrel/540ac133-a371-4dbb-8f94-28d6cc77a70b
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/67b2ba1a-6f74-4044-a48a-f0f8ad076b8f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/60bfc045-f127-4841-9d00-ea35495a5800
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: e72576f2-e384-563f-e273-0f41039c50f5
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/security/blob/main/security-docs/engineering/Cryptographic-Recommendations.md
 ---
 
-# Microsoft SDL cryptographic recommendations | Microsoft Learn
+# Microsoft SDL cryptographic recommendations
 
 Use this information as a reference when designing products to use the same APIs, algorithms, protocols, and key lengths that Microsoft requires of its own products and services. Much of the content is based on Microsoft’s own internal security standards used to create the Security Development Lifecycle.
 

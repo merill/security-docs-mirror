@@ -1,42 +1,37 @@
 ---
-layout: Conceptual
 title: Identify and protect critical business assets | Microsoft Learn
+description: Use the Microsoft security adoption model to secure critical assets based on Zero Trust principles and security best practices.
 canonicalUrl: https://learn.microsoft.com/en-us/security/zero-trust/security-adoption-scenario-secure-assets
+platformId: cc4fb7ee-b68a-bfbe-01ff-f195fa5c4b45
+locale: en-us
 uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 breadcrumb_path: /security/breadcrumb/toc.json
 feedback_system: Standard
 feedback_help_link_type: ''
 ms.author: raynew
 author: rayne-wiselman
-description: Use the Microsoft security adoption model to secure critical assets based on Zero Trust principles and security best practices.
-ms.date: 2026-11-06T00:00:00.0000000Z
+ms.date: 2026-11-06T00:00:00Z
 ms.service: security
 ms.subservice: zero-trust
 ms.topic: concept-article
-locale: en-us
 document_id: f9342012-890d-c4cd-7167-42bdd94f2f29
 document_version_independent_id: f9342012-890d-c4cd-7167-42bdd94f2f29
 original_content_git_url: https://github.com/MicrosoftDocs/security-pr/blob/live/security-docs/zero-trust/security-adoption-scenario-secure-assets.md
 site_name: Docs
 depot_name: MSDN.security-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.security-docs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_url: ''
 asset_id: zero-trust/security-adoption-scenario-secure-assets
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: security-docs/zero-trust/security-adoption-scenario-secure-assets.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-platformId: cc4fb7ee-b68a-bfbe-01ff-f195fa5c4b45
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/security/blob/main/security-docs/zero-trust/security-adoption-scenario-secure-assets.md
 ---
 
-# Identify and protect critical business assets | Microsoft Learn
+# Identify and protect critical business assets
 
 This article explains how to identify and protect critical business assets using Zero Trust principles, as part of the [Microsoft security adoption model](security-adoption-model).
 

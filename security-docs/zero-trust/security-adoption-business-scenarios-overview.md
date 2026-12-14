@@ -1,44 +1,37 @@
 ---
-layout: Conceptual
 title: Adopt security business scenarios in the Microsoft security adoption model | Microsoft Learn
+description: Learn how to get started with common business scenarios in the Microsoft security adoption model
 canonicalUrl: https://learn.microsoft.com/en-us/security/zero-trust/security-adoption-business-scenarios-overview
+platformId: 5b9c5f48-1107-439e-f95c-4bc46dd8388f
+locale: en-us
 uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 breadcrumb_path: /security/breadcrumb/toc.json
 feedback_system: Standard
 feedback_help_link_type: ''
 ms.author: raynew
 author: rayne-wiselman
-description: Learn how to get started with common business scenarios in the Microsoft security adoption model
-ms.date: 2026-11-04T00:00:00.0000000Z
+ms.date: 2026-11-04T00:00:00Z
 ms.service: security
 ms.subservice: zero-trust
 ms.topic: concept-article
-locale: en-us
 document_id: 9dbc046f-b026-fd02-4fcc-32adfef83324
 document_version_independent_id: 9dbc046f-b026-fd02-4fcc-32adfef83324
 original_content_git_url: https://github.com/MicrosoftDocs/security-pr/blob/live/security-docs/zero-trust/security-adoption-business-scenarios-overview.md
 site_name: Docs
 depot_name: MSDN.security-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.security-docs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_url: ''
 asset_id: zero-trust/security-adoption-business-scenarios-overview
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: security-docs/zero-trust/security-adoption-business-scenarios-overview.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c6f99e62-1cf6-4b71-af9b-649b05f80cce
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3f56b378-07a9-4fa1-afe8-9889fdc77628
-platformId: 5b9c5f48-1107-439e-f95c-4bc46dd8388f
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/security/blob/main/security-docs/zero-trust/security-adoption-business-scenarios-overview.md
 ---
 
-# Adopt security business scenarios in the Microsoft security adoption model | Microsoft Learn
+# Adopt security business scenarios in the Microsoft security adoption model
 
 This article explains how business scenarios help you prioritize security adoption based on business outcomes rather than individual technologies.
 

@@ -1,14 +1,16 @@
 ---
-layout: Conceptual
 title: App consent grant investigation | Microsoft Learn
+description: Learn how to identify and investigate app consent attacks, protect data, and minimize further risks.
 canonicalUrl: https://learn.microsoft.com/en-us/security/zero-trust/security-operations-playbook-app-consent
+platformId: 084c3156-f88e-8a40-ac98-702174676ba5
+locale: en-us
 uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 breadcrumb_path: /security/breadcrumb/toc.json
 feedback_system: Standard
 feedback_help_link_type: ''
 ms.author: mas
 author: MarkSimos
-description: Learn how to identify and investigate app consent attacks, protect data, and minimize further risks.
 keywords: app consent grant, investigation, attack, illicit consent grant, microsoft threat protection, microsoft 365, search, query, telemetry, security events, antivirus, firewall, Microsoft Defender XDR
 search.product: DART
 ms.service: security
@@ -17,42 +19,30 @@ ms.mktglfcycl: deploy
 ms.sitesec: library
 ms.pagetype: security
 manager: CelesteDG
-ms.date: 2026-11-04T00:00:00.0000000Z
-ms.collection:
-- msftsolution-secops
+ms.date: 2026-11-04T00:00:00Z
+ms.collection: msftsolution-secops
 ms.topic: how-to
 ms.custom:
 - no-azure-ad-ps-ref
 - sfi-image-nochange
 - sfi-ga-nochange
-locale: en-us
 document_id: 590499c1-98a2-d72c-cc0f-f32e26b7d8b0
 document_version_independent_id: 590499c1-98a2-d72c-cc0f-f32e26b7d8b0
 original_content_git_url: https://github.com/MicrosoftDocs/security-pr/blob/live/security-docs/zero-trust/security-operations-playbook-app-consent.md
 site_name: Docs
 depot_name: MSDN.security-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.security-docs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_url: ''
 asset_id: zero-trust/security-operations-playbook-app-consent
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: security-docs/zero-trust/security-operations-playbook-app-consent.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/5cf46315-b33f-4e99-8224-a1592697eff9
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1ae5c491-970a-4062-8301-6336e69f9026
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/715d24c3-3683-4219-82c5-1e3c813fb7fc
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f2c3e52e-3667-4e8a-bf11-20b9eaccdc8c
-platformId: 084c3156-f88e-8a40-ac98-702174676ba5
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/security/blob/main/security-docs/zero-trust/security-operations-playbook-app-consent.md
 ---
 
-# App consent grant investigation | Microsoft Learn
+# App consent grant investigation
 
 This article provides guidance on identifying and investigating app consent attacks, protecting information, and minimizing further risks.
 

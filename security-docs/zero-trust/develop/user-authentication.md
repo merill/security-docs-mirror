@@ -1,49 +1,39 @@
 ---
-layout: Conceptual
 title: Authenticate users for Zero Trust | Microsoft Learn
+description: Learn best practices to authenticate app users and enhance application security with Zero Trust principles of least privilege and verify explicitly.
 canonicalUrl: https://learn.microsoft.com/en-us/security/zero-trust/develop/user-authentication
+platformId: b1411f0d-26ab-0522-34c6-13d0e757c842
+locale: en-us
 uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 breadcrumb_path: /security/breadcrumb/toc.json
 feedback_system: Standard
 feedback_help_link_type: ''
 ms.author: jricketts
 author: janicericketts
-description: Learn best practices to authenticate app users and enhance application security with Zero Trust principles of least privilege and verify explicitly.
 ms.subservice: zero-trust
 ms.topic: best-practice
-ms.date: 2025-04-18T00:00:00.0000000Z
+ms.date: 2025-04-18T00:00:00Z
 ms.custom: template-concept
 ms.service: security
-ms.collection:
-- zerotrust-dev
-locale: en-us
+ms.collection: zerotrust-dev
 document_id: 33c8be7d-a4aa-de62-71d0-9e83c7faacef
 document_version_independent_id: 33c8be7d-a4aa-de62-71d0-9e83c7faacef
 original_content_git_url: https://github.com/MicrosoftDocs/security-pr/blob/live/security-docs/zero-trust/develop/user-authentication.md
 site_name: Docs
 depot_name: MSDN.security-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.security-docs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_url: ''
 asset_id: zero-trust/develop/user-authentication
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: security-docs/zero-trust/develop/user-authentication.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/062d60c9-ee0f-402e-a046-b4e67c3572d6
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1e31b9be-b6e9-4221-a20b-d1460dbd5dfa
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-- https://authoring-docs-microsoft.poolparty.biz/devrel/17d3b3f6-a66e-4c69-9774-14a73c38e669
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8d63a4c4-4889-43b4-a98e-8e50dbfdb083
-platformId: b1411f0d-26ab-0522-34c6-13d0e757c842
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/security/blob/main/security-docs/zero-trust/develop/user-authentication.md
 ---
 
-# Authenticate users for Zero Trust | Microsoft Learn
+# Authenticate users for Zero Trust
 
 This article helps you, as a developer, to learn best practices for authenticating your application users in [Zero Trust application development](/en-us/entra/identity-platform/zero-trust-for-developers). Always enhance your application security with the Zero Trust principles of [least privilege and verify explicitly](/en-us/entra/identity-platform/secure-least-privileged-access).
 

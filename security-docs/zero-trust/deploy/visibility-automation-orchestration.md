@@ -1,48 +1,38 @@
 ---
-layout: Conceptual
 title: Visibility, automation, and orchestration with Zero Trust | Microsoft Learn
+description: Since Zero Trust doesn't assume that requests are trustworthy, establishing a means to attest to the trustworthiness of the request is critical to proving its point-in-time trustworthiness. This attestation requires the ability to gain visibility into the activities on and around the request.
 canonicalUrl: https://learn.microsoft.com/en-us/security/zero-trust/deploy/visibility-automation-orchestration
+platformId: cb261610-a6b1-9817-42ff-b04ad485d850
+locale: en-us
 uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 breadcrumb_path: /security/breadcrumb/toc.json
 feedback_system: Standard
 feedback_help_link_type: ''
 ms.author: raynew
 author: rayne-wiselman
-description: Since Zero Trust doesn't assume that requests are trustworthy, establishing a means to attest to the trustworthiness of the request is critical to proving its point-in-time trustworthiness. This attestation requires the ability to gain visibility into the activities on and around the request.
 ms.service: security
 ms.subservice: zero-trust
-ms.date: 2025-03-12T00:00:00.0000000Z
+ms.date: 2025-03-12T00:00:00Z
 ms.topic: concept-article
-ms.collection:
-- zerotrust-pillar
-locale: en-us
+ms.collection: zerotrust-pillar
 document_id: a0479ee3-2a1a-af65-838e-05b4afe1a078
 document_version_independent_id: 80ed2de5-d2e2-66c5-bb12-795a3ddb13cf
 original_content_git_url: https://github.com/MicrosoftDocs/security-pr/blob/live/security-docs/zero-trust/deploy/visibility-automation-orchestration.md
 site_name: Docs
 depot_name: MSDN.security-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.security-docs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_url: ''
 asset_id: zero-trust/deploy/visibility-automation-orchestration
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: security-docs/zero-trust/deploy/visibility-automation-orchestration.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43093068-2dda-408b-b3fe-dfd705c84f78
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1577a46d-8446-40bd-bfae-0578362f4d94
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8a94907f-2511-4271-b5ca-ec7f2e75067c
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/e453d60d-ba7e-43bc-8028-ec38e6b62512
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/cdf3f22d-5420-4d59-a2bf-66d6b3d9c828
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bffa8e88-f633-409d-a24d-083bdbc68872
-platformId: cb261610-a6b1-9817-42ff-b04ad485d850
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/security/blob/main/security-docs/zero-trust/deploy/visibility-automation-orchestration.md
 ---
 
-# Visibility, automation, and orchestration with Zero Trust | Microsoft Learn
+# Visibility, automation, and orchestration with Zero Trust
 
 ![](../media/icon-visibility-automation-orchestration-medium.png)
 

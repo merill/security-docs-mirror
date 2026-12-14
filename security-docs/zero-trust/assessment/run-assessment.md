@@ -1,49 +1,40 @@
 ---
-layout: Conceptual
 title: Run and Resume a Zero Trust Assessment | Microsoft Learn
+description: Run the Zero Trust Assessment across selected pillars and tests, configure output and timeouts, and resume processing an existing export.
 canonicalUrl: https://learn.microsoft.com/en-us/security/zero-trust/assessment/run-assessment
+platformId: a850f37d-ca1f-fad6-c761-6a5847c57552
+locale: en-us
 uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 breadcrumb_path: /security/breadcrumb/toc.json
 feedback_system: Standard
 feedback_help_link_type: ''
 ms.author: anstayk
 author: astaykov
-description: Run the Zero Trust Assessment across selected pillars and tests, configure output and timeouts, and resume processing an existing export.
 ms.reviewer: joflore
 ms.service: security
 ms.subservice: zero-trust
 ms.topic: how-to
-ms.date: 2026-11-11T00:00:00.0000000Z
+ms.date: 2026-11-11T00:00:00Z
 ms.custom: msecd-doc-authoring-1032
 ai-usage: ai-generated
-locale: en-us
 document_id: 2826abfa-591c-7483-7bd0-d127c6bd1ebe
 document_version_independent_id: 2826abfa-591c-7483-7bd0-d127c6bd1ebe
 original_content_git_url: https://github.com/MicrosoftDocs/security-pr/blob/live/security-docs/zero-trust/assessment/run-assessment.md
 site_name: Docs
 depot_name: MSDN.security-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.security-docs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_url: ''
 asset_id: zero-trust/assessment/run-assessment
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: security-docs/zero-trust/assessment/run-assessment.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/5cf46315-b33f-4e99-8224-a1592697eff9
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/715d24c3-3683-4219-82c5-1e3c813fb7fc
-platformId: a850f37d-ca1f-fad6-c761-6a5847c57552
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/security/blob/main/security-docs/zero-trust/assessment/run-assessment.md
 ---
 
-# Run and Resume a Zero Trust Assessment | Microsoft Learn
+# Run and Resume a Zero Trust Assessment
 
 Run all Zero Trust Assessment pillars or select a pillar and specific test IDs. You can also reuse an existing export to rerun assessment and report processing without collecting a fresh tenant snapshot. Before starting, connect to the services and choose a protected output directory.
 

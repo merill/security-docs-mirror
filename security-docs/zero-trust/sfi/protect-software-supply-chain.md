@@ -1,15 +1,17 @@
 ---
-layout: Conceptual
 title: Protect the software supply chain - Microsoft Secure Future Initiative | Microsoft Learn
+description: Protect the software supply chain by governing dependencies, producing software bills of materials, using trusted package sources, and enforcing secure build and release controls across engineering systems.
 canonicalUrl: https://learn.microsoft.com/en-us/security/zero-trust/sfi/protect-software-supply-chain
+platformId: 2371e9b2-1aa2-0613-883d-c0c7cee93f1d
+locale: en-us
 uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 breadcrumb_path: /security/breadcrumb/toc.json
 feedback_system: Standard
 feedback_help_link_type: ''
 ms.author: raynew
 author: rayne-wiselman
-description: Protect the software supply chain by governing dependencies, producing software bills of materials, using trusted package sources, and enforcing secure build and release controls across engineering systems.
-ms.date: 2026-11-09T00:00:00.0000000Z
+ms.date: 2026-11-09T00:00:00Z
 ms.service: security
 ms.subservice: zero-trust
 ms.topic: design-pattern
@@ -17,34 +19,23 @@ ms.collection:
 - highpri
 - zerotrust
 - sfi-zerotrust
-locale: en-us
 document_id: db01e32f-b7e5-ea4b-a973-b39a2dc7d8b1
 document_version_independent_id: db01e32f-b7e5-ea4b-a973-b39a2dc7d8b1
 original_content_git_url: https://github.com/MicrosoftDocs/security-pr/blob/live/security-docs/zero-trust/sfi/protect-software-supply-chain.md
 site_name: Docs
 depot_name: MSDN.security-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.security-docs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_url: ''
 asset_id: zero-trust/sfi/protect-software-supply-chain
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: security-docs/zero-trust/sfi/protect-software-supply-chain.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5bd2b3fa-c186-4b92-a3c8-09f22a249d37
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43093068-2dda-408b-b3fe-dfd705c84f78
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/7eba7926-b7b2-4a7a-bf89-e6ac53b3e7f6
-- https://authoring-docs-microsoft.poolparty.biz/devrel/e453d60d-ba7e-43bc-8028-ec38e6b62512
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 2371e9b2-1aa2-0613-883d-c0c7cee93f1d
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/security/blob/main/security-docs/zero-trust/sfi/protect-software-supply-chain.md
 ---
 
-# Protect the software supply chain - Microsoft Secure Future Initiative | Microsoft Learn
+# Protect the software supply chain - Microsoft Secure Future Initiative
 
 **Pillar name: Protect engineering systems** **Pattern name: Protect the software supply chain**
 

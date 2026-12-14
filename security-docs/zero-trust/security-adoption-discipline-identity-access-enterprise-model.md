@@ -1,42 +1,37 @@
 ---
-layout: Conceptual
 title: Build an enterprise access architecture across the security adoption Identities and Access discipline | Microsoft Learn
+description: Learn how to design an architecture for enterprise access within the security adoption Identities and Access discipline
 canonicalUrl: https://learn.microsoft.com/en-us/security/zero-trust/security-adoption-discipline-identity-access-enterprise-model
+platformId: ab3aae20-485b-8bb4-c9f9-3f708b6d33f9
+locale: en-us
 uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 breadcrumb_path: /security/breadcrumb/toc.json
 feedback_system: Standard
 feedback_help_link_type: ''
 ms.author: raynew
 author: rayne-wiselman
-description: Learn how to design an architecture for enterprise access within the security adoption Identities and Access discipline
-ms.date: 2026-11-04T00:00:00.0000000Z
+ms.date: 2026-11-04T00:00:00Z
 ms.service: security
 ms.subservice: zero-trust
 ms.topic: concept-article
-locale: en-us
 document_id: 87f613a2-d3e3-72de-820c-601ea51ea8a2
 document_version_independent_id: 87f613a2-d3e3-72de-820c-601ea51ea8a2
 original_content_git_url: https://github.com/MicrosoftDocs/security-pr/blob/live/security-docs/zero-trust/security-adoption-discipline-identity-access-enterprise-model.md
 site_name: Docs
 depot_name: MSDN.security-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.security-docs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_url: ''
 asset_id: zero-trust/security-adoption-discipline-identity-access-enterprise-model
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: security-docs/zero-trust/security-adoption-discipline-identity-access-enterprise-model.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-platformId: ab3aae20-485b-8bb4-c9f9-3f708b6d33f9
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/security/blob/main/security-docs/zero-trust/security-adoption-discipline-identity-access-enterprise-model.md
 ---
 
-# Build an enterprise access architecture across the security adoption Identities and Access discipline | Microsoft Learn
+# Build an enterprise access architecture across the security adoption Identities and Access discipline
 
 This article describes how to design an enterprise access model as part of an [Access and Identities discipline](security-adoption-discipline-identity-access).
 

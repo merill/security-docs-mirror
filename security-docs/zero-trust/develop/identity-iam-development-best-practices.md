@@ -1,51 +1,41 @@
 ---
-layout: Conceptual
 title: Zero Trust identity and access management best practices | Microsoft Learn
+description: Learn identity and access management (IAM) best practices for application development to  ensure Zero Trust compliance.
 canonicalUrl: https://learn.microsoft.com/en-us/security/zero-trust/develop/identity-iam-development-best-practices
+platformId: 2c439eff-f698-bb51-8815-c1cd371cc5e5
+locale: en-us
 uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 breadcrumb_path: /security/breadcrumb/toc.json
 feedback_system: Standard
 feedback_help_link_type: ''
 ms.author: jricketts
 author: janicericketts
-description: Learn identity and access management (IAM) best practices for application development to  ensure Zero Trust compliance.
 ms.subservice: zero-trust
 ms.topic: best-practice
 ms.service: security
-ms.date: 2025-02-24T00:00:00.0000000Z
-ms.collection:
-- zerotrust-dev
+ms.date: 2025-02-24T00:00:00Z
+ms.collection: zerotrust-dev
 ms.custom:
 - template-concept
 - sfi-ropc-nochange
-locale: en-us
 document_id: 35a42020-8719-3255-db57-896025df52dd
 document_version_independent_id: 35a42020-8719-3255-db57-896025df52dd
 original_content_git_url: https://github.com/MicrosoftDocs/security-pr/blob/live/security-docs/zero-trust/develop/identity-iam-development-best-practices.md
 site_name: Docs
 depot_name: MSDN.security-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.security-docs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_url: ''
 asset_id: zero-trust/develop/identity-iam-development-best-practices
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: security-docs/zero-trust/develop/identity-iam-development-best-practices.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5f286262-a4cb-47f4-92d3-dc24f172492b
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1e31b9be-b6e9-4221-a20b-d1460dbd5dfa
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90571f66-8410-4272-8117-79ce87fc2dcc
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8d63a4c4-4889-43b4-a98e-8e50dbfdb083
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-platformId: 2c439eff-f698-bb51-8815-c1cd371cc5e5
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/security/blob/main/security-docs/zero-trust/develop/identity-iam-development-best-practices.md
 ---
 
-# Zero Trust identity and access management best practices | Microsoft Learn
+# Zero Trust identity and access management best practices
 
 This article helps you, as a developer, to understand identity and access management best practices for your application development lifecycle. You start developing secure, [Zero Trust compliant](identity-zero-trust-compliance) applications with identity and access management (IAM).
 

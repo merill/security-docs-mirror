@@ -1,41 +1,36 @@
 ---
-layout: Conceptual
 title: Identifying Security Bug Reports Based on Report Titles and Noisy Data | Microsoft Learn
+description: Learn about Microsoft's lessons-learned from using machine learning to improve the accuracy of labeling in security bug reports (SCRs).
 canonicalUrl: https://learn.microsoft.com/en-us/security/engineering/identifying-security-bug-reports
+platformId: a76c1391-579d-45a7-ea2f-c02aea992ac1
+locale: en-us
 uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 breadcrumb_path: /security/breadcrumb/toc.json
 feedback_system: Standard
 feedback_help_link_type: ''
 ms.author: raynew
 author: rayne-wiselman
-ms.date: 2025-03-12T00:00:00.0000000Z
-description: Learn about Microsoft's lessons-learned from using machine learning to improve the accuracy of labeling in security bug reports (SCRs).
+ms.date: 2025-03-12T00:00:00Z
 ms.service: security
 ms.topic: concept-article
-locale: en-us
 document_id: 845c7d4f-ef7a-eb71-bf16-53492d811001
 document_version_independent_id: 57432781-a67f-5cd0-1172-a8c88b246ca1
 original_content_git_url: https://github.com/MicrosoftDocs/security-pr/blob/live/security-docs/engineering/Identifying-Security-Bug-Reports.md
 site_name: Docs
 depot_name: MSDN.security-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.security-docs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_url: ''
 asset_id: engineering/identifying-security-bug-reports
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: security-docs/engineering/Identifying-Security-Bug-Reports.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d6f38669-3d05-40f2-afd8-e49f7dd20884
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/55265cca-de9b-48dc-a77a-9047cc39a575
-platformId: a76c1391-579d-45a7-ea2f-c02aea992ac1
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/security/blob/main/security-docs/engineering/Identifying-Security-Bug-Reports.md
 ---
 
-# Identifying Security Bug Reports Based on Report Titles and Noisy Data | Microsoft Learn
+# Identifying Security Bug Reports Based on Report Titles and Noisy Data
 
 | Mayana Pereira | Scott Christiansen |
 | --- | --- |

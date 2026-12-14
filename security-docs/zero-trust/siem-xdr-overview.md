@@ -1,17 +1,19 @@
 ---
-layout: Conceptual
 title: Incident Response with XDR and Integrated SIEM | Microsoft Learn
+description: Learn how to integrate Microsoft Sentinel and Defender XDR to quickly respond to incidents and improve Zero Trust security.
 canonicalUrl: https://learn.microsoft.com/en-us/security/zero-trust/siem-xdr-overview
+platformId: 69be2dcf-cf2a-09b2-f789-ac0b15f8e538
+locale: en-us
 uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 breadcrumb_path: /security/breadcrumb/toc.json
 feedback_system: Standard
 feedback_help_link_type: ''
 ms.author: bagol
 author: batamig
-description: Learn how to integrate Microsoft Sentinel and Defender XDR to quickly respond to incidents and improve Zero Trust security.
 ms.subservice: zero-trust
 manager: raynemw
-ms.date: 2025-02-12T00:00:00.0000000Z
+ms.date: 2025-02-12T00:00:00Z
 ms.topic: concept-article
 ms.service: security
 ms.collection:
@@ -21,34 +23,23 @@ ms.collection:
 - zerotrust-azure
 - usx-security
 ms.localizationpriority: medium
-locale: en-us
 document_id: d2006b65-7595-77b9-2afb-1d5089f066a9
 document_version_independent_id: d2006b65-7595-77b9-2afb-1d5089f066a9
 original_content_git_url: https://github.com/MicrosoftDocs/security-pr/blob/live/security-docs/zero-trust/siem-xdr-overview.md
 site_name: Docs
 depot_name: MSDN.security-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.security-docs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_url: ''
 asset_id: zero-trust/siem-xdr-overview
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: security-docs/zero-trust/siem-xdr-overview.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1577a46d-8446-40bd-bfae-0578362f4d94
-- https://authoring-docs-microsoft.poolparty.biz/devrel/8a94907f-2511-4271-b5ca-ec7f2e75067c
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/cdf3f22d-5420-4d59-a2bf-66d6b3d9c828
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bffa8e88-f633-409d-a24d-083bdbc68872
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98
-platformId: 69be2dcf-cf2a-09b2-f789-ac0b15f8e538
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/security/blob/main/security-docs/zero-trust/siem-xdr-overview.md
 ---
 
-# Incident Response with XDR and Integrated SIEM | Microsoft Learn
+# Incident Response with XDR and Integrated SIEM
 
 This solution guide shows you how to set up Microsoft extended detection and response (XDR) tools and how to integrate these with Microsoft Sentinel so your organization can respond to and remediate cybersecurity attacks faster.
 

@@ -1,52 +1,42 @@
 ---
-layout: Conceptual
 title: Configure group claims and app roles in tokens | Microsoft Learn
+description: Configure app role definitions and security groups to improve flexibility and control while increasing app Zero Trust security with least privilege.
 canonicalUrl: https://learn.microsoft.com/en-us/security/zero-trust/develop/configure-tokens-group-claims-app-roles
+platformId: bd771b24-a28a-2808-27f5-7ce2edb7295d
+locale: en-us
 uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 breadcrumb_path: /security/breadcrumb/toc.json
 feedback_system: Standard
 feedback_help_link_type: ''
 ms.author: jricketts
 author: janicericketts
-description: Configure app role definitions and security groups to improve flexibility and control while increasing app Zero Trust security with least privilege.
 ms.subservice: zero-trust
 ms.topic: concept-article
 ms.service: security
-ms.date: 2025-04-18T00:00:00.0000000Z
-ms.collection:
-- zerotrust-dev
+ms.date: 2025-04-18T00:00:00Z
+ms.collection: zerotrust-dev
 ms.custom:
 - template-concept
 - sfi-image-nochange
 - sfi-ropc-nochange
-locale: en-us
 document_id: 1d4345d3-bce9-36b8-0b7c-6ae4338dfe49
 document_version_independent_id: 1d4345d3-bce9-36b8-0b7c-6ae4338dfe49
 original_content_git_url: https://github.com/MicrosoftDocs/security-pr/blob/live/security-docs/zero-trust/develop/configure-tokens-group-claims-app-roles.md
 site_name: Docs
 depot_name: MSDN.security-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.security-docs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_url: ''
 asset_id: zero-trust/develop/configure-tokens-group-claims-app-roles
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: security-docs/zero-trust/develop/configure-tokens-group-claims-app-roles.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1ae5c491-970a-4062-8301-6336e69f9026
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/f2c3e52e-3667-4e8a-bf11-20b9eaccdc8c
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-platformId: bd771b24-a28a-2808-27f5-7ce2edb7295d
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/security/blob/main/security-docs/zero-trust/develop/configure-tokens-group-claims-app-roles.md
 ---
 
-# Configure group claims and app roles in tokens | Microsoft Learn
+# Configure group claims and app roles in tokens
 
 This article helps you to configure your apps with app role definitions and assign security groups to app roles so that you can improve flexibility and control while increasing application security with least privilege.
 

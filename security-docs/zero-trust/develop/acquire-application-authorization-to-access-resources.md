@@ -1,49 +1,41 @@
 ---
-layout: Conceptual
 title: Acquire authorization to access resources | Microsoft Learn
+description: As a developer, learn how to best ensure Zero Trust when acquiring resource access permissions for your application.
 canonicalUrl: https://learn.microsoft.com/en-us/security/zero-trust/develop/acquire-application-authorization-to-access-resources
+platformId: 60fca58a-607c-55dd-8841-60993a4918eb
+locale: en-us
 uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 breadcrumb_path: /security/breadcrumb/toc.json
 feedback_system: Standard
 feedback_help_link_type: ''
 ms.author: jricketts
 author: janicericketts
-description: As a developer, learn how to best ensure Zero Trust when acquiring resource access permissions for your application.
 ms.subservice: zero-trust
 ms.topic: how-to
 ms.service: security
-ms.date: 2025-02-24T00:00:00.0000000Z
-ms.collection:
-- zerotrust-dev
+ms.date: 2025-02-24T00:00:00Z
+ms.collection: zerotrust-dev
 ms.custom:
 - template-concept
 - sfi-ropc-nochange
-locale: en-us
 document_id: 7bdbe45f-d332-9e07-093d-d4ef8ed0eb93
 document_version_independent_id: 7bdbe45f-d332-9e07-093d-d4ef8ed0eb93
 original_content_git_url: https://github.com/MicrosoftDocs/security-pr/blob/live/security-docs/zero-trust/develop/acquire-application-authorization-to-access-resources.md
 site_name: Docs
 depot_name: MSDN.security-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.security-docs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_url: ''
 asset_id: zero-trust/develop/acquire-application-authorization-to-access-resources
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: security-docs/zero-trust/develop/acquire-application-authorization-to-access-resources.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5fc61396-d075-4560-aece-fdbda73d243f
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/ad9437c1-8cda-4537-ad69-b4b263652e13
-platformId: 60fca58a-607c-55dd-8841-60993a4918eb
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/security/blob/main/security-docs/zero-trust/develop/acquire-application-authorization-to-access-resources.md
 ---
 
-# Acquire authorization to access resources | Microsoft Learn
+# Acquire authorization to access resources
 
 This article helps you, as a developer, to understand how to best ensure [Zero Trust](overview) when acquiring resource access permissions for your application. To access protected resources like email or calendar data, your application needs the resource owner's *authorization*. The resource owner can *consent* to or deny your app's request. Your app receives an access token when the resource owner grants consent; your app doesn't receive an access token when the resource owner denies access.
 

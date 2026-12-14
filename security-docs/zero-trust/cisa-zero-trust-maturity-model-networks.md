@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: CISA Zero Trust Maturity Model for the networks pillar | Microsoft Learn
+description: For the networks pillar, enable Zero Trust capabilities with integrated security tools for a secure and resilient cybersecurity framework.
 canonicalUrl: https://learn.microsoft.com/en-us/security/zero-trust/cisa-zero-trust-maturity-model-networks
+platformId: 42d8e2ce-fd5e-ffa6-d03f-ad5bef12577d
+locale: en-us
 uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 breadcrumb_path: /security/breadcrumb/toc.json
 feedback_system: Standard
 feedback_help_link_type: ''
 ms.author: jricketts
 author: jricketts
-description: For the networks pillar, enable Zero Trust capabilities with integrated security tools for a secure and resilient cybersecurity framework.
 ms.service: security
 ms.topic: concept-article
-ms.date: 2026-11-04T00:00:00.0000000Z
+ms.date: 2026-11-04T00:00:00Z
 ms.subservice: zero-trust
 manager: martinco
 ms.reviewer: kbrewer
-locale: en-us
 document_id: a2bf8818-d7a4-fd4f-4789-8228c5224625
 document_version_independent_id: a2bf8818-d7a4-fd4f-4789-8228c5224625
 original_content_git_url: https://github.com/MicrosoftDocs/security-pr/blob/live/security-docs/zero-trust/cisa-zero-trust-maturity-model-networks.md
 site_name: Docs
 depot_name: MSDN.security-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.security-docs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_url: ''
 asset_id: zero-trust/cisa-zero-trust-maturity-model-networks
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: security-docs/zero-trust/cisa-zero-trust-maturity-model-networks.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/68ec7f3a-2bc6-459f-b959-19beb729907d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/20ed8455-bc18-4537-87a4-83784e7b2a39
-- https://authoring-docs-microsoft.poolparty.biz/devrel/85ee13c4-5d0b-41b0-895d-b7e834668123
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/90370425-aca4-4a39-9533-d52e5e002a5d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9a7f703b-30bb-4d62-9eb4-97213f571849
-- https://authoring-docs-microsoft.poolparty.biz/devrel/7e79a0d4-3b49-4899-aac2-fbdd26ca15a8
-platformId: 42d8e2ce-fd5e-ffa6-d03f-ad5bef12577d
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/security/blob/main/security-docs/zero-trust/cisa-zero-trust-maturity-model-networks.md
 ---
 
-# CISA Zero Trust Maturity Model for the networks pillar | Microsoft Learn
+# CISA Zero Trust Maturity Model for the networks pillar
 
 This section has Microsoft guidance and recommendations for the [CISA Zero Trust Maturity Model](https://www.cisa.gov/zero-trust-maturity-model) in the networks pillar. For more information, see [Secure networks with Zero Trust](/en-us/security/zero-trust/deploy/networks).
 

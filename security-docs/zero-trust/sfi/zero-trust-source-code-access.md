@@ -1,15 +1,17 @@
 ---
-layout: Conceptual
 title: Zero Trust for source code access - Microsoft Secure Future Initiative | Microsoft Learn
+description: Apply Zero Trust principles to source code access by strengthening authentication, verifying developer presence, limiting privilege, and governing changes to critical repositories.
 canonicalUrl: https://learn.microsoft.com/en-us/security/zero-trust/sfi/zero-trust-source-code-access
+platformId: 0b867edd-5449-9575-5589-63958279f330
+locale: en-us
 uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 breadcrumb_path: /security/breadcrumb/toc.json
 feedback_system: Standard
 feedback_help_link_type: ''
 ms.author: raynew
 author: rayne-wiselman
-description: Apply Zero Trust principles to source code access by strengthening authentication, verifying developer presence, limiting privilege, and governing changes to critical repositories.
-ms.date: 2026-11-09T00:00:00.0000000Z
+ms.date: 2026-11-09T00:00:00Z
 ms.service: security
 ms.subservice: zero-trust
 ms.topic: design-pattern
@@ -17,30 +19,23 @@ ms.collection:
 - highpri
 - zerotrust
 - sfi-zerotrust
-locale: en-us
 document_id: b93f828f-a8d4-fc62-a193-3122c9d12414
 document_version_independent_id: b93f828f-a8d4-fc62-a193-3122c9d12414
 original_content_git_url: https://github.com/MicrosoftDocs/security-pr/blob/live/security-docs/zero-trust/sfi/zero-trust-source-code-access.md
 site_name: Docs
 depot_name: MSDN.security-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.security-docs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_url: ''
 asset_id: zero-trust/sfi/zero-trust-source-code-access
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: security-docs/zero-trust/sfi/zero-trust-source-code-access.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-platformId: 0b867edd-5449-9575-5589-63958279f330
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/security/blob/main/security-docs/zero-trust/sfi/zero-trust-source-code-access.md
 ---
 
-# Zero Trust for source code access - Microsoft Secure Future Initiative | Microsoft Learn
+# Zero Trust for source code access - Microsoft Secure Future Initiative
 
 **Pillar name: Protect engineering systems** **Pattern name: Zero Trust for source code access**
 

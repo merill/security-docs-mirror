@@ -1,14 +1,16 @@
 ---
-layout: Conceptual
 title: Prerequisite work for implementing Zero Trust identity and device access policies | Microsoft Learn
+description: This article describes the prerequisites you need to meet to use Zero Trust identity and device access policies and configurations.
 canonicalUrl: https://learn.microsoft.com/en-us/security/zero-trust/zero-trust-identity-device-access-policies-prerequisite
+platformId: ac8490c3-ab5e-36c5-b09d-9ddfc9cabcaf
+locale: en-us
 uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 breadcrumb_path: /security/breadcrumb/toc.json
 feedback_system: Standard
 feedback_help_link_type: ''
 ms.author: chrisda
 author: chrisda
-description: This article describes the prerequisites you need to meet to use Zero Trust identity and device access policies and configurations.
 ms.subservice: zero-trust
 manager: dansimp
 ms.service: security
@@ -24,35 +26,24 @@ ms.collection:
 - m365solution-scenario
 - zerotrust-solution
 - tier2
-ms.date: 2025-03-10T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-03-10T00:00:00Z
 document_id: 9084e978-793d-31de-fe8c-6e4bb37113f7
 document_version_independent_id: 9084e978-793d-31de-fe8c-6e4bb37113f7
 original_content_git_url: https://github.com/MicrosoftDocs/security-pr/blob/live/security-docs/zero-trust/zero-trust-identity-device-access-policies-prerequisite.md
 site_name: Docs
 depot_name: MSDN.security-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.security-docs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_url: ''
 asset_id: zero-trust/zero-trust-identity-device-access-policies-prerequisite
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: security-docs/zero-trust/zero-trust-identity-device-access-policies-prerequisite.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1dd701e0-441f-4b0a-9806-aa47decc4e35
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0a2fc935-5977-4aa6-9f55-0be03bd2acb8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: ac8490c3-ab5e-36c5-b09d-9ddfc9cabcaf
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/security/blob/main/security-docs/zero-trust/zero-trust-identity-device-access-policies-prerequisite.md
 ---
 
-# Prerequisite work for implementing Zero Trust identity and device access policies | Microsoft Learn
+# Prerequisite work for implementing Zero Trust identity and device access policies
 
 This article describes the prerequisites admins must meet to use recommended Zero Trust identity and device access policies, and to use Conditional Access. It also discusses the recommended defaults for configuring client platforms for the best single sign-on (SSO) experience.
 

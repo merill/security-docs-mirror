@@ -1,45 +1,39 @@
 ---
-layout: Conceptual
 title: Secure app identity with permissions and access | Microsoft Learn
+description: Learn how to authenticate users, authorize access, minimize permissions, protect APIs and tokens, and operate application identities by using Zero Trust principles.
 canonicalUrl: https://learn.microsoft.com/en-us/security/zero-trust/develop/identity
+platformId: 7bb57b48-2931-f857-bc13-fd9e9a7fff0c
+locale: en-us
 uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 breadcrumb_path: /security/breadcrumb/toc.json
 feedback_system: Standard
 feedback_help_link_type: ''
 ms.author: jricketts
 author: janicericketts
-description: Learn how to authenticate users, authorize access, minimize permissions, protect APIs and tokens, and operate application identities by using Zero Trust principles.
-ms.date: 2026-11-10T00:00:00.0000000Z
+ms.date: 2026-11-10T00:00:00Z
 ai-usage: ai-assisted
 ms.subservice: zero-trust
 ms.topic: hub-page
 ms.service: security
-ms.collection:
-- zerotrust-dev
-locale: en-us
+ms.collection: zerotrust-dev
 document_id: 96b969cd-5e6b-ccdb-e1ab-4b5d92390097
 document_version_independent_id: 5ee81712-a589-f1d8-8f7e-7faedd9388e6
 original_content_git_url: https://github.com/MicrosoftDocs/security-pr/blob/live/security-docs/zero-trust/develop/identity.md
 site_name: Docs
 depot_name: MSDN.security-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.security-docs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_url: ''
 asset_id: zero-trust/develop/identity
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: security-docs/zero-trust/develop/identity.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-platformId: 7bb57b48-2931-f857-bc13-fd9e9a7fff0c
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/security/blob/main/security-docs/zero-trust/develop/identity.md
 ---
 
-# Secure app identity with permissions and access | Microsoft Learn
+# Secure app identity with permissions and access
 
 Use this guide to build applications that authenticate identities, authorize access, minimize privilege, and protect APIs and tokens by using Zero Trust principles. It's for developers, application architects, identity professionals, and platform teams that design or govern application access.
 

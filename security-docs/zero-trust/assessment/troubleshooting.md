@@ -1,47 +1,40 @@
 ---
-layout: Conceptual
 title: Troubleshoot the Zero Trust Assessment | Microsoft Learn
+description: Troubleshoot Zero Trust Assessment connections, dependencies, and reports, locate logs, and collect diagnostics safely for community help.
 canonicalUrl: https://learn.microsoft.com/en-us/security/zero-trust/assessment/troubleshooting
+platformId: a0127248-dcf6-54db-9ef9-315fae2c3fc0
+locale: en-us
 uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 breadcrumb_path: /security/breadcrumb/toc.json
 feedback_system: Standard
 feedback_help_link_type: ''
 ms.author: anstayk
 author: astaykov
-description: Troubleshoot Zero Trust Assessment connections, dependencies, and reports, locate logs, and collect diagnostics safely for community help.
 ms.reviewer: joflore
 ms.service: security
 ms.subservice: zero-trust
 ms.topic: troubleshooting-general
-ms.date: 2026-11-11T00:00:00.0000000Z
+ms.date: 2026-11-11T00:00:00Z
 ms.custom: msecd-doc-authoring-1032
 ai-usage: ai-generated
-locale: en-us
 document_id: b8796a9a-04c2-aa48-b4e9-ae2d26327b4f
 document_version_independent_id: b8796a9a-04c2-aa48-b4e9-ae2d26327b4f
 original_content_git_url: https://github.com/MicrosoftDocs/security-pr/blob/live/security-docs/zero-trust/assessment/troubleshooting.md
 site_name: Docs
 depot_name: MSDN.security-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.security-docs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_url: ''
 asset_id: zero-trust/assessment/troubleshooting
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: security-docs/zero-trust/assessment/troubleshooting.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/5cf46315-b33f-4e99-8224-a1592697eff9
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/715d24c3-3683-4219-82c5-1e3c813fb7fc
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-platformId: a0127248-dcf6-54db-9ef9-315fae2c3fc0
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/security/blob/main/security-docs/zero-trust/assessment/troubleshooting.md
 ---
 
-# Troubleshoot the Zero Trust Assessment | Microsoft Learn
+# Troubleshoot the Zero Trust Assessment
 
 Investigate Zero Trust Assessment connection failures, skipped checks, slow runs, dependency conflicts, and report problems. Start with the affected stage, then collect diagnostics if the symptom-specific checks don't resolve the issue. Keep the PowerShell session or available diagnostics for your investigation.
 

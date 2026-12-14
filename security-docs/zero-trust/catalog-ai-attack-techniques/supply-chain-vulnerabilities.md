@@ -1,47 +1,38 @@
 ---
-layout: Conceptual
 title: 6. Supply Chain Vulnerabilities (OSS) | Microsoft Learn
+description: Covers how poisoned open-source models, libraries, or packages can introduce backdoors into AI systems, and the vetting controls needed to mitigate them.
 canonicalUrl: https://learn.microsoft.com/en-us/security/zero-trust/catalog-ai-attack-techniques/supply-chain-vulnerabilities
+platformId: 6bcb9b77-20a6-64fb-7e86-a80f623daccd
+locale: en-us
 uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 breadcrumb_path: /security/breadcrumb/toc.json
 feedback_system: Standard
 feedback_help_link_type: ''
 ms.author: ridive
 author: richarddiver-ms
-description: Covers how poisoned open-source models, libraries, or packages can introduce backdoors into AI systems, and the vetting controls needed to mitigate them.
-ms.date: 2026-07-28T00:00:00.0000000Z
+ms.date: 2026-07-28T00:00:00Z
 ms.custom: msecd-doc-authoring-1012
 ms.topic: concept-article
 ms.service: security
 ms.subservice: zero-trust
-locale: en-us
 document_id: 5d408af0-db80-24ad-4216-bb67209257a6
 document_version_independent_id: 5d408af0-db80-24ad-4216-bb67209257a6
 original_content_git_url: https://github.com/MicrosoftDocs/security-pr/blob/live/security-docs/zero-trust/catalog-ai-attack-techniques/supply-chain-vulnerabilities.md
 site_name: Docs
 depot_name: MSDN.security-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.security-docs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_url: ''
 asset_id: zero-trust/catalog-ai-attack-techniques/supply-chain-vulnerabilities
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: security-docs/zero-trust/catalog-ai-attack-techniques/supply-chain-vulnerabilities.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/2624a017-7337-44fa-9494-a407bb0e59fa
-- https://authoring-docs-microsoft.poolparty.biz/devrel/97159432-14a9-4307-a469-d2f2c75f0e33
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/a438284e-c3c3-4c36-ab0b-aa7c244b912c
-- https://authoring-docs-microsoft.poolparty.biz/devrel/50565c62-5f6b-4687-be38-323113c72c2e
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-platformId: 6bcb9b77-20a6-64fb-7e86-a80f623daccd
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/security/blob/main/security-docs/zero-trust/catalog-ai-attack-techniques/supply-chain-vulnerabilities.md
 ---
 
-# 6. Supply Chain Vulnerabilities (OSS) | Microsoft Learn
+# 6. Supply Chain Vulnerabilities (OSS)
 
 One notable case in 2023 was the **Mithril Security demo**: researchers uploaded a slightly modified LLM to a public repository (Hugging Face) that appeared normal but was **trained to output a specific falsehood when asked about a target phrase**. This poisoned model, if adopted by an unsuspecting organization, would deliver that misinformation convincingly while otherwise behaving normally – a supply chain backdoor.
 

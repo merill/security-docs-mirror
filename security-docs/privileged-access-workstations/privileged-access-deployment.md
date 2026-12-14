@@ -1,47 +1,38 @@
 ---
-layout: Conceptual
 title: Deploying a privileged access solution - Privileged access | Microsoft Learn
+description: Configuring and deploying components of a privileged access solution
 canonicalUrl: https://learn.microsoft.com/en-us/security/privileged-access-workstations/privileged-access-deployment
+platformId: 48ce9a6d-b1ab-d55b-1c41-2f661637b182
+locale: en-us
 uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 breadcrumb_path: /security/breadcrumb/toc.json
 feedback_system: None
 feedback_help_link_type: ''
 ms.author: raynew
 author: rayne-wiselman
-description: Configuring and deploying components of a privileged access solution
 ms.service: security
 ms.subservice: privileged-access
 ms.topic: how-to
-ms.date: 2024-06-20T00:00:00.0000000Z
+ms.date: 2024-06-20T00:00:00Z
 ms.reviewer: frasim
-locale: en-us
 document_id: c43f9aaa-a605-13ce-38b2-b5e51d0dee34
 document_version_independent_id: c43f9aaa-a605-13ce-38b2-b5e51d0dee34
 original_content_git_url: https://github.com/MicrosoftDocs/security-pr/blob/live/security-docs/privileged-access-workstations/privileged-access-deployment.md
 site_name: Docs
 depot_name: MSDN.security-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.security-docs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_url: ''
 asset_id: privileged-access-workstations/privileged-access-deployment
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: security-docs/privileged-access-workstations/privileged-access-deployment.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-platformId: 48ce9a6d-b1ab-d55b-1c41-2f661637b182
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/security/blob/main/security-docs/privileged-access-workstations/privileged-access-deployment.md
 ---
 
-# Deploying a privileged access solution - Privileged access | Microsoft Learn
+# Deploying a privileged access solution - Privileged access
 
 This document guides you through implementing the technical components of the [privileged access strategy](privileged-access-strategy), including secure accounts, workstations and devices, and interface security (with conditional access policy).
 

@@ -1,47 +1,38 @@
 ---
-layout: Conceptual
 title: Legacy privileged access guidance - Privileged access | Microsoft Learn
+description: How privileged access workstations can help secure your organization
 canonicalUrl: https://learn.microsoft.com/en-us/security/privileged-access-workstations/legacy-privileged-access-devices
+platformId: 79bf3140-4e92-1466-e49d-2834dadca563
+locale: en-us
 uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 breadcrumb_path: /security/breadcrumb/toc.json
 feedback_system: None
 feedback_help_link_type: ''
 ms.author: raynew
 author: rayne-wiselman
-description: How privileged access workstations can help secure your organization
 ms.service: security
 ms.subservice: privileged-access
 ms.topic: archived
-ms.date: 2024-01-26T00:00:00.0000000Z
+ms.date: 2024-01-26T00:00:00Z
 ms.reviewer: mas, jnoyce
-locale: en-us
 document_id: da3b4697-5303-a7b7-46eb-89fd60900099
 document_version_independent_id: da3b4697-5303-a7b7-46eb-89fd60900099
 original_content_git_url: https://github.com/MicrosoftDocs/security-pr/blob/live/security-docs/privileged-access-workstations/legacy-privileged-access-devices.md
 site_name: Docs
 depot_name: MSDN.security-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.security-docs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_url: ''
 asset_id: privileged-access-workstations/legacy-privileged-access-devices
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: security-docs/privileged-access-workstations/legacy-privileged-access-devices.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/19ec6774-09b8-473e-a17e-b17b518bbad7
-- https://authoring-docs-microsoft.poolparty.biz/devrel/486161dc-fa28-4625-9b1c-1a21d690bc8d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ade36b61-c646-4bd8-87ee-f3a843461962
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5dd28c86-729c-4723-ab5a-57e26fcec2a8
-platformId: 79bf3140-4e92-1466-e49d-2834dadca563
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/security/blob/main/security-docs/privileged-access-workstations/legacy-privileged-access-devices.md
 ---
 
-# Legacy privileged access guidance - Privileged access | Microsoft Learn
+# Legacy privileged access guidance - Privileged access
 
 Important
 

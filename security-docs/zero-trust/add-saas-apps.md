@@ -1,15 +1,17 @@
 ---
-layout: Conceptual
 title: Add SaaS apps to Microsoft Entra ID and to the scope of policies | Microsoft Learn
+description: Learn steps to add SaaS apps to Microsoft Entra ID and to the scope of identity and device policies.
 canonicalUrl: https://learn.microsoft.com/en-us/security/zero-trust/add-saas-apps
+platformId: fb59aad6-a87e-93ba-0777-2088ef6d532d
+locale: en-us
 uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 breadcrumb_path: /security/breadcrumb/toc.json
 feedback_system: Standard
 feedback_help_link_type: ''
 ms.author: macapara
 author: mjcaparas
-description: Learn steps to add SaaS apps to Microsoft Entra ID and to the scope of identity and device policies.
-ms.date: 2024-04-18T00:00:00.0000000Z
+ms.date: 2024-04-18T00:00:00Z
 ms.service: security
 ms.subservice: zero-trust
 ms.topic: concept-article
@@ -19,30 +21,23 @@ ms.collection:
 - m365solution-zero-trust
 - zerotrust-solution
 - highpri
-locale: en-us
 document_id: 1a933d7f-5dcb-42c5-f8fd-3d20c790dec3
 document_version_independent_id: 1a933d7f-5dcb-42c5-f8fd-3d20c790dec3
 original_content_git_url: https://github.com/MicrosoftDocs/security-pr/blob/live/security-docs/zero-trust/add-saas-apps.md
 site_name: Docs
 depot_name: MSDN.security-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.security-docs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_url: ''
 asset_id: zero-trust/add-saas-apps
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: security-docs/zero-trust/add-saas-apps.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-platformId: fb59aad6-a87e-93ba-0777-2088ef6d532d
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/security/blob/main/security-docs/zero-trust/add-saas-apps.md
 ---
 
-# Add SaaS apps to Microsoft Entra ID and to the scope of policies | Microsoft Learn
+# Add SaaS apps to Microsoft Entra ID and to the scope of policies
 
 Microsoft Entra ID is Microsoft's cloud-based identity and access management service. Microsoft Entra ID provides secure authentication and authorization solutions so that customers, partners, and employees can access the applications they need. Microsoft Entra ID, [Conditional Access](/en-us/azure/active-directory/conditional-access/overview), [multifactor authentication](/en-us/azure/active-directory/authentication/concept-mfa-howitworks), [single-sign on (SSO)](/en-us/azure/active-directory/hybrid/how-to-connect-sso), and [automatic user provisioning](/en-us/azure/active-directory/app-provisioning/user-provisioning) make identity and access management easy and secure.
 

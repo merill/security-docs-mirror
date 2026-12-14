@@ -1,42 +1,33 @@
 ---
-layout: Hub
 title: Zero Trust Guidance Center | Microsoft Learn
+description: Learn about Zero Trust, a security strategy that assumes breach and verifies every request. Find SAF guidance, deployment guides, assessment tools, and workshops to implement Zero Trust principles that protect and enable secure operations across identity, endpoints, applications, data, infrastructure, and networks in your organization.
 canonicalUrl: https://learn.microsoft.com/en-us/security/zero-trust/
-summary: Zero Trust security “assumes breach,” “never trusts,” and “always verifies.” The Zero Trust Guidance Center helps you adopt security, deliver secure business outcomes, and protect technology pillars such as identity, devices, and data across your organization.
+platformId: d30ef382-af12-2b73-b9c4-f2a45565ebe6
+locale: en-us
 uhfHeaderId: MSDocsHeader-Security
+page_type: hub
+summary: Zero Trust security “assumes breach,” “never trusts,” and “always verifies.” The Zero Trust Guidance Center helps you adopt security, deliver secure business outcomes, and protect technology pillars such as identity, devices, and data across your organization.
+schema: Hub
 breadcrumb_path: /security/breadcrumb/toc.json
 feedback_system: Standard
 feedback_help_link_type: ''
 ms.author: mas
 author: MarkSimos
-description: Learn about Zero Trust, a security strategy that assumes breach and verifies every request. Find SAF guidance, deployment guides, assessment tools, and workshops to implement Zero Trust principles that protect and enable secure operations across identity, endpoints, applications, data, infrastructure, and networks in your organization.
 ms.service: security
 ms.subservice: zero-trust
 ms.topic: hub-page
-ms.date: 2026-11-10T00:00:00.0000000Z
-locale: en-us
+ms.date: 2026-11-10T00:00:00Z
 document_id: 624b3329-cc27-fe94-e6ed-d13ef4f659b2
 document_version_independent_id: d603f3e6-bb85-ff8f-d639-415b2b149a6d
 original_content_git_url: https://github.com/MicrosoftDocs/security-pr/blob/live/security-docs/zero-trust/index.yml
 site_name: Docs
 depot_name: MSDN.security-docs
-page_type: hub
 feedback_product_url: ''
 feedback_help_link_url: ''
 asset_id: zero-trust/index
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: security-docs/zero-trust/index.yml
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/a3955c7b-f5ee-420d-aff5-d7119738f38b
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/43093068-2dda-408b-b3fe-dfd705c84f78
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/b31948f4-2f38-404b-ac93-c3c8c5b3ae33
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://authoring-docs-microsoft.poolparty.biz/devrel/e453d60d-ba7e-43bc-8028-ec38e6b62512
-platformId: d30ef382-af12-2b73-b9c4-f2a45565ebe6
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/security/blob/main/security-docs/zero-trust/index.yml
 ---
 
 # Zero Trust Guidance Center

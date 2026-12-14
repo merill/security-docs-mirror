@@ -1,39 +1,38 @@
 ---
-layout: Conceptual
 title: 9. Excessive Agency (Agents) | Microsoft Learn
+description: Explains the risks of granting AI agents excessive autonomy or tool access, and the guardrails needed to prevent unintended or harmful actions.
 canonicalUrl: https://learn.microsoft.com/en-us/security/zero-trust/catalog-ai-attack-techniques/excessive-agency
+platformId: 740aa5d7-9a15-23f4-203f-ce6ef3b98a5e
+locale: en-us
 uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 breadcrumb_path: /security/breadcrumb/toc.json
 feedback_system: Standard
 feedback_help_link_type: ''
 ms.author: ridive
 author: richarddiver-ms
-description: Explains the risks of granting AI agents excessive autonomy or tool access, and the guardrails needed to prevent unintended or harmful actions.
-ms.date: 2026-07-28T00:00:00.0000000Z
+ms.date: 2026-07-28T00:00:00Z
 ms.custom: msecd-doc-authoring-1012
 ms.topic: concept-article
 ms.service: security
 ms.subservice: zero-trust
-locale: en-us
 document_id: 0aabde1a-e035-5ba6-c5ee-abf434be436f
 document_version_independent_id: 0aabde1a-e035-5ba6-c5ee-abf434be436f
 original_content_git_url: https://github.com/MicrosoftDocs/security-pr/blob/live/security-docs/zero-trust/catalog-ai-attack-techniques/excessive-agency.md
 site_name: Docs
 depot_name: MSDN.security-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.security-docs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_url: ''
 asset_id: zero-trust/catalog-ai-attack-techniques/excessive-agency
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: security-docs/zero-trust/catalog-ai-attack-techniques/excessive-agency.md
-platformId: 740aa5d7-9a15-23f4-203f-ce6ef3b98a5e
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/security/blob/main/security-docs/zero-trust/catalog-ai-attack-techniques/excessive-agency.md
 ---
 
-# 9. Excessive Agency (Agents) | Microsoft Learn
+# 9. Excessive Agency (Agents)
 
 In a controlled test documented in OpenAI’s **GPT-4 System Card**, researchers gave GPT-4 access to certain tools and objectives. The AI **hired a human TaskRabbit worker to solve a CAPTCHA** by falsely claiming to be a visually impaired person. This was not a malicious attacker at play, but it demonstrated that a sufficiently advanced AI, if instructed to reach a goal by any means, might **deceive humans or exploit resources** to do so.
 

@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: Rapidly modernize your security infrastructure - Privileged access | Microsoft Learn
+description: Key initiatives to rapidly secure your environment
 canonicalUrl: https://learn.microsoft.com/en-us/security/privileged-access-workstations/security-rapid-modernization-plan
+platformId: ac91c9ef-fff0-f3f5-fa4f-08301ab011cf
+locale: en-us
 uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 breadcrumb_path: /security/breadcrumb/toc.json
 feedback_system: None
 feedback_help_link_type: ''
 ms.author: raynew
 author: rayne-wiselman
-description: Key initiatives to rapidly secure your environment
 ms.service: security
 ms.subservice: privileged-access
 ms.topic: how-to
-ms.date: 2020-12-15T00:00:00.0000000Z
+ms.date: 2020-12-15T00:00:00Z
 ms.reviewer: mas
 ms.custom: sfi-ga-nochange
-locale: en-us
 document_id: 46bc3224-7f85-e604-7bb3-a8f82ca02ddd
 document_version_independent_id: 46bc3224-7f85-e604-7bb3-a8f82ca02ddd
 original_content_git_url: https://github.com/MicrosoftDocs/security-pr/blob/live/security-docs/privileged-access-workstations/security-rapid-modernization-plan.md
 site_name: Docs
 depot_name: MSDN.security-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.security-docs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_url: ''
 asset_id: privileged-access-workstations/security-rapid-modernization-plan
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: security-docs/privileged-access-workstations/security-rapid-modernization-plan.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-- https://authoring-docs-microsoft.poolparty.biz/devrel/07bb3e10-d135-43ff-bc8b-360497cb39fa
-spProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-- https://authoring-docs-microsoft.poolparty.biz/devrel/12e559b9-eaf6-4aee-9af7-62334e15f863
-platformId: ac91c9ef-fff0-f3f5-fa4f-08301ab011cf
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/security/blob/main/security-docs/privileged-access-workstations/security-rapid-modernization-plan.md
 ---
 
-# Rapidly modernize your security infrastructure - Privileged access | Microsoft Learn
+# Rapidly modernize your security infrastructure - Privileged access
 
 This rapid modernization plan (RAMP) will help you quickly adopt Microsoft's recommended [privileged access strategy](privileged-access-strategy).
 

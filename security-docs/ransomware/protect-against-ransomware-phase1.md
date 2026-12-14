@@ -1,8 +1,11 @@
 ---
-layout: Conceptual
 title: Prepare for ransomware attacks with a backup and recovery plan | Microsoft Learn
+description: Prepare your organization so that you can recover from cybercriminal ransomware attacks without having to pay the ransom.
 canonicalUrl: https://learn.microsoft.com/en-us/security/ransomware/protect-against-ransomware-phase1
+platformId: ad8ed88f-02e7-b492-1c8c-312b29197735
+locale: en-us
 uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 breadcrumb_path: /security/breadcrumb/toc.json
 feedback_system: Standard
 feedback_help_link_type: ''
@@ -12,36 +15,27 @@ manager: orspodek
 ms.service: security
 ms.subservice: ''
 keywords: ransomware, human-operated ransomware, human operated ransomware, HumOR, extortion attack, ransomware attack, encryption, cryptovirology, extortionware, malicious encryption
-ms.date: 2024-10-16T00:00:00.0000000Z
+ms.date: 2024-10-16T00:00:00Z
 ms.topic: best-practice
-ms.collection:
-- msftsolution-ransomware
+ms.collection: msftsolution-ransomware
 ms.custom: cx-rw
-description: Prepare your organization so that you can recover from cybercriminal ransomware attacks without having to pay the ransom.
-locale: en-us
 document_id: babe4cad-5226-1215-f92e-8ee6c9de4dbd
 document_version_independent_id: babe4cad-5226-1215-f92e-8ee6c9de4dbd
 original_content_git_url: https://github.com/MicrosoftDocs/security-pr/blob/live/security-docs/ransomware/protect-against-ransomware-phase1.md
 site_name: Docs
 depot_name: MSDN.security-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.security-docs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_url: ''
 asset_id: ransomware/protect-against-ransomware-phase1
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: security-docs/ransomware/protect-against-ransomware-phase1.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/aebdc4a3-c54b-4eea-94e3-663d5e166f57
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1baec8e6-ab38-4b56-bb59-f6282d94f311
-platformId: ad8ed88f-02e7-b492-1c8c-312b29197735
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/security/blob/main/security-docs/ransomware/protect-against-ransomware-phase1.md
 ---
 
-# Prepare for ransomware attacks with a backup and recovery plan | Microsoft Learn
+# Prepare for ransomware attacks with a backup and recovery plan
 
 *Always* prepare a ransomware attack recovery plan, starting with an alternative to ransom payment to help avoid losing access to your data.
 

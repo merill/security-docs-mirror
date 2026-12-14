@@ -1,48 +1,39 @@
 ---
-layout: Conceptual
 title: CISA Zero Trust Maturity Model for the data pillar | Microsoft Learn
+description: For the data pillar, enable Zero Trust capabilities with integrated security tools for a secure and resilient cybersecurity framework.
 canonicalUrl: https://learn.microsoft.com/en-us/security/zero-trust/cisa-zero-trust-maturity-model-data
+platformId: 42775291-6575-31ee-314a-b7d5fa9a3f6e
+locale: en-us
 uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 breadcrumb_path: /security/breadcrumb/toc.json
 feedback_system: Standard
 feedback_help_link_type: ''
 ms.author: jricketts
 author: jricketts
-description: For the data pillar, enable Zero Trust capabilities with integrated security tools for a secure and resilient cybersecurity framework.
 ms.service: security
 ms.topic: best-practice
-ms.date: 2026-11-04T00:00:00.0000000Z
+ms.date: 2026-11-04T00:00:00Z
 ms.subservice: zero-trust
 manager: martinco
 ms.reviewer: kbrewer
-locale: en-us
 document_id: 50718578-82bf-1216-9e5f-0e4490817c35
 document_version_independent_id: 50718578-82bf-1216-9e5f-0e4490817c35
 original_content_git_url: https://github.com/MicrosoftDocs/security-pr/blob/live/security-docs/zero-trust/cisa-zero-trust-maturity-model-data.md
 site_name: Docs
 depot_name: MSDN.security-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.security-docs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_url: ''
 asset_id: zero-trust/cisa-zero-trust-maturity-model-data
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: security-docs/zero-trust/cisa-zero-trust-maturity-model-data.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/57eae111-0f3b-497e-be07-450fd1409dea
-- https://authoring-docs-microsoft.poolparty.biz/devrel/1dd701e0-441f-4b0a-9806-aa47decc4e35
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ac8bf8ab-8134-4c9a-9f2e-58b31575b492
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0a2fc935-5977-4aa6-9f55-0be03bd2acb8
-platformId: 42775291-6575-31ee-314a-b7d5fa9a3f6e
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/security/blob/main/security-docs/zero-trust/cisa-zero-trust-maturity-model-data.md
 ---
 
-# CISA Zero Trust Maturity Model for the data pillar | Microsoft Learn
+# CISA Zero Trust Maturity Model for the data pillar
 
 This section has Microsoft guidance and recommendations for the [CISA Zero Trust Maturity Model](https://www.cisa.gov/zero-trust-maturity-model) in the data pillar. See [Secure data with Zero Trust](/en-us/security/zero-trust/deploy/data) for more information. The Cybersecurity & Infrastructure Security Agency (CISA) definition of data includes all structured and unstructured files and fragments that reside, or resided in, federal systems, devices, networks, applications, databases, infrastructure, and backups. The definition includes on-premises and virtual environments, also the associated metadata.
 

@@ -1,48 +1,38 @@
 ---
-layout: Conceptual
 title: Integrate security solutions with Microsoft | Microsoft Learn
+description: Find integration guidance for software providers, independent software vendors, and technology partners building solutions with Microsoft security products.
 canonicalUrl: https://learn.microsoft.com/en-us/security/zero-trust/integrate/overview
+platformId: bced7d89-05a4-947a-c9d5-34ebb89a2833
+locale: en-us
 uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 breadcrumb_path: /security/breadcrumb/toc.json
 feedback_system: Standard
 feedback_help_link_type: ''
 ms.author: jricketts
 author: janicericketts
-description: Find integration guidance for software providers, independent software vendors, and technology partners building solutions with Microsoft security products.
-ms.date: 2026-11-09T00:00:00.0000000Z
+ms.date: 2026-11-09T00:00:00Z
 ms.service: security
 ms.subservice: zero-trust
 ms.topic: concept-article
-ms.collection:
-- zerotrust-partner
-locale: en-us
+ms.collection: zerotrust-partner
 document_id: 22661919-d61c-98c8-0b96-bbbf8ff7afa7
 document_version_independent_id: e6d60b39-07ae-9928-5f24-54d56b505c2d
 original_content_git_url: https://github.com/MicrosoftDocs/security-pr/blob/live/security-docs/zero-trust/integrate/overview.md
 site_name: Docs
 depot_name: MSDN.security-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.security-docs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_url: ''
 asset_id: zero-trust/integrate/overview
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: security-docs/zero-trust/integrate/overview.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/5fc61396-d075-4560-aece-fdbda73d243f
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8b9ae643-2e85-42b8-beb2-eef4bae8c4bc
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://authoring-docs-microsoft.poolparty.biz/devrel/ad9437c1-8cda-4537-ad69-b4b263652e13
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/e047e27d-b5f3-43a8-b4b0-4f6dca95e7c9
-platformId: bced7d89-05a4-947a-c9d5-34ebb89a2833
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/security/blob/main/security-docs/zero-trust/integrate/overview.md
 ---
 
-# Integrate security solutions with Microsoft | Microsoft Learn
+# Integrate security solutions with Microsoft
 
 This guidance is for independent software vendors (ISVs), software providers, and technology partners that build security solutions with Microsoft products and services.
 

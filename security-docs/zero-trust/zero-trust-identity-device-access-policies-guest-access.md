@@ -1,44 +1,39 @@
 ---
-layout: Conceptual
 title: Identity and device access policies for allowing guest and external user B2B access - Microsoft 365 for enterprise | Microsoft Learn
+description: Describes the recommended Conditional Access and related policies for protecting access of guests and external users.
 canonicalUrl: https://learn.microsoft.com/en-us/security/zero-trust/zero-trust-identity-device-access-policies-guest-access
+platformId: 322b1267-ce2a-f480-1972-b080a263bb58
+locale: en-us
 uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 breadcrumb_path: /security/breadcrumb/toc.json
 feedback_system: Standard
 feedback_help_link_type: ''
 ms.author: chrisda
 author: chrisda
-description: Describes the recommended Conditional Access and related policies for protecting access of guests and external users.
 ms.service: security
 ms.topic: best-practice
 ms.subservice: zero-trust
 manager: dansimp
 ms.reviewer: martincoetzer
-ms.date: 2025-03-10T00:00:00.0000000Z
-locale: en-us
+ms.date: 2025-03-10T00:00:00Z
 document_id: 5a51de59-253e-26dd-b0bc-60411805d2c1
 document_version_independent_id: 5a51de59-253e-26dd-b0bc-60411805d2c1
 original_content_git_url: https://github.com/MicrosoftDocs/security-pr/blob/live/security-docs/zero-trust/zero-trust-identity-device-access-policies-guest-access.md
 site_name: Docs
 depot_name: MSDN.security-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.security-docs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_url: ''
 asset_id: zero-trust/zero-trust-identity-device-access-policies-guest-access
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: security-docs/zero-trust/zero-trust-identity-device-access-policies-guest-access.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-platformId: 322b1267-ce2a-f480-1972-b080a263bb58
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/security/blob/main/security-docs/zero-trust/zero-trust-identity-device-access-policies-guest-access.md
 ---
 
-# Identity and device access policies for allowing guest and external user B2B access - Microsoft 365 for enterprise | Microsoft Learn
+# Identity and device access policies for allowing guest and external user B2B access - Microsoft 365 for enterprise
 
 This article discusses adjusting the recommended Zero Trust identity and device access policies to allow access for guests and external users that have a Microsoft Entra Business-to-Business (B2B) account. This guidance builds on the [common identity and device access policies](zero-trust-identity-device-access-policies-common).
 

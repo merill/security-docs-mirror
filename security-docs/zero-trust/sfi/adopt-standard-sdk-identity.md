@@ -1,15 +1,17 @@
 ---
-layout: Conceptual
 title: Adopt standard SDKs for identity | Microsoft Learn
+description: Adopt standard SDKs for identity is part of the Protect identities and secrets pillar of the Secure Future Initiative (SFI), which focuses on hardening authentication, eliminating unmanaged credentials, enforcing Zero Trust principles, and protecting cryptographic keys. It ensures identity is verifiable, access is auditable, and secrets are defended with rigor across the digital estate.
 canonicalUrl: https://learn.microsoft.com/en-us/security/zero-trust/sfi/adopt-standard-sdk-identity
+platformId: 53d4fd21-1a20-2eab-31d2-40cbaf9054fa
+locale: en-us
 uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 breadcrumb_path: /security/breadcrumb/toc.json
 feedback_system: Standard
 feedback_help_link_type: ''
 ms.author: raynew
 author: rayne-wiselman
-description: Adopt standard SDKs for identity is part of the Protect identities and secrets pillar of the Secure Future Initiative (SFI), which focuses on hardening authentication, eliminating unmanaged credentials, enforcing Zero Trust principles, and protecting cryptographic keys. It ensures identity is verifiable, access is auditable, and secrets are defended with rigor across the digital estate.
-ms.date: 2026-11-04T00:00:00.0000000Z
+ms.date: 2026-11-04T00:00:00Z
 ms.service: security
 ms.subservice: zero-trust
 ms.topic: design-pattern
@@ -17,30 +19,23 @@ ms.collection:
 - highpri
 - zerotrust
 - sfi-zerotrust
-locale: en-us
 document_id: 463b1fc4-d1a5-ff11-5fa6-5c4468ef4f6d
 document_version_independent_id: 463b1fc4-d1a5-ff11-5fa6-5c4468ef4f6d
 original_content_git_url: https://github.com/MicrosoftDocs/security-pr/blob/live/security-docs/zero-trust/sfi/adopt-standard-sdk-identity.md
 site_name: Docs
 depot_name: MSDN.security-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.security-docs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_url: ''
 asset_id: zero-trust/sfi/adopt-standard-sdk-identity
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: security-docs/zero-trust/sfi/adopt-standard-sdk-identity.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-platformId: 53d4fd21-1a20-2eab-31d2-40cbaf9054fa
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/security/blob/main/security-docs/zero-trust/sfi/adopt-standard-sdk-identity.md
 ---
 
-# Adopt standard SDKs for identity | Microsoft Learn
+# Adopt standard SDKs for identity
 
 **Pillar name: Protect identities and secrets** **Pattern name: Adopt standard SDKs for identity**
 

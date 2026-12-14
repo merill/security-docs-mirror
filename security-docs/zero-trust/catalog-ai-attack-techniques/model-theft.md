@@ -1,47 +1,38 @@
 ---
-layout: Conceptual
 title: 11. Model Theft (IP Theft) | Microsoft Learn
+description: Describes how attackers can reconstruct or clone proprietary AI models via public APIs, and the safeguards needed to protect model intellectual property.
 canonicalUrl: https://learn.microsoft.com/en-us/security/zero-trust/catalog-ai-attack-techniques/model-theft
+platformId: a04924b1-b952-5966-7e8e-23a80ee39aea
+locale: en-us
 uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 breadcrumb_path: /security/breadcrumb/toc.json
 feedback_system: Standard
 feedback_help_link_type: ''
 ms.author: ridive
 author: richarddiver-ms
-description: Describes how attackers can reconstruct or clone proprietary AI models via public APIs, and the safeguards needed to protect model intellectual property.
-ms.date: 2026-07-28T00:00:00.0000000Z
+ms.date: 2026-07-28T00:00:00Z
 ms.custom: msecd-doc-authoring-1012
 ms.topic: concept-article
 ms.service: security
 ms.subservice: zero-trust
-locale: en-us
 document_id: f2c1fbe9-c566-379b-bfe8-ddf9b4acc9cc
 document_version_independent_id: f2c1fbe9-c566-379b-bfe8-ddf9b4acc9cc
 original_content_git_url: https://github.com/MicrosoftDocs/security-pr/blob/live/security-docs/zero-trust/catalog-ai-attack-techniques/model-theft.md
 site_name: Docs
 depot_name: MSDN.security-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.security-docs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_url: ''
 asset_id: zero-trust/catalog-ai-attack-techniques/model-theft
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: security-docs/zero-trust/catalog-ai-attack-techniques/model-theft.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/07bb3e10-d135-43ff-bc8b-360497cb39fa
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c6f99e62-1cf6-4b71-af9b-649b05f80cce
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d6f38669-3d05-40f2-afd8-e49f7dd20884
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/12e559b9-eaf6-4aee-9af7-62334e15f863
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3f56b378-07a9-4fa1-afe8-9889fdc77628
-- https://authoring-docs-microsoft.poolparty.biz/devrel/55265cca-de9b-48dc-a77a-9047cc39a575
-platformId: a04924b1-b952-5966-7e8e-23a80ee39aea
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/security/blob/main/security-docs/zero-trust/catalog-ai-attack-techniques/model-theft.md
 ---
 
-# 11. Model Theft (IP Theft) | Microsoft Learn
+# 11. Model Theft (IP Theft)
 
 *Academic and industry experiments have validated the feasibility of model theft.* Back in 2016, researchers from Cornell and University of California showed that they could **steal a machine learning model’s functionality via its public API**, reconstructing it with near-identical performance by learning from its outputs.
 

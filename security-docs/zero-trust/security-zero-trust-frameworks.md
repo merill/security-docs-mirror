@@ -1,42 +1,37 @@
 ---
-layout: Conceptual
 title: Map Zero Trust standards and frameworks to SAF | Microsoft Learn
+description: Find authoritative Zero Trust standards and framework mappings to Microsoft Security Adoption Framework disciplines, technologies, roles, and implementation guidance.
 canonicalUrl: https://learn.microsoft.com/en-us/security/zero-trust/security-zero-trust-frameworks
+platformId: 409881d4-0981-f95a-f8de-06f02fefe69b
+locale: en-us
 uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 breadcrumb_path: /security/breadcrumb/toc.json
 feedback_system: Standard
 feedback_help_link_type: ''
 ms.author: mas
 author: MarkSimos
-description: Find authoritative Zero Trust standards and framework mappings to Microsoft Security Adoption Framework disciplines, technologies, roles, and implementation guidance.
-ms.date: 2026-11-09T00:00:00.0000000Z
+ms.date: 2026-11-09T00:00:00Z
 ms.service: security
 ms.subservice: zero-trust
 ms.topic: concept-article
-locale: en-us
 document_id: 4b20952a-71ee-bba4-9370-7b1cc16f708c
 document_version_independent_id: 4b20952a-71ee-bba4-9370-7b1cc16f708c
 original_content_git_url: https://github.com/MicrosoftDocs/security-pr/blob/live/security-docs/zero-trust/security-zero-trust-frameworks.md
 site_name: Docs
 depot_name: MSDN.security-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.security-docs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_url: ''
 asset_id: zero-trust/security-zero-trust-frameworks
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: security-docs/zero-trust/security-zero-trust-frameworks.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/9d7be3ef-f27c-4c7f-9eba-67c3cd429995
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/feeb50f3-b677-44f9-b3a6-5f2f58182b0d
-platformId: 409881d4-0981-f95a-f8de-06f02fefe69b
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/security/blob/main/security-docs/zero-trust/security-zero-trust-frameworks.md
 ---
 
-# Map Zero Trust standards and frameworks to SAF | Microsoft Learn
+# Map Zero Trust standards and frameworks to SAF
 
 Zero Trust is a security approach expressed through multiple industry and government standards, reference models, strategies, and maturity models. Each source answers a different question. The Microsoft Security Adoption Framework (SAF) mappings help organizations connect that external structure to security work, roles, technologies, architecture, and implementation guidance.
 

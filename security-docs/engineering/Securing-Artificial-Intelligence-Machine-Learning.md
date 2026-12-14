@@ -1,43 +1,36 @@
 ---
-layout: Conceptual
 title: Securing the Future of AI and ML at Microsoft | Microsoft Learn
+description: This research paper shares some of Microsoft's security lessons-learned from designing products and operating online services built on AI.
 canonicalUrl: https://learn.microsoft.com/en-us/security/engineering/securing-artificial-intelligence-machine-learning
+platformId: 51a8a332-155e-81be-a27b-c7fa23d87546
+locale: en-us
 uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 breadcrumb_path: /security/breadcrumb/toc.json
 feedback_system: Standard
 feedback_help_link_type: ''
 ms.author: raynew
 author: rayne-wiselman
-description: This research paper shares some of Microsoft's security lessons-learned from designing products and operating online services built on AI.
 ms.service: security
-ms.date: 2025-03-12T00:00:00.0000000Z
+ms.date: 2025-03-12T00:00:00Z
 ms.topic: best-practice
-locale: en-us
 document_id: abd3ecf8-9d00-f48e-8700-c24e8bd5b2d1
 document_version_independent_id: abd3ecf8-9d00-f48e-8700-c24e8bd5b2d1
 original_content_git_url: https://github.com/MicrosoftDocs/security-pr/blob/live/security-docs/engineering/Securing-Artificial-Intelligence-Machine-Learning.md
 site_name: Docs
 depot_name: MSDN.security-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.security-docs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_url: ''
 asset_id: engineering/securing-artificial-intelligence-machine-learning
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: security-docs/engineering/Securing-Artificial-Intelligence-Machine-Learning.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d6f38669-3d05-40f2-afd8-e49f7dd20884
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/062d60c9-ee0f-402e-a046-b4e67c3572d6
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/55265cca-de9b-48dc-a77a-9047cc39a575
-- https://authoring-docs-microsoft.poolparty.biz/devrel/17d3b3f6-a66e-4c69-9774-14a73c38e669
-platformId: 51a8a332-155e-81be-a27b-c7fa23d87546
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/security/blob/main/security-docs/engineering/Securing-Artificial-Intelligence-Machine-Learning.md
 ---
 
-# Securing the Future of AI and ML at Microsoft | Microsoft Learn
+# Securing the Future of AI and ML at Microsoft
 
 By Andrew Marshall, Raul Rojas, Jay Stokes and Donald Brinkman
 

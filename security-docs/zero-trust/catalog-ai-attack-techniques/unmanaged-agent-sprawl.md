@@ -1,47 +1,38 @@
 ---
-layout: Conceptual
 title: 12. Unmanaged Agent Sprawl & Collusion (Agents) | Microsoft Learn
+description: Explains the risks of untracked, unmonitored AI agents proliferating across an organization, and the governance needed to prevent a shadow agent ecosystem.
 canonicalUrl: https://learn.microsoft.com/en-us/security/zero-trust/catalog-ai-attack-techniques/unmanaged-agent-sprawl
+platformId: 0bf9196e-7d34-1260-16ae-ac07167603e9
+locale: en-us
 uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 breadcrumb_path: /security/breadcrumb/toc.json
 feedback_system: Standard
 feedback_help_link_type: ''
 ms.author: ridive
 author: richarddiver-ms
-description: Explains the risks of untracked, unmonitored AI agents proliferating across an organization, and the governance needed to prevent a shadow agent ecosystem.
-ms.date: 2026-07-28T00:00:00.0000000Z
+ms.date: 2026-07-28T00:00:00Z
 ms.custom: msecd-doc-authoring-1012
 ms.topic: concept-article
 ms.service: security
 ms.subservice: zero-trust
-locale: en-us
 document_id: 7307ddff-98e7-c75a-9d36-82fe1ab41295
 document_version_independent_id: 7307ddff-98e7-c75a-9d36-82fe1ab41295
 original_content_git_url: https://github.com/MicrosoftDocs/security-pr/blob/live/security-docs/zero-trust/catalog-ai-attack-techniques/unmanaged-agent-sprawl.md
 site_name: Docs
 depot_name: MSDN.security-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.security-docs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_url: ''
 asset_id: zero-trust/catalog-ai-attack-techniques/unmanaged-agent-sprawl
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: security-docs/zero-trust/catalog-ai-attack-techniques/unmanaged-agent-sprawl.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/062d60c9-ee0f-402e-a046-b4e67c3572d6
-- https://authoring-docs-microsoft.poolparty.biz/devrel/63959238-cb90-4871-a33d-4a5519097e47
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/46e3c7c4-fe77-4a6e-b40a-44c569819fa5
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/17d3b3f6-a66e-4c69-9774-14a73c38e669
-- https://authoring-docs-microsoft.poolparty.biz/devrel/78d87f42-5582-4a6b-90be-7db2f12b34e6
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/d0c6fab8-2d7d-4bb0-bf40-589e08d7c132
-platformId: 0bf9196e-7d34-1260-16ae-ac07167603e9
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/security/blob/main/security-docs/zero-trust/catalog-ai-attack-techniques/unmanaged-agent-sprawl.md
 ---
 
-# 12. Unmanaged Agent Sprawl & Collusion (Agents) | Microsoft Learn
+# 12. Unmanaged Agent Sprawl & Collusion (Agents)
 
 As autonomous AI agents become easier to create – via orchestration platforms, MCP servers, Copilot Studio, or local tools – organizations often experience rapid “agent sprawl.” Employees build agents to automate tasks, product teams embed agents in workflows, and cloud services spin up agents dynamically. Over time, many of these agents become **untracked, unmonitored, and unsecured**, forming a shadow ecosystem.
 

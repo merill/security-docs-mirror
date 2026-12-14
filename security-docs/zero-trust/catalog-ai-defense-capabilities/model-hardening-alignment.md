@@ -1,43 +1,38 @@
 ---
-layout: Conceptual
 title: 5. Model Hardening and Alignment | Microsoft Learn
+description: A practical guide to securing enterprise AI through nine defensive capability areas aligned with Zero Trust and leading AI security frameworks
 canonicalUrl: https://learn.microsoft.com/en-us/security/zero-trust/catalog-ai-defense-capabilities/model-hardening-alignment
+platformId: 94a41202-a9d3-c1e6-e9a4-c6195aae6685
+locale: en-us
 uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 breadcrumb_path: /security/breadcrumb/toc.json
 feedback_system: Standard
 feedback_help_link_type: ''
 ms.author: ridive
 author: richarddiver-ms
-description: A practical guide to securing enterprise AI through nine defensive capability areas aligned with Zero Trust and leading AI security frameworks
-ms.date: 2026-07-28T00:00:00.0000000Z
+ms.date: 2026-07-28T00:00:00Z
 ms.custom: msecd-doc-authoring-1012
 ms.topic: concept-article
 ms.service: security
 ms.subservice: zero-trust
-locale: en-us
 document_id: 92fe055c-647c-f273-34ac-e03ea66a8193
 document_version_independent_id: 92fe055c-647c-f273-34ac-e03ea66a8193
 original_content_git_url: https://github.com/MicrosoftDocs/security-pr/blob/live/security-docs/zero-trust/catalog-ai-defense-capabilities/model-hardening-alignment.md
 site_name: Docs
 depot_name: MSDN.security-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.security-docs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_url: ''
 asset_id: zero-trust/catalog-ai-defense-capabilities/model-hardening-alignment
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: security-docs/zero-trust/catalog-ai-defense-capabilities/model-hardening-alignment.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/07bb3e10-d135-43ff-bc8b-360497cb39fa
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/12e559b9-eaf6-4aee-9af7-62334e15f863
-platformId: 94a41202-a9d3-c1e6-e9a4-c6195aae6685
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/security/blob/main/security-docs/zero-trust/catalog-ai-defense-capabilities/model-hardening-alignment.md
 ---
 
-# 5. Model Hardening and Alignment | Microsoft Learn
+# 5. Model Hardening and Alignment
 
 ## What this group defends against
 

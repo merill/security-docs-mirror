@@ -1,43 +1,38 @@
 ---
-layout: Conceptual
 title: 7. Sensitive Information Disclosure (Data Leak) | Microsoft Learn
+description: Explains how AI memory, context, and retrieval artifacts can leak sensitive operational data, and the access and retention controls needed to prevent it.
 canonicalUrl: https://learn.microsoft.com/en-us/security/zero-trust/catalog-ai-attack-techniques/sensitive-information-disclosure
+platformId: 913207c2-19cc-91c8-1487-dcc0d3d6eb50
+locale: en-us
 uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 breadcrumb_path: /security/breadcrumb/toc.json
 feedback_system: Standard
 feedback_help_link_type: ''
 ms.author: ridive
 author: richarddiver-ms
-description: Explains how AI memory, context, and retrieval artifacts can leak sensitive operational data, and the access and retention controls needed to prevent it.
-ms.date: 2026-07-28T00:00:00.0000000Z
+ms.date: 2026-07-28T00:00:00Z
 ms.custom: msecd-doc-authoring-1012
 ms.topic: concept-article
 ms.service: security
 ms.subservice: zero-trust
-locale: en-us
 document_id: 649fe2e7-f865-3a63-effd-e481e030e388
 document_version_independent_id: 649fe2e7-f865-3a63-effd-e481e030e388
 original_content_git_url: https://github.com/MicrosoftDocs/security-pr/blob/live/security-docs/zero-trust/catalog-ai-attack-techniques/sensitive-information-disclosure.md
 site_name: Docs
 depot_name: MSDN.security-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.security-docs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_url: ''
 asset_id: zero-trust/catalog-ai-attack-techniques/sensitive-information-disclosure
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: security-docs/zero-trust/catalog-ai-attack-techniques/sensitive-information-disclosure.md
-cmProducts:
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/062d60c9-ee0f-402e-a046-b4e67c3572d6
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/17d3b3f6-a66e-4c69-9774-14a73c38e669
-platformId: 913207c2-19cc-91c8-1487-dcc0d3d6eb50
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/security/blob/main/security-docs/zero-trust/catalog-ai-attack-techniques/sensitive-information-disclosure.md
 ---
 
-# 7. Sensitive Information Disclosure (Data Leak) | Microsoft Learn
+# 7. Sensitive Information Disclosure (Data Leak)
 
 Real-world AI data exposure increasingly comes from **memory, context, and retrieval artifacts** rather than from eliciting memorized training data. Enterprise assistants can retain user preferences, working summaries, retrieved snippets, tool outputs, vector-store entries, agent scratchpads, logs, or cached grounding data. If you scope these artifacts incorrectly, persist them longer than intended, or later surface them to the wrong user, the system can leak sensitive operational context even though the base model was never trained on it.
 

@@ -1,8 +1,11 @@
 ---
-layout: Conceptual
 title: Secure AI agents at scale using Microsoft Agent 365 | Microsoft Learn
+description: How to use Microsoft Agent 365 to secure all of the AI agents in your environment.
 canonicalUrl: https://learn.microsoft.com/en-us/security/security-for-ai/agent-365-security
+platformId: 7ae2657e-0c5f-8c6c-72f4-7f52c0b0b099
+locale: en-us
 uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 breadcrumb_path: /security/breadcrumb/toc.json
 feedback_system: Standard
 feedback_help_link_type: ''
@@ -11,8 +14,7 @@ author: guywi-ms
 manager: orspodek
 ms.service: security
 ms.subservice: ''
-description: How to use Microsoft Agent 365 to secure all of the AI agents in your environment.
-ms.date: 2026-11-10T00:00:00.0000000Z
+ms.date: 2026-11-10T00:00:00Z
 ai-usage: ai-assisted
 ms.update-cycle: 180-days
 ms.topic: concept-article
@@ -21,34 +23,23 @@ ms.collection:
 - msftsolution-scenario
 - zerotrust-solution
 - msec-ai-copilot
-locale: en-us
 document_id: 164ee800-34b3-92ce-f8d7-c13aa49f2fbc
 document_version_independent_id: 164ee800-34b3-92ce-f8d7-c13aa49f2fbc
 original_content_git_url: https://github.com/MicrosoftDocs/security-pr/blob/live/security-docs/security-for-ai/agent-365-security.md
 site_name: Docs
 depot_name: MSDN.security-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.security-docs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_url: ''
 asset_id: security-for-ai/agent-365-security
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: security-docs/security-for-ai/agent-365-security.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/302444b9-4a43-4841-8014-3d9e4251ff15
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/bebd8809-dac1-4c22-83e2-66d98af8a94d
-- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97
-platformId: 7ae2657e-0c5f-8c6c-72f4-7f52c0b0b099
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/security/blob/main/security-docs/security-for-ai/agent-365-security.md
 ---
 
-# Secure AI agents at scale using Microsoft Agent 365 | Microsoft Learn
+# Secure AI agents at scale using Microsoft Agent 365
 
 As organizations adopt AI agents at scale, securing them has become a critical concern. [Microsoft Agent 365](/en-us/microsoft-agent-365/overview/) extends your existing security infrastructure – Microsoft Defender, Microsoft Entra, and Microsoft Purview – to agents, with purpose-built capabilities for securing agents.
 

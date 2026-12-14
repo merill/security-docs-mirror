@@ -1,15 +1,17 @@
 ---
-layout: Conceptual
 title: Protect engineering systems in the Microsoft Secure Future Initiative (SFI) | Microsoft Learn
+description: Learn the security outcomes, priorities, and lessons from the engineering systems pillar in Microsoft's Secure Future Initiative.
 canonicalUrl: https://learn.microsoft.com/en-us/security/zero-trust/sfi/secure-future-initiative-engineering-overview
+platformId: 88d5919d-9680-7dea-ad2b-4cfc47c5c67b
+locale: en-us
 uhfHeaderId: MSDocsHeader-Security
+page_type: conceptual
 breadcrumb_path: /security/breadcrumb/toc.json
 feedback_system: Standard
 feedback_help_link_type: ''
 ms.author: mas
 author: MarkSimos
-description: Learn the security outcomes, priorities, and lessons from the engineering systems pillar in Microsoft's Secure Future Initiative.
-ms.date: 2026-11-09T00:00:00.0000000Z
+ms.date: 2026-11-09T00:00:00Z
 ms.service: security
 ms.subservice: zero-trust
 ms.topic: overview
@@ -17,32 +19,23 @@ ms.collection:
 - highpri
 - zerotrust
 - sfi-zerotrust
-locale: en-us
 document_id: fce775e2-e1db-30fc-4c70-18733400381d
 document_version_independent_id: fce775e2-e1db-30fc-4c70-18733400381d
 original_content_git_url: https://github.com/MicrosoftDocs/security-pr/blob/live/security-docs/zero-trust/sfi/secure-future-initiative-engineering-overview.md
 site_name: Docs
 depot_name: MSDN.security-docs
-page_type: conceptual
+schema: Conceptual
 toc_rel: ../toc.json
 pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/MSDN.security-docs/{branchName}{pdfName}
 feedback_product_url: ''
 feedback_help_link_url: ''
 asset_id: zero-trust/sfi/secure-future-initiative-engineering-overview
-moniker_range_name: 
-monikers: []
-item_type: Content
+moniker_range_name: ''
 source_path: security-docs/zero-trust/sfi/secure-future-initiative-engineering-overview.md
-cmProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d
-- https://authoring-docs-microsoft.poolparty.biz/devrel/0661002d-4d3e-4257-b5a8-1276befa15d4
-spProducts:
-- https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778
-- https://authoring-docs-microsoft.poolparty.biz/devrel/05df39fb-4203-4146-99d8-5ff1e833520c
-platformId: 88d5919d-9680-7dea-ad2b-4cfc47c5c67b
+github_feedback_content_git_url: https://github.com/MicrosoftDocs/security/blob/main/security-docs/zero-trust/sfi/secure-future-initiative-engineering-overview.md
 ---
 
-# Protect engineering systems in the Microsoft Secure Future Initiative (SFI) | Microsoft Learn
+# Protect engineering systems in the Microsoft Secure Future Initiative (SFI)
 
 This pillar focuses on improving trust across software development, build, release, and supply chain systems.
 
