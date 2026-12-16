@@ -9,12 +9,12 @@ page_type: conceptual
 breadcrumb_path: /security/breadcrumb/toc.json
 feedback_system: Standard
 feedback_help_link_type: ''
-ms.author: jayrusso
-author: HULKsmashGithub
+ms.author: anstayk
+author: astaykov
 ms.service: security
 ms.subservice: zero-trust
 ms.topic: how-to
-ms.date: 2026-11-11T00:00:00Z
+ms.date: 2026-12-16T00:00:00Z
 ms.reviewer: joflore
 ms.custom: sfi-ga-nochange, msecd-doc-authoring-1032
 ai-usage: ai-assisted
@@ -45,9 +45,9 @@ These instructions describe the development source. Published packages can have 
 ## Prerequisites
 
 - Access to the tenant and services you want to assess, including the [permissions and roles](permissions). Initial consent and runtime access are separate requirements.
-- PowerShell 7.6 or later for the current development dependency set. The pinned ExchangeOnlineManagement 3.10.1 uses .NET 10 and requires PowerShell 7.6+. Older packages can differ. See [Exchange module prerequisites](/en-us/powershell/exchange/exchange-online-powershell-v2?view=exchange-ps) and [Install PowerShell on Windows](/en-us/powershell/scripting/install/installing-powershell-on-windows). Windows PowerShell 5.1 isn't the assessment host.
+- PowerShell 7.6 or later for the current development dependency set. The pinned ExchangeOnlineManagement 3.10.1 uses .NET 10 and requires PowerShell 7.6+. Older packages can differ. See [Exchange module prerequisites](/en-us/powershell/exchange/exchange-online-powershell-v2) and [Install PowerShell on Windows](/en-us/powershell/scripting/install/installing-powershell-on-windows). Windows PowerShell 5.1 isn't the assessment host.
 - Windows for full service coverage. SharePoint Online and Azure Information Protection (AIP) use Windows PowerShell compatibility sessions. On other platforms, these services are unavailable and their related tests are skipped.
-- The [Microsoft Visual C++ Redistributable (x64)](/en-us/cpp/windows/latest-supported-vc-redist?view=msvc-170#latest-microsoft-visual-c-redistributable-version) for the native DuckDB dependency on Windows.
+- The [Microsoft Visual C++ Redistributable (x64)](/en-us/cpp/windows/latest-supported-vc-redist#latest-microsoft-visual-c-redistributable-version) for the native DuckDB dependency on Windows.
 - A clean PowerShell process, preferably on a dedicated Windows virtual machine (VM), before importing other modules.
 - Applicable service subscriptions and licenses. Missing services, licenses, or data access can produce skipped checks, not evidence that the tenant meets a recommendation.
 - A protected output directory with sufficient disk space. Use a new directory for each fresh assessment.
@@ -66,22 +66,48 @@ The telemetry event's only tenant-specific custom property is the tenant ID. It 
 Install a published package in a clean process so that unrelated modules don't load conflicting assemblies first.
 
 1. Open a fresh PowerShell 7 process, preferably with `pwsh -NoProfile`.
-2. Install the stable assessment package for your user:
+2. Check that the PowerShell Gallery is registered:
 
     ```powershell
-    Install-PSResource -Name ZeroTrustAssessment -Scope CurrentUser
+    Get-PSResourceRepository -Name PSGallery
     ```
-3. Review repository trust prompts before accepting them. Let the assessment initialize its dependencies when imported or first used.
+
+    If the command returns an error, register the PowerShell Gallery:
+
+    ```powershell
+    Register-PSResourceRepository -PSGallery
+    ```
+3. Install the stable assessment package for your user from the PowerShell Gallery:
+
+    ```powershell
+    Install-PSResource -Name ZeroTrustAssessment -Repository PSGallery -Scope CurrentUser
+    ```
+4. Review repository trust prompts before accepting them. Let the assessment initialize its dependencies when imported or first used.
+5. Confirm that the package is installed:
+
+    ```powershell
+    Get-InstalledPSResource -Name ZeroTrustAssessment
+    ```
+
+Note
+
+Without `-Repository`, `Install-PSResource` and `Update-PSResource` search every registered repository in priority order. They can report errors from repositories that don't host the package, such as `Not Found` or a missing Azure Artifacts Credential Provider, even when the command succeeds. Use `Get-InstalledPSResource` to check the result. The assessment also resolves its bundled modules from your registered repositories. If your organization requires an internal feed instead of the PowerShell Gallery, use that repository name with `-Repository`, and make sure the feed also hosts the bundled modules.
 
 To opt into a prerelease package instead, use:
 
 ```powershell
-Install-PSResource -Name ZeroTrustAssessment -Prerelease -Scope CurrentUser
+Install-PSResource -Name ZeroTrustAssessment -Prerelease -Repository PSGallery -Scope CurrentUser
 ```
 
 Installing a prerelease selects a package version. The assessment's `-Preview` switch enables preview-only features when present; it isn't required for the seven current pillars. Neither option means every repository change has been published.
 
-To update an existing stable installation, run `Update-PSResource -Name ZeroTrustAssessment`, then start a fresh PowerShell process. You don't need to remove unrelated modules to update the assessment.
+To update an existing stable installation, run:
+
+```powershell
+Update-PSResource -Name ZeroTrustAssessment -Repository PSGallery
+```
+
+The command doesn't return output when the latest version is already installed. To check the installed versions, run `Get-InstalledPSResource -Name ZeroTrustAssessment`. Then start a fresh PowerShell process. You don't need to remove unrelated modules to update the assessment.
 
 ### Bundled PowerShell modules
 
@@ -98,6 +124,16 @@ The [development module manifest](https://github.com/microsoft/zerotrustassessme
 | **`AipService`** | `3.1.0.0` | Azure Information Protection. | Windows. |
 
 The [dependency initializer](https://github.com/microsoft/zerotrustassessment/blob/6a304637fc53846fd55182d495b6a2980f30b434/src/powershell/Initialize-Dependencies.ps1) resolves these versions into `%APPDATA%\ZeroTrustAssessment\Modules` on Windows or `~/.cache/ZeroTrustAssessment/Modules` on macOS/Linux. It prepends that cache to `$env:PSModulePath`. Don't substitute arbitrary dependency versions.
+
+If `Import-Module ZeroTrustAssessment` reports `Failed to save module`, another registered repository returned an error and the bundled module wasn't saved. Save the bundled modules from the repository you install from, then start a fresh PowerShell process. If you install from an internal feed, replace `PSGallery` with that repository name.
+
+```powershell
+$zt = Get-Module -Name ZeroTrustAssessment -ListAvailable | Sort-Object Version -Descending | Select-Object -First 1
+$manifest = Import-PowerShellDataFile -Path $zt.Path
+$cache = Join-Path $env:APPDATA 'ZeroTrustAssessment\Modules'
+@($manifest.RequiredModules) + @($manifest.PrivateData.XPlatPowerShellRequiredModules) + @($manifest.PrivateData.WindowsPowerShellRequiredModules) |
+    ForEach-Object { Save-PSResource -Name $_.ModuleName -Version $_.RequiredVersion -Repository PSGallery -Path $cache -TrustRepository }
+```
 
 ### Use a clean assessment host
 
