@@ -78,7 +78,7 @@ This is why cryptographic agility is critical, not optional.
 
 The objective isn't only to replace today's vulnerable algorithms. Organizations need the ability to change cryptography repeatedly as standards, threats, implementations, and cryptanalytic understanding evolve. **PQC creates the immediate migration need; cryptographic agility creates the durable ability to adapt as cryptography changes again.**
 
-For a short video overview of how quantum computing and AI affect today's cryptography, and what organizations can do now, see *Tech in Five: What's the fuss with cryptography right now?* by John Savill.
+For a video walkthrough of what hybrid cryptography is, why quantum computing and AI make it important, and what organizations can do now, see *What is Hybrid Cryptography?* by John Savill.
 
 ## Use hybrid cryptography to avoid single-algorithm risk
 
