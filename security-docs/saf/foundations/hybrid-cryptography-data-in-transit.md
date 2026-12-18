@@ -56,7 +56,7 @@ Use established protocols and platform implementations. Combining two algorithms
 
 Different cryptographic operations address different risks. Hybrid key exchange (also called key establishment) is how the two endpoints of a connection agree on the key that encrypts the data they send. That key protects the confidentiality of the data in transit. Using a hybrid key exchange today protects that data against *harvest now, decrypt later* attacks: an attacker who records the traffic can't later recover the key by breaking only the classical algorithm.
 
-Hybrid key exchange doesn't modernize certificates, signatures, or encrypted data at rest. Those needs separate migration work.
+Hybrid key exchange doesn't modernize certificates, signatures, or encrypted data at rest. Those need separate migration work.
 
 Hybrid key exchange requires TLS 1.3, but TLS 1.3 alone doesn't provide it. A connection gets hybrid protection only when both endpoints support the same hybrid group and negotiate it. A TLS 1.3 client that supports only classical groups still connects, with classical key exchange. Hybrid groups are TLS *supported groups*, not cipher suites, so cipher-suite settings don't enable, disable, or prioritize them.
 

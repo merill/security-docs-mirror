@@ -1,5 +1,5 @@
 ---
-title: Implement TLS 1.3 with Hybrid Post-Quantum Key Exchange | Microsoft Learn
+title: Implement TLS 1.3 with hybrid post-quantum key exchange | Microsoft Learn
 description: Why TLS 1.3 is the foundation for hybrid PQC, how to enable it on Windows and Azure, and what to plan for.
 canonicalUrl: https://learn.microsoft.com/en-us/security/saf/foundations/tls-1-3
 platformId: 790d85ef-e1ba-b0da-f3ae-bb8ba61904ba
@@ -31,9 +31,7 @@ source_path: security-docs/saf/foundations/tls-1-3.md
 github_feedback_content_git_url: https://github.com/MicrosoftDocs/security/blob/main/security-docs/saf/foundations/tls-1-3.md
 ---
 
-# Implement TLS 1.3 with Hybrid Post-Quantum Key Exchange
-
-Why TLS 1.3 is the foundation for hybrid PQC, how to enable it on Windows and Azure, and what to plan for
+# Implement TLS 1.3 with hybrid post-quantum key exchange
 
 **Applies to:** Windows 11 · Windows Server 2025 · Azure Front Door · Azure App Service · Azure Functions
 
@@ -122,12 +120,14 @@ To enable hybrid key exchange:
 
 ```powershell
 # Place the hybrid group first in the preferred list
-Enable-TlsEccCurve -Name "X25519_MLKEM768" -Position 0
+Enable-TlsEccCurve -Name "x25519_mlkem768" -Position 0
 # Review the configured order
 Get-TlsEccCurve
 ```
 
-Important: Group Policy overrides the PowerShell setting. Don't mix both methods on the same machine. If the group order changes after you run the cmdlet, Group Policy is probably overriding it. Always set the hybrid group at position 0, otherwise the machine might not negotiate it.
+Important
+
+Group Policy overrides the PowerShell setting. Don't mix both methods on the same machine. If the group order changes after you run the cmdlet, Group Policy is probably overriding it. Always set the hybrid group at position 0, otherwise the machine might not negotiate it.
 
 Note
 
@@ -215,9 +215,9 @@ The following products document support for TLS 1.3 hybrid key exchange as of th
 
 | Product | What is supported | Default | Documentation |
 | --- | --- | --- | --- |
-| **Windows 11** (24H2, 25H2, 26H1) | Hybrid groups X25519MLKEM768, SecP256r1MLKEM768, and SecP384r1MLKEM1024 in Schannel. Pure ML-KEM and ML-DSA authentication are available in later updates. | Off by default. Enable with Group Policy or PowerShell. | [TLS supported groups in Windows 11 24H2 and later](/en-us/windows/win32/secauthn/tls-supported-groups-in-windows-11-24h2-and-later)**Windows, TLS 1.3 and post-quantum crypto FAQ**https://techcommunity.microsoft.com/blog/post-quantum-crypto-tech-blog/windows-tls-1-3-and-post-quantum-crypto-faq/4556389 |
-| **Windows Server 2025** | Same hybrid groups in Schannel for TLS 1.3 server and client roles, with the required cumulative update. | Off by default. Enable with Group Policy or PowerShell. | [TLS supported groups in Windows 11 24H2 and later](/en-us/windows/win32/secauthn/tls-supported-groups-in-windows-11-24h2-and-later)**Preparing for a post-quantum future with TLS in Windows**https://techcommunity.microsoft.com/blog/microsoft-security-blog/preparing-for-a-post-quantum-future-with-tls-in-windows/4572619 |
-| **Azure Front Door** (Standard and Premium) | Hybrid key exchange on the client-to-edge connection, with classical fallback and a configurable key exchange policy. | On by default. No action required. | [TLS key exchange policy in Azure Front Door](/en-us/azure/frontdoor/tls-key-exchange-policy)[Configure an Azure Front Door TLS policy](/en-us/azure/frontdoor/tls-policy)**Azure Front Door now supports post-quantum resilient hybrid TLS 1.3**https://techcommunity.microsoft.com/blog/post-quantum-crypto-tech-blog/azure-front-door-now-supports-post-quantum-resilient-hybrid-tls-1-3/4571081 |
-| **Azure App Service** and **Azure Functions** (public Azure) | X25519MLKEM768 on inbound TLS 1.3 connections to apps on App Service infrastructure. Azure Functions on Container Apps is excluded. | Platform managed and rolling out. No customer setting. | **Preparing Azure App Service and Azure Functions TLS for post-quantum cryptography**https://azure.github.io/AppService/2026/11/09/post-quantum-tls-app-service-azure-functions.html |
+| **Windows 11** (24H2, 25H2, 26H1) | Hybrid groups X25519MLKEM768, SecP256r1MLKEM768, and SecP384r1MLKEM1024 in Schannel. Pure ML-KEM and ML-DSA authentication are available in later updates. | Off by default. Enable with Group Policy or PowerShell. | [TLS supported groups in Windows 11 24H2 and later](/en-us/windows/win32/secauthn/tls-supported-groups-in-windows-11-24h2-and-later)[Windows, TLS 1.3 and post-quantum crypto FAQ](https://techcommunity.microsoft.com/blog/post-quantum-crypto-tech-blog/windows-tls-1-3-and-post-quantum-crypto-faq/4556389) |
+| **Windows Server 2025** | Same hybrid groups in Schannel for TLS 1.3 server and client roles, with the required cumulative update. | Off by default. Enable with Group Policy or PowerShell. | [TLS supported groups in Windows 11 24H2 and later](/en-us/windows/win32/secauthn/tls-supported-groups-in-windows-11-24h2-and-later)[Preparing for a post-quantum future with TLS in Windows](https://techcommunity.microsoft.com/blog/microsoft-security-blog/preparing-for-a-post-quantum-future-with-tls-in-windows/4572619) |
+| **Azure Front Door** (Standard and Premium) | Hybrid key exchange on the client-to-edge connection, with classical fallback and a configurable key exchange policy. | On by default. No action required. | [TLS key exchange policy in Azure Front Door](/en-us/azure/frontdoor/tls-key-exchange-policy)[Configure an Azure Front Door TLS policy](/en-us/azure/frontdoor/tls-policy)[Azure Front Door now supports post-quantum resilient hybrid TLS 1.3](https://techcommunity.microsoft.com/blog/post-quantum-crypto-tech-blog/azure-front-door-now-supports-post-quantum-resilient-hybrid-tls-1-3/4571081) |
+| **Azure App Service** and **Azure Functions** (public Azure) | X25519MLKEM768 on inbound TLS 1.3 connections to apps on App Service infrastructure. Azure Functions on Container Apps is excluded. | Platform managed and rolling out. No customer setting. | [Preparing Azure App Service and Azure Functions TLS for post-quantum cryptography](https://azure.github.io/AppService/2026/11/09/post-quantum-tls-app-service-azure-functions.html) |
 
 Microsoft 365 services aren't listed because service-level details for hybrid post-quantum TLS haven't been published yet. Check the Microsoft 365 documentation for updates.
